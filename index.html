@@ -1141,8 +1141,9 @@
                     if (!selectEl || this.voices.length === 0) return;
 
                     // Ưu tiên Samantha (en-US), không có thì dùng giọng en-US khác
-                    const chosen = this.voices.find(v => v.name.includes('Samantha') && v.lang === 'en-US')
-                        || this.voices.find(v => v.lang === 'en-US')
+                    const isUS = v => v.lang.replace('_', '-') === 'en-US';
+                    const chosen = this.voices.find(v => v.name.includes('Samantha') && isUS(v))
+                        || this.voices.find(isUS)
                         || this.voices[0];
                     this.selectedVoiceURI = chosen.voiceURI;
 
