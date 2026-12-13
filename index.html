@@ -1,0 +1,1978 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>VibeType 3000 - Học Tiếng Anh Thả Chữ</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter & JetBrains Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700;800&display=swap" rel="stylesheet">
+    <!-- Phosphor Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <script src="words-data.js"></script>
+    <style>
+        :root {
+            --bg-dark: #090d16;
+            --neon-cyan: #06b6d4;
+            --neon-purple: #a855f7;
+            --neon-emerald: #10b981;
+            --neon-amber: #f59e0b;
+            --neon-rose: #f43f5e;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--bg-dark);
+            color: #f8fafc;
+            overflow: hidden;
+            user-select: none;
+            -webkit-user-select: none;
+        }
+
+        .font-mono-code {
+            font-family: 'JetBrains Mono', monospace;
+        }
+
+        /* Hiệu ứng lưới nền Cyberpunk chuyển động nhẹ */
+        .cyber-grid {
+            background-size: 40px 40px;
+            background-image: 
+                linear-gradient(to right, rgba(6, 182, 212, 0.06) 1px, transparent 1px),
+                linear-gradient(to bottom, rgba(6, 182, 212, 0.06) 1px, transparent 1px);
+            animation: gridMove 20s linear infinite;
+        }
+
+        @keyframes gridMove {
+            0% { background-position: 0 0; }
+            100% { background-position: 0 40px; }
+        }
+
+        /* Glassmorphism panels */
+        .glass-panel {
+            background: rgba(15, 23, 42, 0.78);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+        }
+
+        /* Thẻ từ đang rơi */
+        .falling-word-card {
+            position: absolute;
+            transform: translateX(-50%);
+            transition: box-shadow 0.15s ease, border-color 0.15s ease;
+            will-change: top, left;
+            z-index: 10;
+        }
+
+        .falling-word-card.locked {
+            z-index: 30;
+            border-color: #22d3ee;
+            box-shadow: 0 0 25px rgba(34, 211, 238, 0.45), inset 0 0 12px rgba(34, 211, 238, 0.2);
+            background: rgba(15, 23, 42, 0.95);
+            scale: 1.06;
+        }
+
+        /* Hiệu ứng rung khi gõ sai */
+        @keyframes shake {
+            0%, 100% { transform: translateX(-50%); }
+            20% { transform: translateX(calc(-50% - 6px)); }
+            40% { transform: translateX(calc(-50% + 6px)); }
+            60% { transform: translateX(calc(-50% - 4px)); }
+            80% { transform: translateX(calc(-50% + 4px)); }
+        }
+
+        .shake-card {
+            animation: shake 0.28s ease-in-out;
+            border-color: #f43f5e !important;
+            box-shadow: 0 0 20px rgba(244, 63, 94, 0.5) !important;
+        }
+
+        /* Hiệu ứng vạch nguy hiểm dưới đáy */
+        .danger-line {
+            background: linear-gradient(90deg, transparent, #f43f5e, #fb7185, #f43f5e, transparent);
+            box-shadow: 0 -4px 20px rgba(244, 63, 94, 0.6);
+        }
+
+        /* Custom Scrollbar cho bảng thống kê */
+        ::-webkit-scrollbar {
+            width: 6px;
+        }
+        ::-webkit-scrollbar-track {
+            background: rgba(15, 23, 42, 0.5);
+            border-radius: 8px;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: rgba(6, 182, 212, 0.4);
+            border-radius: 8px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: rgba(6, 182, 212, 0.7);
+        }
+
+        /* Nút bấm game phong cách arcade */
+        .btn-vibe {
+            transition: all 0.2s cubic-bezier(0.34, 1.56, 0.64, 1);
+        }
+        .btn-vibe:hover:not(:disabled) {
+            transform: translateY(-2px);
+        }
+        .btn-vibe:active:not(:disabled) {
+            transform: translateY(1px) scale(0.98);
+        }
+
+        /* Hiệu ứng chữ nổi (Floating Score) */
+        @keyframes floatUp {
+            0% { opacity: 1; transform: translate(-50%, 0) scale(0.9); }
+            50% { opacity: 1; transform: translate(-50%, -25px) scale(1.1); }
+            100% { opacity: 0; transform: translate(-50%, -50px) scale(1); }
+        }
+        .floating-popup {
+            position: absolute;
+            pointer-events: none;
+            animation: floatUp 0.85s ease-out forwards;
+            z-index: 40;
+        }
+    </style>
+</head>
+<body class="h-screen w-screen flex flex-col justify-between relative cyber-grid selection:bg-cyan-500 selection:text-white">
+
+    <!-- Canvas cho hiệu ứng hạt nổ (Particle Explosion) -->
+    <canvas id="particleCanvas" class="fixed inset-0 pointer-events-none z-30"></canvas>
+
+    <!-- Input ẩn để hỗ trợ gõ trên thiết bị di động / tablet -->
+    <input type="text" id="mobileHiddenInput" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" 
+           class="fixed opacity-0 pointer-events-none -top-96 left-0" aria-label="Bàn phím ẩn">
+
+    <!-- THANH ĐIỀU HƯỚNG TRÊN CÙNG (HUD) -->
+    <header class="w-full z-40 px-3 sm:px-6 py-2.5 sm:py-3 flex flex-wrap items-center justify-between gap-2 bg-slate-950/80 border-b border-slate-800/80 backdrop-blur-md">
+        <!-- Logo & Tiêu đề -->
+        <div class="flex items-center gap-2.5">
+            <div class="w-9 h-9 sm:w-10 sm:h-10 rounded-xl bg-gradient-to-br from-cyan-500 to-purple-600 flex items-center justify-center shadow-lg shadow-cyan-500/25">
+                <i class="ph-bold ph-keyboard text-white text-xl sm:text-2xl"></i>
+            </div>
+            <div>
+                <h1 class="font-extrabold text-base sm:text-lg tracking-tight bg-gradient-to-r from-cyan-400 via-sky-300 to-purple-400 bg-clip-text text-transparent">
+                    VIBETYPE 3000
+                </h1>
+                <p class="text-[10px] sm:text-xs text-slate-400 hidden sm:block">3000 • Luyện Phím & Phát Âm</p>
+            </div>
+        </div>
+
+        <!-- Chỉ số trong trận (Điểm, Combo, WPM, Mạng) -->
+        <div id="hudStats" class="flex items-center gap-2 sm:gap-5 bg-slate-900/90 px-3 sm:px-5 py-1.5 rounded-2xl border border-slate-800">
+            <!-- Mạng sống (Hearts) -->
+            <div class="flex items-center gap-1" id="livesDisplay" title="Mạng sống">
+                <i class="ph-fill ph-heart text-rose-500 text-base sm:text-lg"></i>
+                <i class="ph-fill ph-heart text-rose-500 text-base sm:text-lg"></i>
+                <i class="ph-fill ph-heart text-rose-500 text-base sm:text-lg"></i>
+                <i class="ph-fill ph-heart text-rose-500 text-base sm:text-lg"></i>
+                <i class="ph-fill ph-heart text-rose-500 text-base sm:text-lg"></i>
+            </div>
+
+            <div class="h-4 w-[1px] bg-slate-700"></div>
+
+            <!-- Điểm số -->
+            <div class="text-center">
+                <span class="text-[10px] uppercase tracking-wider text-slate-400 block">Điểm</span>
+                <span id="scoreDisplay" class="font-mono-code font-bold text-sm sm:text-base text-cyan-400">0</span>
+            </div>
+
+            <!-- Combo -->
+            <div class="text-center">
+                <span class="text-[10px] uppercase tracking-wider text-slate-400 block">Combo</span>
+                <span id="comboDisplay" class="font-mono-code font-bold text-sm sm:text-base text-amber-400">0x</span>
+            </div>
+
+            <!-- WPM trực tiếp -->
+            <div class="text-center hidden md:block">
+                <span class="text-[10px] uppercase tracking-wider text-slate-400 block">Tốc độ</span>
+                <span id="wpmDisplay" class="font-mono-code font-bold text-sm sm:text-base text-emerald-400">0 WPM</span>
+            </div>
+        </div>
+
+        <!-- Các nút điều khiển âm thanh & cài đặt -->
+        <div class="flex items-center gap-1.5 sm:gap-2">
+            <!-- Nút đọc lại từ vừa hoàn thành -->
+            <button id="replayLastWordBtn" onclick="replayLastSpokenWord()" title="Nghe lại từ vừa gõ (Phím Tab)"
+                class="btn-vibe flex items-center gap-1.5 px-2.5 sm:px-3 py-2 rounded-xl bg-slate-800/90 hover:bg-slate-700 border border-slate-700 text-xs sm:text-sm text-cyan-300 disabled:opacity-40" disabled>
+                <i class="ph-bold ph-speaker-high text-base"></i>
+                <span id="lastWordLabel" class="font-mono-code font-semibold hidden lg:inline max-w-[90px] truncate">---</span>
+            </button>
+
+            <!-- Nút Bật/Tắt Âm Thanh Hiệu Ứng (SFX) -->
+            <button id="toggleSfxBtn" onclick="toggleSfx()" title="Bật/Tắt tiếng gõ phím cơ"
+                class="btn-vibe p-2 sm:p-2.5 rounded-xl bg-slate-800/90 hover:bg-slate-700 border border-slate-700 text-emerald-400">
+                <i id="sfxIcon" class="ph-bold ph-keyboard text-base sm:text-lg"></i>
+            </button>
+
+            <!-- Nút Bật/Tắt Giọng Đọc (TTS) -->
+            <button id="toggleTtsBtn" onclick="toggleTts()" title="Bật/Tắt tự động phát âm tiếng Anh"
+                class="btn-vibe p-2 sm:p-2.5 rounded-xl bg-slate-800/90 hover:bg-slate-700 border border-slate-700 text-cyan-400">
+                <i id="ttsIcon" class="ph-bold ph-waveform text-base sm:text-lg"></i>
+            </button>
+
+            <!-- Nút Cài Đặt Giọng Đọc -->
+            <button onclick="openVoiceSettings()" title="Cài đặt giọng đọc & tốc độ phát âm"
+                class="btn-vibe p-2 sm:p-2.5 rounded-xl bg-slate-800/90 hover:bg-slate-700 border border-slate-700 text-slate-300">
+                <i class="ph-bold ph-sliders text-base sm:text-lg"></i>
+            </button>
+
+            <!-- Nút Tạm Dừng / Menu -->
+            <button id="pauseBtn" onclick="togglePause()" title="Tạm dừng (ESC)"
+                class="btn-vibe p-2 sm:p-2.5 rounded-xl bg-slate-800/90 hover:bg-slate-700 border border-slate-700 text-amber-400 hidden">
+                <i id="pauseIcon" class="ph-bold ph-pause text-base sm:text-lg"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- KHU VỰC CHƠI CHÍNH (GAME ARENA) -->
+    <main id="gameArena" class="relative flex-1 w-full overflow-hidden" onclick="focusMobileInput()">
+        
+        <!-- Khu vực chứa các từ đang rơi -->
+        <div id="wordsContainer" class="absolute inset-0"></div>
+
+        <!-- Hiển thị từ vừa đọc phát âm ở góc trên giữa (Subtle Feedback) -->
+        <div id="pronunciationToast" class="pointer-events-none absolute top-4 left-1/2 -translate-x-1/2 z-20 opacity-0 transition-all duration-300 transform -translate-y-2">
+            <div class="flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-slate-900/90 border border-cyan-500/40 shadow-lg shadow-cyan-500/10">
+                <i class="ph-fill ph-speaker-high text-cyan-400 animate-pulse"></i>
+                <span id="toastWord" class="font-mono-code font-bold text-cyan-300 text-sm sm:text-base">example</span>
+                <span id="toastIpa" class="text-xs text-slate-400">/ɪɡˈzɑːmpl/</span>
+                <span class="text-slate-600">•</span>
+                <span id="toastMeaning" class="text-xs sm:text-sm text-emerald-300 font-medium">ví dụ</span>
+            </div>
+        </div>
+
+        <!-- Thanh trạng thái chữ đang gõ ở đáy màn hình & Nút mở bàn phím cho Mobile -->
+        <div class="absolute bottom-4 left-1/2 -translate-x-1/2 z-20 flex flex-col items-center gap-2 w-full px-4 pointer-events-none">
+            <div id="activeTypingIndicator" class="opacity-0 transition-opacity duration-200 px-4 py-1.5 rounded-xl bg-slate-900/95 border border-cyan-500/50 shadow-xl flex items-center gap-2">
+                <span class="text-xs text-slate-400">Đang khóa mục tiêu:</span>
+                <span id="typedBufferText" class="font-mono-code font-bold text-base sm:text-lg tracking-wider text-cyan-400"></span>
+                <span class="w-2 h-4 bg-cyan-400 animate-ping rounded-xs"></span>
+            </div>
+
+            <!-- Nút gợi ý chạm mở bàn phím trên điện thoại -->
+            <button onclick="focusMobileInput()" class="md:hidden pointer-events-auto px-4 py-1.5 rounded-full bg-slate-800/80 border border-slate-700 text-xs text-slate-300 flex items-center gap-1.5">
+                <i class="ph-bold ph-keyboard text-cyan-400"></i> Chạm để mở bàn phím
+            </button>
+        </div>
+
+        <!-- Vạch giới hạn nguy hiểm dưới đáy -->
+        <div class="danger-line absolute bottom-0 left-0 right-0 h-1 z-20"></div>
+    </main>
+
+    <!-- MÀN HÌNH BẮT ĐẦU (START MENU OVERLAY) -->
+    <div id="startScreen" class="fixed inset-0 z-50 flex items-center justify-center p-4 bg-slate-950/85 backdrop-blur-md overflow-y-auto">
+        <div class="glass-panel w-full max-w-2xl rounded-3xl p-5 sm:p-8 border border-cyan-500/20 my-auto">
+            <!-- Header Modal -->
+            <div class="text-center mb-6">
+                <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-cyan-500/10 border border-cyan-500/30 text-cyan-300 text-xs font-semibold mb-3">
+                    <i class="ph-fill ph-sparkle"></i>3000 VOCABULARY EDITION
+                </div>
+                <h2 class="text-2xl sm:text-4xl font-extrabold tracking-tight text-white mb-2">
+                    Thả Chữ Luyện Phím <span class="bg-gradient-to-r from-cyan-400 to-purple-400 bg-clip-text text-transparent">VibeType</span>
+                </h2>
+                <p class="text-xs sm:text-sm text-slate-300 max-w-lg mx-auto leading-relaxed">
+                    Gõ chính xác các từ tiếng Anh đang rơi để kích hoạt vụ nổ hạt, ghi nhớ nghĩa tiếng Việt và <strong class="text-cyan-300">tự động nghe phát âm chuẩn bản xứ</strong> ngay lập tức!
+                </p>
+            </div>
+
+            <!-- Chọn Chủ Đề Từ Vựng -->
+            <div class="mb-5">
+                <label class="block text-xs font-bold uppercase tracking-wider text-slate-400 mb-2.5 flex items-center justify-between">
+                    <span><i class="ph-bold ph-books text-cyan-400 mr-1"></i> 1. Chọn Chủ Đề Từ Vựng</span>
+                    <span id="vocabCountBadge" class="text-cyan-400 font-mono-code">Tất cả chủ đề</span>
+                </label>
+                <div id="categorySelector" class="grid grid-cols-2 sm:grid-cols-4 gap-2">
+                    <!-- Render bằng JS -->
+                </div>
+            </div>
+
+            <!-- Chọn Cấp Độ Tốc Độ Rơi -->
+            <div class="mb-6">
+                <label class="block text-xs font-bold uppercase tracking-wider text-slate-400 mb-2.5">
+                    <i class="ph-bold ph-gauge text-purple-400 mr-1"></i> 2. Chọn Tốc Độ Rơi
+                </label>
+                <div id="speedSelector" class="grid grid-cols-2 sm:grid-cols-4 gap-2">
+                    <button type="button" data-speed="chill" onclick="selectSpeed('chill')"
+                        class="speed-opt btn-vibe p-2.5 rounded-xl border border-slate-700 bg-slate-900/80 text-left hover:border-emerald-400/50">
+                        <div class="font-bold text-xs sm:text-sm text-emerald-400 flex items-center gap-1">
+                            <i class="ph-fill ph-coffee"></i> Thư giãn
+                        </div>
+                        <div class="text-[11px] text-slate-400 mt-0.5">Rơi chậm, dễ nhớ từ</div>
+                    </button>
+
+                    <button type="button" data-speed="normal" onclick="selectSpeed('normal')"
+                        class="speed-opt btn-vibe p-2.5 rounded-xl border-2 border-cyan-400 bg-cyan-950/40 text-left">
+                        <div class="font-bold text-xs sm:text-sm text-cyan-300 flex items-center gap-1">
+                            <i class="ph-fill ph-lightning"></i> Luyện tập
+                        </div>
+                        <div class="text-[11px] text-slate-300 mt-0.5">Tốc độ vừa phải</div>
+                    </button>
+
+                    <button type="button" data-speed="fast" onclick="selectSpeed('fast')"
+                        class="speed-opt btn-vibe p-2.5 rounded-xl border border-slate-700 bg-slate-900/80 text-left hover:border-amber-400/50">
+                        <div class="font-bold text-xs sm:text-sm text-amber-400 flex items-center gap-1">
+                            <i class="ph-fill ph-fire"></i> Thử thách
+                        </div>
+                        <div class="text-[11px] text-slate-400 mt-0.5">Phản xạ gõ phím nhanh</div>
+                    </button>
+
+                    <button type="button" data-speed="progressive" onclick="selectSpeed('progressive')"
+                        class="speed-opt btn-vibe p-2.5 rounded-xl border border-slate-700 bg-slate-900/80 text-left hover:border-purple-400/50">
+                        <div class="font-bold text-xs sm:text-sm text-purple-400 flex items-center gap-1">
+                            <i class="ph-fill ph-trend-up"></i> Tăng dần
+                        </div>
+                        <div class="text-[11px] text-slate-400 mt-0.5">Nhanh dần theo điểm</div>
+                    </button>
+                </div>
+            </div>
+            <label class="block text-xs text-slate-400 mb-6">
+                Hệ số tốc độ: <span id="speedMulValue">1.0x</span>
+                <input type="range" min="0.4" max="2" step="0.1" value="1" class="w-full accent-cyan-400"
+                    oninput="speedMul = Number(this.value); document.getElementById('speedMulValue').textContent = speedMul.toFixed(1) + 'x'">
+            </label>
+            <!-- Hướng dẫn phím tắt nhanh -->
+            <div class="bg-slate-900/70 rounded-2xl p-3.5 mb-6 border border-slate-800 grid grid-cols-1 sm:grid-cols-3 gap-2.5 text-xs text-slate-300">
+                <div class="flex items-center gap-2">
+                    <kbd class="px-2 py-1 rounded bg-slate-800 border border-slate-700 font-mono-code text-cyan-300 text-[11px]">A - Z</kbd>
+                    <span>Gõ trực tiếp không cần click</span>
+                </div>
+                <div class="flex items-center gap-2">
+                    <kbd class="px-2 py-1 rounded bg-slate-800 border border-slate-700 font-mono-code text-amber-300 text-[11px]">Tab</kbd>
+                    <span>Nghe lại phát âm từ vừa gõ</span>
+                </div>
+                <div class="flex items-center gap-2">
+                    <kbd class="px-2 py-1 rounded bg-slate-800 border border-slate-700 font-mono-code text-rose-300 text-[11px]">Esc</kbd>
+                    <span>Hủy khóa từ / Tạm dừng</span>
+                </div>
+            </div>
+
+            <!-- Nút Bắt Đầu Chơi -->
+            <button onclick="startGame()" 
+                class="btn-vibe w-full py-3.5 sm:py-4 rounded-2xl bg-gradient-to-r from-cyan-500 via-sky-500 to-purple-600 hover:from-cyan-400 hover:to-purple-500 text-white font-extrabold text-base sm:text-lg shadow-xl shadow-cyan-500/25 flex items-center justify-center gap-2.5 cursor-pointer">
+                <i class="ph-fill ph-play-circle text-2xl"></i>
+                BẮT ĐẦU CHƠI NGAY
+            </button>
+        </div>
+    </div>
+
+    <!-- MÀN HÌNH TẠM DỪNG (PAUSE OVERLAY) -->
+    <div id="pauseScreen" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-slate-950/80 backdrop-blur-md">
+        <div class="glass-panel w-full max-w-md rounded-3xl p-6 text-center border border-amber-500/30">
+            <div class="w-14 h-14 rounded-2xl bg-amber-500/20 text-amber-400 flex items-center justify-center mx-auto mb-4">
+                <i class="ph-fill ph-pause text-3xl"></i>
+            </div>
+            <h3 class="text-2xl font-extrabold text-white mb-1">Trò Chơi Tạm Dừng</h3>
+            <p class="text-sm text-slate-400 mb-6">Nghỉ ngơi một chút trước khi tiếp tục chinh phục từ vựng nhé!</p>
+            
+            <div class="flex flex-col gap-3">
+                <button onclick="togglePause()" class="btn-vibe w-full py-3 rounded-xl bg-gradient-to-r from-cyan-500 to-blue-600 text-white font-bold text-sm sm:text-base">
+                    Tiếp Tục Chơi
+                </button>
+                <button onclick="endGame()" class="btn-vibe w-full py-3 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-200 font-semibold text-sm border border-slate-700">
+                    Kết Thúc & Xem Thống Kê
+                </button>
+                <button onclick="returnToMenu()" class="btn-vibe w-full py-2.5 rounded-xl text-slate-400 hover:text-white text-xs sm:text-sm">
+                    Quay Về Màn Hình Chính
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- MÀN HÌNH KẾT THÚC & BẢNG THỐNG KÊ ÔN TẬP (GAME OVER MODAL) -->
+    <div id="gameOverScreen" class="fixed inset-0 z-50 hidden items-center justify-center p-3 sm:p-5 bg-slate-950/90 backdrop-blur-lg overflow-y-auto">
+        <div class="glass-panel w-full max-w-3xl rounded-3xl p-5 sm:p-7 border border-purple-500/30 my-auto max-h-[92vh] flex flex-col">
+            <!-- Header Kết Quả -->
+            <div class="flex items-center justify-between border-b border-slate-800 pb-4 mb-4">
+                <div>
+                    <span class="text-xs font-bold uppercase tracking-wider text-purple-400">Tổng Kết Lượt Chơi</span>
+                    <h2 class="text-2xl sm:text-3xl font-extrabold text-white mt-0.5">Hoàn Thành Luyện Tập!</h2>
+                </div>
+                <div class="text-right">
+                    <span class="text-xs text-slate-400 block">Tổng điểm đạt được</span>
+                    <span id="finalScore" class="font-mono-code text-2xl sm:text-3xl font-extrabold text-cyan-400">0</span>
+                </div>
+            </div>
+
+            <!-- 4 Thẻ Chỉ Số Hiệu Suất -->
+            <div class="grid grid-cols-2 sm:grid-cols-4 gap-2.5 sm:gap-3 mb-5">
+                <div class="bg-slate-900/90 p-3 rounded-2xl border border-slate-800 text-center">
+                    <div class="text-xs text-slate-400 mb-1">Tốc độ gõ</div>
+                    <div id="finalWpm" class="font-mono-code text-xl sm:text-2xl font-extrabold text-emerald-400">0 WPM</div>
+                </div>
+                <div class="bg-slate-900/90 p-3 rounded-2xl border border-slate-800 text-center">
+                    <div class="text-xs text-slate-400 mb-1">Độ chính xác</div>
+                    <div id="finalAccuracy" class="font-mono-code text-xl sm:text-2xl font-extrabold text-cyan-400">100%</div>
+                </div>
+                <div class="bg-slate-900/90 p-3 rounded-2xl border border-slate-800 text-center">
+                    <div class="text-xs text-slate-400 mb-1">Từ đã học</div>
+                    <div id="finalWordsCount" class="font-mono-code text-xl sm:text-2xl font-extrabold text-purple-400">0</div>
+                </div>
+                <div class="bg-slate-900/90 p-3 rounded-2xl border border-slate-800 text-center">
+                    <div class="text-xs text-slate-400 mb-1">Combo cao nhất</div>
+                    <div id="finalMaxCombo" class="font-mono-code text-xl sm:text-2xl font-extrabold text-amber-400">0x</div>
+                </div>
+            </div>
+
+            <!-- Danh sách từ vựng vừa chơi để ôn tập & nghe lại -->
+            <div class="flex-1 overflow-hidden flex flex-col mb-5">
+                <div class="flex items-center justify-between mb-2">
+                    <h3 class="text-xs sm:text-sm font-bold uppercase tracking-wider text-slate-300 flex items-center gap-1.5">
+                        <i class="ph-fill ph-book-open-text text-cyan-400"></i>
+                        Từ Vựng Trong Lượt Chơi (Bấm loa để nghe lại)
+                    </h3>
+                    <span id="reviewedCountLabel" class="text-xs text-slate-400">0 từ</span>
+                </div>
+                
+                <div id="learnedWordsList" class="flex-1 overflow-y-auto pr-1 space-y-2 max-h-[240px] sm:max-h-[280px]">
+                    <!-- Render danh sách từ bằng JS -->
+                </div>
+            </div>
+
+            <!-- Nút Hành Động -->
+            <div class="flex flex-col sm:flex-row gap-3 pt-2 border-t border-slate-800">
+                <button onclick="startGame()" class="btn-vibe flex-1 py-3.5 rounded-2xl bg-gradient-to-r from-cyan-500 to-purple-600 hover:from-cyan-400 hover:to-purple-500 text-white font-bold text-sm sm:text-base flex items-center justify-center gap-2 shadow-lg shadow-cyan-500/20">
+                    <i class="ph-bold ph-arrow-counter-clockwise text-lg"></i> Chơi Lại Ngay
+                </button>
+                <button onclick="returnToMenu()" class="btn-vibe sm:w-48 py-3.5 rounded-2xl bg-slate-800 hover:bg-slate-700 text-slate-200 font-semibold text-sm border border-slate-700 flex items-center justify-center gap-2">
+                    <i class="ph-bold ph-house text-lg"></i> Đổi Chủ Đề
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- MODAL CÀI ĐẶT GIỌNG ĐỌC (VOICE SETTINGS MODAL) -->
+    <div id="voiceSettingsModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-slate-950/80 backdrop-blur-md">
+        <div class="glass-panel w-full max-w-md rounded-3xl p-6 border border-cyan-500/30">
+            <div class="flex items-center justify-between mb-4">
+                <h3 class="text-lg font-bold text-white flex items-center gap-2">
+                    <i class="ph-fill ph-speaker-high text-cyan-400"></i> Cài Đặt Giọng Đọc Phát Âm
+                </h3>
+                <button onclick="closeVoiceSettings()" class="p-1.5 rounded-lg bg-slate-800 text-slate-400 hover:text-white">
+                    <i class="ph-bold ph-x text-lg"></i>
+                </button>
+            </div>
+
+            <div class="space-y-4">
+                <!-- Chọn Giọng Đọc (en-US / en-GB) -->
+                <div>
+                    <label class="block text-xs font-semibold text-slate-400 mb-1.5">Giọng đọc tiếng Anh (Web Speech API)</label>
+                    <select id="voiceSelect" onchange="updateVoiceSelection()" class="w-full bg-slate-900 border border-slate-700 rounded-xl px-3 py-2.5 text-sm text-white focus:outline-none focus:border-cyan-400">
+                        <option value="">Đang tải danh sách giọng đọc...</option>
+                    </select>
+                </div>
+
+                <!-- Tốc độ đọc -->
+                <div>
+                    <div class="flex justify-between text-xs font-semibold text-slate-400 mb-1.5">
+                        <span>Tốc độ phát âm</span>
+                        <span id="speechRateValue" class="text-cyan-400 font-mono-code">1.0x</span>
+                    </div>
+                    <input type="range" id="speechRateRange" min="0.6" max="1.4" step="0.1" value="1.0" oninput="updateSpeechRate(this.value)"
+                        class="w-full accent-cyan-400 bg-slate-800 rounded-lg cursor-pointer">
+                    <div class="flex justify-between text-[10px] text-slate-500 mt-1">
+                        <span>0.6x (Chậm rõ)</span>
+                        <span>1.0x (Chuẩn)</span>
+                        <span>1.4x (Nhanh)</span>
+                    </div>
+                </div>
+
+                <!-- Nút nghe thử -->
+                <button onclick="testVoice()" class="btn-vibe w-full py-2.5 rounded-xl bg-cyan-500/20 hover:bg-cyan-500/30 border border-cyan-500/40 text-cyan-300 font-semibold text-sm flex items-center justify-center gap-2">
+                    <i class="ph-fill ph-play"></i> Nghe Thử Giọng Đọc ("Pronunciation")
+                </button>
+            </div>
+
+            <button onclick="closeVoiceSettings()" class="btn-vibe w-full mt-5 py-3 rounded-xl bg-slate-800 hover:bg-slate-700 text-white font-bold text-sm">
+                Xong
+            </button>
+        </div>
+    </div>
+    <script>
+        /**
+         * ============================================================================
+         * 1. KHO DỮ LIỆU TỪ VỰNG OXFORD 3000 (PHÂN LOẠI CHỦ ĐỀ, IPA & NGHĨA TIẾNG VIỆT)
+         * ============================================================================
+         */
+        // Thay thế mảng cứng cũ bằng dữ liệu từ words-data.js
+        const vocabulary = (Array.isArray(window.VOCAB_3000) && window.VOCAB_3000.length > 0)
+        ? window.VOCAB_3000
+        : [
+            { w: "hello", ipa: "/həˈləʊ/", vi: "xin chào", cat: 1 },
+            { w: "world", ipa: "/wɜːld/", vi: "thế giới", cat: 3 }
+            ];
+            
+        const VOCABULARY_DB = [
+            // --- CHỦ ĐỀ 1: CƠ BẢN & GIAO TIẾP HÀNG NGÀY (basic) ---
+            { w: "ability", ipa: "/əˈbɪləti/", m: "khả năng, năng lực", c: "basic" },
+            { w: "accept", ipa: "/əkˈsept/", m: "chấp nhận", c: "basic" },
+            { w: "achieve", ipa: "/əˈtʃiːv/", m: "đạt được", c: "basic" },
+            { w: "advice", ipa: "/ədˈvaɪs/", m: "lời khuyên", c: "basic" },
+            { w: "agree", ipa: "/əˈɡriː/", m: "đồng ý", c: "basic" },
+            { w: "allow", ipa: "/əˈlaʊ/", m: "cho phép", c: "basic" },
+            { w: "always", ipa: "/ˈɔːlweɪz/", m: "luôn luôn", c: "basic" },
+            { w: "amazing", ipa: "/əˈmeɪzɪŋ/", m: "tuyệt vời, kinh ngạc", c: "basic" },
+            { w: "answer", ipa: "/ˈɑːnsər/", m: "câu trả lời", c: "basic" },
+            { w: "appear", ipa: "/əˈpɪər/", m: "xuất hiện", c: "basic" },
+            { w: "arrive", ipa: "/əˈraɪv/", m: "đến nơi", c: "basic" },
+            { w: "ask", ipa: "/ɑːsk/", m: "hỏi, yêu cầu", c: "basic" },
+            { w: "attention", ipa: "/əˈtenʃn/", m: "sự chú ý", c: "basic" },
+            { w: "beautiful", ipa: "/ˈbjuːtɪfl/", m: "xinh đẹp", c: "basic" },
+            { w: "because", ipa: "/bɪˈkɒz/", m: "bởi vì", c: "basic" },
+            { w: "become", ipa: "/bɪˈkʌm/", m: "trở nên", c: "basic" },
+            { w: "believe", ipa: "/bɪˈliːv/", m: "tin tưởng", c: "basic" },
+            { w: "between", ipa: "/bɪˈtwiːn/", m: "ở giữa", c: "basic" },
+            { w: "borrow", ipa: "/ˈbɒrəʊ/", m: "mượn", c: "basic" },
+            { w: "bring", ipa: "/brɪŋ/", m: "mang lại", c: "basic" },
+            { w: "careful", ipa: "/ˈkeəfl/", m: "cẩn thận", c: "basic" },
+            { w: "change", ipa: "/tʃeɪndʒ/", m: "thay đổi", c: "basic" },
+            { w: "choose", ipa: "/tʃuːz/", m: "lựa chọn", c: "basic" },
+            { w: "clear", ipa: "/klɪər/", m: "rõ ràng", c: "basic" },
+            { w: "common", ipa: "/ˈkɒmən/", m: "phổ biến, chung", c: "basic" },
+            { w: "compare", ipa: "/kəmˈpeər/", m: "so sánh", c: "basic" },
+            { w: "complete", ipa: "/kəmˈpliːt/", m: "hoàn thành", c: "basic" },
+            { w: "consider", ipa: "/kənˈsɪdər/", m: "cân nhắc, xem xét", c: "basic" },
+            { w: "continue", ipa: "/kənˈtɪnjuː/", m: "tiếp tục", c: "basic" },
+            { w: "correct", ipa: "/kəˈrekt/", m: "chính xác, đúng", c: "basic" },
+            { w: "create", ipa: "/kriˈeɪt/", m: "tạo ra", c: "basic" },
+            { w: "culture", ipa: "/ˈkʌltʃər/", m: "văn hóa", c: "basic" },
+            { w: "decide", ipa: "/dɪˈsaɪd/", m: "quyết định", c: "basic" },
+            { w: "describe", ipa: "/dɪˈskraɪb/", m: "mô tả", c: "basic" },
+            { w: "different", ipa: "/ˈdɪfrənt/", m: "khác biệt", c: "basic" },
+            { w: "difficult", ipa: "/ˈdɪfɪkəlt/", m: "khó khăn", c: "basic" },
+            { w: "discover", ipa: "/dɪˈskʌvər/", m: "khám phá", c: "basic" },
+            { w: "discuss", ipa: "/dɪˈskʌs/", m: "thảo luận", c: "basic" },
+            { w: "easy", ipa: "/ˈiːzi/", m: "dễ dàng", c: "basic" },
+            { w: "encourage", ipa: "/ɪnˈkʌrɪdʒ/", m: "khuyến khích", c: "basic" },
+            { w: "enough", ipa: "/ɪˈnʌf/", m: "đủ", c: "basic" },
+            { w: "especially", ipa: "/ɪˈspeʃəli/", m: "đặc biệt là", c: "basic" },
+            { w: "everyone", ipa: "/ˈevriwʌn/", m: "mọi người", c: "basic" },
+            { w: "example", ipa: "/ɪɡˈzɑːmpl/", m: "ví dụ", c: "basic" },
+            { w: "excited", ipa: "/ɪkˈsaɪtɪd/", m: "hào hứng", c: "basic" },
+            { w: "expect", ipa: "/ɪkˈspekt/", m: "mong đợi", c: "basic" },
+            { w: "explain", ipa: "/ɪkˈspleɪn/", m: "giải thích", c: "basic" },
+            { w: "express", ipa: "/ɪkˈspres/", m: "bày tỏ, diễn đạt", c: "basic" },
+            { w: "famous", ipa: "/ˈfeɪməs/", m: "nổi tiếng", c: "basic" },
+            { w: "favorite", ipa: "/ˈfeɪvərɪt/", m: "yêu thích", c: "basic" },
+            { w: "feeling", ipa: "/ˈfiːlɪŋ/", m: "cảm xúc, cảm giác", c: "basic" },
+            { w: "finally", ipa: "/ˈfaɪnəli/", m: "cuối cùng", c: "basic" },
+            { w: "follow", ipa: "/ˈfɒləʊ/", m: "theo dõi, làm theo", c: "basic" },
+            { w: "forget", ipa: "/fəˈɡet/", m: "quên", c: "basic" },
+            { w: "friendly", ipa: "/ˈfrendli/", m: "thân thiện", c: "basic" },
+            { w: "future", ipa: "/ˈfjuːtʃər/", m: "tương lai", c: "basic" },
+            { w: "general", ipa: "/ˈdʒenrəl/", m: "chung, tổng quát", c: "basic" },
+            { w: "habit", ipa: "/ˈhæbɪt/", m: "thói quen", c: "basic" },
+            { w: "happen", ipa: "/ˈhæpən/", m: "xảy ra", c: "basic" },
+            { w: "helpful", ipa: "/ˈhelpfl/", m: "hữu ích, hay giúp đỡ", c: "basic" },
+            { w: "honest", ipa: "/ˈɒnɪst/", m: "trung thực", c: "basic" },
+            { w: "hope", ipa: "/həʊp/", m: "hy vọng", c: "basic" },
+            { w: "idea", ipa: "/aɪˈdɪə/", m: "ý tưởng", c: "basic" },
+            { w: "imagine", ipa: "/ɪˈmædʒɪn/", m: "tưởng tượng", c: "basic" },
+            { w: "important", ipa: "/ɪmˈpɔːtnt/", m: "quan trọng", c: "basic" },
+            { w: "improve", ipa: "/ɪmˈpruːv/", m: "cải thiện", c: "basic" },
+            { w: "include", ipa: "/ɪnˈkluːd/", m: "bao gồm", c: "basic" },
+            { w: "instead", ipa: "/ɪnˈsted/", m: "thay vì", c: "basic" },
+            { w: "interest", ipa: "/ˈɪntrəst/", m: "sự quan tâm, sở thích", c: "basic" },
+            { w: "invite", ipa: "/ɪnˈvaɪt/", m: "mời", c: "basic" },
+            { w: "language", ipa: "/ˈlæŋɡwɪdʒ/", m: "ngôn ngữ", c: "basic" },
+            { w: "learn", ipa: "/lɜːn/", m: "học hỏi", c: "basic" },
+            { w: "listen", ipa: "/ˈlɪsn/", m: "lắng nghe", c: "basic" },
+            { w: "meaning", ipa: "/ˈmiːnɪŋ/", m: "ý nghĩa", c: "basic" },
+            { w: "memory", ipa: "/ˈmeməri/", m: "trí nhớ, kỷ niệm", c: "basic" },
+            { w: "message", ipa: "/ˈmesɪdʒ/", m: "tin nhắn, thông điệp", c: "basic" },
+            { w: "mistake", ipa: "/mɪˈsteɪk/", m: "lỗi lầm", c: "basic" },
+            { w: "moment", ipa: "/ˈməʊmənt/", m: "khoảnh khắc", c: "basic" },
+            { w: "necessary", ipa: "/ˈnesəsəri/", m: "cần thiết", c: "basic" },
+            { w: "notice", ipa: "/ˈnəʊtɪs/", m: "nhận thấy, thông báo", c: "basic" },
+            { w: "opinion", ipa: "/əˈpɪnjən/", m: "ý kiến, quan điểm", c: "basic" },
+            { w: "patient", ipa: "/ˈpeɪʃnt/", m: "kiên nhẫn, bệnh nhân", c: "basic" },
+            { w: "perhaps", ipa: "/pəˈhæps/", m: "có lẽ", c: "basic" },
+            { w: "polite", ipa: "/pəˈlaɪt/", m: "lịch sự", c: "basic" },
+            { w: "popular", ipa: "/ˈpɒpjələr/", m: "được ưa chuộng", c: "basic" },
+            { w: "possible", ipa: "/ˈpɒsəbl/", m: "có thể", c: "basic" },
+            { w: "practice", ipa: "/ˈpræktɪs/", m: "luyện tập", c: "basic" },
+            { w: "prepare", ipa: "/prɪˈpeər/", m: "chuẩn bị", c: "basic" },
+            { w: "promise", ipa: "/ˈprɒmɪs/", m: "lời hứa", c: "basic" },
+            { w: "question", ipa: "/ˈkwestʃən/", m: "câu hỏi", c: "basic" },
+            { w: "reason", ipa: "/ˈriːzn/", m: "lý do", c: "basic" },
+            { w: "remember", ipa: "/rɪˈmembər/", m: "nhớ", c: "basic" },
+            { w: "repeat", ipa: "/rɪˈpiːt/", m: "lặp lại", c: "basic" },
+            { w: "respect", ipa: "/rɪˈspekt/", m: "tôn trọng", c: "basic" },
+            { w: "share", ipa: "/ʃeər/", m: "chia sẻ", c: "basic" },
+            { w: "similar", ipa: "/ˈsɪmələr/", m: "tương tự", c: "basic" },
+            { w: "simple", ipa: "/ˈsɪmpl/", m: "đơn giản", c: "basic" },
+            { w: "special", ipa: "/ˈspeʃl/", m: "đặc biệt", c: "basic" },
+            { w: "suggest", ipa: "/səˈdʒest/", m: "đề xuất, gợi ý", c: "basic" },
+            { w: "understand", ipa: "/ˌʌndəˈstænd/", m: "hiểu", c: "basic" },
+
+            // --- CHỦ ĐỀ 2: CÔNG SỞ & KINH DOANH (business) ---
+            { w: "account", ipa: "/əˈkaʊnt/", m: "tài khoản, kế toán", c: "business" },
+            { w: "agenda", ipa: "/əˈdʒendə/", m: "chương trình nghị sự", c: "business" },
+            { w: "agreement", ipa: "/əˈɡriːmənt/", m: "thỏa thuận, hợp đồng", c: "business" },
+            { w: "analysis", ipa: "/əˈnæləsɪs/", m: "sự phân tích", c: "business" },
+            { w: "annual", ipa: "/ˈænjuəl/", m: "hàng năm", c: "business" },
+            { w: "apply", ipa: "/əˈplaɪ/", m: "ứng tuyển, áp dụng", c: "business" },
+            { w: "approve", ipa: "/əˈpruːv/", m: "phê duyệt", c: "business" },
+            { w: "arrange", ipa: "/əˈreɪndʒ/", m: "sắp xếp", c: "business" },
+            { w: "assist", ipa: "/əˈsɪst/", m: "hỗ trợ", c: "business" },
+            { w: "benefit", ipa: "/ˈbenɪfɪt/", m: "lợi ích, phúc lợi", c: "business" },
+            { w: "brand", ipa: "/brænd/", m: "thương hiệu", c: "business" },
+            { w: "budget", ipa: "/ˈbʌdʒɪt/", m: "ngân sách", c: "business" },
+            { w: "business", ipa: "/ˈbɪznəs/", m: "kinh doanh, doanh nghiệp", c: "business" },
+            { w: "candidate", ipa: "/ˈkændɪdət/", m: "ứng viên", c: "business" },
+            { w: "career", ipa: "/kəˈrɪər/", m: "sự nghiệp", c: "business" },
+            { w: "client", ipa: "/ˈklaɪənt/", m: "khách hàng", c: "business" },
+            { w: "colleague", ipa: "/ˈkɒliːɡ/", m: "đồng nghiệp", c: "business" },
+            { w: "company", ipa: "/ˈkʌmpəni/", m: "công ty", c: "business" },
+            { w: "compete", ipa: "/kəmˈpiːt/", m: "cạnh tranh", c: "business" },
+            { w: "confirm", ipa: "/kənˈfɜːm/", m: "xác nhận", c: "business" },
+            { w: "contract", ipa: "/ˈkɒntrækt/", m: "hợp đồng", c: "business" },
+            { w: "cooperate", ipa: "/kəʊˈɒpəreɪt/", m: "hợp tác", c: "business" },
+            { w: "customer", ipa: "/ˈkʌstəmər/", m: "khách hàng", c: "business" },
+            { w: "deadline", ipa: "/ˈdedlaɪn/", m: "hạn chót", c: "business" },
+            { w: "deliver", ipa: "/dɪˈlɪvər/", m: "giao hàng, truyền tải", c: "business" },
+            { w: "department", ipa: "/dɪˈpɑːtmənt/", m: "phòng ban", c: "business" },
+            { w: "develop", ipa: "/dɪˈveləp/", m: "phát triển", c: "business" },
+            { w: "director", ipa: "/dəˈrektər/", m: "giám đốc", c: "business" },
+            { w: "document", ipa: "/ˈdɒkjumənt/", m: "tài liệu", c: "business" },
+            { w: "economy", ipa: "/ɪˈkɒnəmi/", m: "nền kinh tế", c: "business" },
+            { w: "effective", ipa: "/ɪˈfektɪv/", m: "hiệu quả", c: "business" },
+            { w: "efficient", ipa: "/ɪˈfɪʃnt/", m: "năng suất, hiệu quả", c: "business" },
+            { w: "employ", ipa: "/ɪmˈplɔɪ/", m: "tuyển dụng", c: "business" },
+            { w: "employee", ipa: "/ɪmˈplɔɪiː/", m: "nhân viên", c: "business" },
+            { w: "employer", ipa: "/ɪmˈplɔɪər/", m: "nhà tuyển dụng", c: "business" },
+            { w: "establish", ipa: "/ɪˈstæblɪʃ/", m: "thành lập", c: "business" },
+            { w: "evaluate", ipa: "/ɪˈvæljueɪt/", m: "đánh giá", c: "business" },
+            { w: "executive", ipa: "/ɪɡˈzekjətɪv/", m: "điều hành, quản lý cấp cao", c: "business" },
+            { w: "expand", ipa: "/ɪkˈspænd/", m: "mở rộng", c: "business" },
+            { w: "expense", ipa: "/ɪkˈspens/", m: "chi phí", c: "business" },
+            { w: "experience", ipa: "/ɪkˈspɪəriəns/", m: "kinh nghiệm", c: "business" },
+            { w: "finance", ipa: "/ˈfaɪnæns/", m: "tài chính", c: "business" },
+            { w: "focus", ipa: "/ˈfəʊkəs/", m: "tập trung", c: "business" },
+            { w: "goal", ipa: "/ɡəʊl/", m: "mục tiêu", c: "business" },
+            { w: "growth", ipa: "/ɡrəʊθ/", m: "sự tăng trưởng", c: "business" },
+            { w: "hire", ipa: "/ˈhaɪər/", m: "thuê, tuyển", c: "business" },
+            { w: "income", ipa: "/ˈɪnkʌm/", m: "thu nhập", c: "business" },
+            { w: "industry", ipa: "/ˈɪndəstri/", m: "ngành công nghiệp", c: "business" },
+            { w: "interview", ipa: "/ˈɪntəvjuː/", m: "phỏng vấn", c: "business" },
+            { w: "invest", ipa: "/ɪnˈvest/", m: "đầu tư", c: "business" },
+            { w: "invoice", ipa: "/ˈɪnvɔɪs/", m: "hóa đơn", c: "business" },
+            { w: "launch", ipa: "/lɔːntʃ/", m: "ra mắt, khởi chạy", c: "business" },
+            { w: "leader", ipa: "/ˈliːdər/", m: "nhà lãnh đạo", c: "business" },
+            { w: "manage", ipa: "/ˈmænɪdʒ/", m: "quản lý", c: "business" },
+            { w: "market", ipa: "/ˈmɑːkɪt/", m: "thị trường", c: "business" },
+            { w: "meeting", ipa: "/ˈmiːtɪŋ/", m: "cuộc họp", c: "business" },
+            { w: "negotiate", ipa: "/nɪˈɡəʊʃieɪt/", m: "đàm phán", c: "business" },
+            { w: "objective", ipa: "/əbˈdʒektɪv/", m: "mục tiêu", c: "business" },
+            { w: "offer", ipa: "/ˈɒfər/", m: "đề nghị, lời mời", c: "business" },
+            { w: "office", ipa: "/ˈɒfɪs/", m: "văn phòng", c: "business" },
+            { w: "operate", ipa: "/ˈɒpəreɪt/", m: "vận hành", c: "business" },
+            { w: "opportunity", ipa: "/ˌɒpəˈtjuːnəti/", m: "cơ hội", c: "business" },
+            { w: "organize", ipa: "/ˈɔːɡənaɪz/", m: "tổ chức", c: "business" },
+            { w: "partner", ipa: "/ˈpɑːtnər/", m: "đối tác", c: "business" },
+            { w: "payment", ipa: "/ˈpeɪmənt/", m: "sự thanh toán", c: "business" },
+            { w: "perform", ipa: "/pəˈfɔːm/", m: "thực hiện, biểu diễn", c: "business" },
+            { w: "plan", ipa: "/plæn/", m: "kế hoạch", c: "business" },
+            { w: "policy", ipa: "/ˈpɒləsi/", m: "chính sách", c: "business" },
+            { w: "present", ipa: "/prɪˈzent/", m: "thuyết trình, trình bày", c: "business" },
+            { w: "product", ipa: "/ˈprɒdʌkt/", m: "sản phẩm", c: "business" },
+            { w: "profit", ipa: "/ˈprɒfɪt/", m: "lợi nhuận", c: "business" },
+            { w: "project", ipa: "/ˈprɒdʒekt/", m: "dự án", c: "business" },
+            { w: "promote", ipa: "/prəˈməʊt/", m: "thăng chức, quảng bá", c: "business" },
+            { w: "proposal", ipa: "/prəˈpəʊzl/", m: "bản đề xuất", c: "business" },
+            { w: "provide", ipa: "/prəˈvaɪd/", m: "cung cấp", c: "business" },
+            { w: "quality", ipa: "/ˈkwɒləti/", m: "chất lượng", c: "business" },
+            { w: "report", ipa: "/rɪˈpɔːt/", m: "báo cáo", c: "business" },
+            { w: "request", ipa: "/rɪˈkwest/", m: "yêu cầu", c: "business" },
+            { w: "research", ipa: "/rɪˈsɜːtʃ/", m: "nghiên cứu", c: "business" },
+            { w: "resource", ipa: "/rɪˈsɔːs/", m: "tài nguyên, nguồn lực", c: "business" },
+            { w: "responsible", ipa: "/rɪˈspɒnsəbl/", m: "chịu trách nhiệm", c: "business" },
+            { w: "result", ipa: "/rɪˈzʌlt/", m: "kết quả", c: "business" },
+            { w: "revenue", ipa: "/ˈrevənjuː/", m: "doanh thu", c: "business" },
+            { w: "salary", ipa: "/ˈsæləri/", m: "tiền lương", c: "business" },
+            { w: "schedule", ipa: "/ˈʃedjuːl/", m: "lịch trình", c: "business" },
+            { w: "service", ipa: "/ˈsɜːvɪs/", m: "dịch vụ", c: "business" },
+            { w: "skill", ipa: "/skɪl/", m: "kỹ năng", c: "business" },
+            { w: "solution", ipa: "/səˈluːʃn/", m: "giải pháp", c: "business" },
+            { w: "staff", ipa: "/stɑːf/", m: "đội ngũ nhân viên", c: "business" },
+            { w: "strategy", ipa: "/ˈstrætədʒi/", m: "chiến lược", c: "business" },
+            { w: "success", ipa: "/səkˈses/", m: "thành công", c: "business" },
+            { w: "supply", ipa: "/səˈplaɪ/", m: "cung ứng", c: "business" },
+            { w: "support", ipa: "/səˈpɔːt/", m: "hỗ trợ", c: "business" },
+            { w: "target", ipa: "/ˈtɑːɡɪt/", m: "mục tiêu nhắm tới", c: "business" },
+            { w: "task", ipa: "/tɑːsk/", m: "nhiệm vụ, công việc", c: "business" },
+            { w: "teamwork", ipa: "/ˈtiːmwɜːk/", m: "làm việc nhóm", c: "business" },
+            { w: "training", ipa: "/ˈtreɪnɪŋ/", m: "đào tạo", c: "business" },
+            { w: "value", ipa: "/ˈvæljuː/", m: "giá trị", c: "business" },
+
+            // --- CHỦ ĐỀ 3: DU LỊCH, ĐỜI SỐNG & SỨC KHỎE (lifestyle) ---
+            { w: "abroad", ipa: "/əˈbrɔːd/", m: "nước ngoài", c: "lifestyle" },
+            { w: "adventure", ipa: "/ədˈventʃər/", m: "cuộc phiêu lưu", c: "lifestyle" },
+            { w: "airport", ipa: "/ˈeəpɔːt/", m: "sân bay", c: "lifestyle" },
+            { w: "apartment", ipa: "/əˈpɑːtmənt/", m: "căn hộ", c: "lifestyle" },
+            { w: "attraction", ipa: "/əˈtrækʃn/", m: "điểm thu hút du lịch", c: "lifestyle" },
+            { w: "baggage", ipa: "/ˈbæɡɪdʒ/", m: "hành lý", c: "lifestyle" },
+            { w: "balance", ipa: "/ˈbæləns/", m: "sự cân bằng", c: "lifestyle" },
+            { w: "beach", ipa: "/biːtʃ/", m: "bãi biển", c: "lifestyle" },
+            { w: "booking", ipa: "/ˈbʊkɪŋ/", m: "sự đặt chỗ/vé", c: "lifestyle" },
+            { w: "breakfast", ipa: "/ˈbrekfəst/", m: "bữa sáng", c: "lifestyle" },
+            { w: "celebrate", ipa: "/ˈselɪbreɪt/", m: "ăn mừng, kỷ niệm", c: "lifestyle" },
+            { w: "climate", ipa: "/ˈklaɪmət/", m: "khí hậu", c: "lifestyle" },
+            { w: "clothes", ipa: "/kləʊðz/", m: "quần áo", c: "lifestyle" },
+            { w: "comfortable", ipa: "/ˈkʌmftəbl/", m: "thoải mái", c: "lifestyle" },
+            { w: "community", ipa: "/kəˈmjuːnəti/", m: "cộng đồng", c: "lifestyle" },
+            { w: "concert", ipa: "/ˈkɒnsət/", m: "buổi hòa nhạc", c: "lifestyle" },
+            { w: "convenient", ipa: "/kənˈviːniənt/", m: "tiện lợi", c: "lifestyle" },
+            { w: "crowded", ipa: "/ˈkraʊdɪd/", m: "đông đúc", c: "lifestyle" },
+            { w: "delicious", ipa: "/dɪˈlɪʃəs/", m: "ngon miệng", c: "lifestyle" },
+            { w: "departure", ipa: "/dɪˈpɑːtʃər/", m: "sự khởi hành", c: "lifestyle" },
+            { w: "destination", ipa: "/ˌdestɪˈneɪʃn/", m: "điểm đến", c: "lifestyle" },
+            { w: "diet", ipa: "/ˈdaɪət/", m: "chế độ ăn uống", c: "lifestyle" },
+            { w: "disease", ipa: "/dɪˈziːz/", m: "căn bệnh", c: "lifestyle" },
+            { w: "energy", ipa: "/ˈenədʒi/", m: "năng lượng", c: "lifestyle" },
+            { w: "enjoy", ipa: "/ɪnˈdʒɔɪ/", m: "tận hưởng", c: "lifestyle" },
+            { w: "environment", ipa: "/ɪnˈvaɪrənmənt/", m: "môi trường", c: "lifestyle" },
+            { w: "exercise", ipa: "/ˈeksəsaɪz/", m: "tập thể dục", c: "lifestyle" },
+            { w: "explore", ipa: "/ɪkˈsplɔːr/", m: "thám hiểm, khám phá", c: "lifestyle" },
+            { w: "family", ipa: "/ˈfæməli/", m: "gia đình", c: "lifestyle" },
+            { w: "fashion", ipa: "/ˈfæʃn/", m: "thời trang", c: "lifestyle" },
+            { w: "festival", ipa: "/ˈfestɪvl/", m: "lễ hội", c: "lifestyle" },
+            { w: "fitness", ipa: "/ˈfɪtnəs/", m: "thể hình, sự khỏe khoắn", c: "lifestyle" },
+            { w: "flight", ipa: "/flaɪt/", m: "chuyến bay", c: "lifestyle" },
+            { w: "foreign", ipa: "/ˈfɒrən/", m: "nước ngoài", c: "lifestyle" },
+            { w: "freedom", ipa: "/ˈfriːdəm/", m: "sự tự do", c: "lifestyle" },
+            { w: "fresh", ipa: "/freʃ/", m: "tươi mới, trong lành", c: "lifestyle" },
+            { w: "garden", ipa: "/ˈɡɑːdn/", m: "khu vườn", c: "lifestyle" },
+            { w: "guest", ipa: "/ɡest/", m: "khách mời", c: "lifestyle" },
+            { w: "guide", ipa: "/ɡaɪd/", m: "hướng dẫn viên", c: "lifestyle" },
+            { w: "health", ipa: "/helθ/", m: "sức khỏe", c: "lifestyle" },
+            { w: "healthy", ipa: "/ˈhelθi/", m: "khỏe mạnh, lành mạnh", c: "lifestyle" },
+            { w: "holiday", ipa: "/ˈhɒlədeɪ/", m: "kỳ nghỉ", c: "lifestyle" },
+            { w: "hospital", ipa: "/ˈhɒspɪtl/", m: "bệnh viện", c: "lifestyle" },
+            { w: "hotel", ipa: "/həʊˈtel/", m: "khách sạn", c: "lifestyle" },
+            { w: "ingredient", ipa: "/ɪnˈɡriːdiənt/", m: "nguyên liệu", c: "lifestyle" },
+            { w: "island", ipa: "/ˈaɪlənd/", m: "hòn đảo", c: "lifestyle" },
+            { w: "journey", ipa: "/ˈdʒɜːni/", m: "hành trình", c: "lifestyle" },
+            { w: "kitchen", ipa: "/ˈkɪtʃɪn/", m: "nhà bếp", c: "lifestyle" },
+            { w: "landscape", ipa: "/ˈlændskeɪp/", m: "phong cảnh", c: "lifestyle" },
+            { w: "leisure", ipa: "/ˈleʒər/", m: "thời gian rảnh rỗi", c: "lifestyle" },
+            { w: "local", ipa: "/ˈləʊkl/", m: "địa phương", c: "lifestyle" },
+            { w: "luggage", ipa: "/ˈlʌɡɪdʒ/", m: "hành lý", c: "lifestyle" },
+            { w: "meal", ipa: "/miːl/", m: "bữa ăn", c: "lifestyle" },
+            { w: "medicine", ipa: "/ˈmedsn/", m: "thuốc, y học", c: "lifestyle" },
+            { w: "mountain", ipa: "/ˈmaʊntən/", m: "ngọn núi", c: "lifestyle" },
+            { w: "museum", ipa: "/mjuˈziːəm/", m: "bảo tàng", c: "lifestyle" },
+            { w: "nature", ipa: "/ˈneɪtʃər/", m: "thiên nhiên", c: "lifestyle" },
+            { w: "neighbor", ipa: "/ˈneɪbər/", m: "hàng xóm", c: "lifestyle" },
+            { w: "ocean", ipa: "/ˈəʊʃn/", m: "đại dương", c: "lifestyle" },
+            { w: "passenger", ipa: "/ˈpæsɪndʒər/", m: "hành khách", c: "lifestyle" },
+            { w: "passport", ipa: "/ˈpɑːspɔːt/", m: "hộ chiếu", c: "lifestyle" },
+            { w: "peaceful", ipa: "/ˈpiːsfl/", m: "yên bình", c: "lifestyle" },
+            { w: "recipe", ipa: "/ˈresəpi/", m: "công thức nấu ăn", c: "lifestyle" },
+            { w: "recover", ipa: "/rɪˈkʌvər/", m: "hồi phục", c: "lifestyle" },
+            { w: "relax", ipa: "/rɪˈlæks/", m: "thư giãn", c: "lifestyle" },
+            { w: "restaurant", ipa: "/ˈrestrɒnt/", m: "nhà hàng", c: "lifestyle" },
+            { w: "routine", ipa: "/ruːˈtiːn/", m: "thói quen hàng ngày", c: "lifestyle" },
+            { w: "scenery", ipa: "/ˈsiːnəri/", m: "cảnh vật", c: "lifestyle" },
+            { w: "season", ipa: "/ˈsiːzn/", m: "mùa", c: "lifestyle" },
+            { w: "sightseeing", ipa: "/ˈsaɪtsiːɪŋ/", m: "ngắm cảnh", c: "lifestyle" },
+            { w: "souvenir", ipa: "/ˌsuːvəˈnɪər/", m: "quà lưu niệm", c: "lifestyle" },
+            { w: "stress", ipa: "/stres/", m: "căng thẳng", c: "lifestyle" },
+            { w: "ticket", ipa: "/ˈtɪkɪt/", m: "vé", c: "lifestyle" },
+            { w: "tourist", ipa: "/ˈtʊərɪst/", m: "khách du lịch", c: "lifestyle" },
+            { w: "tradition", ipa: "/trəˈdɪʃn/", m: "truyền thống", c: "lifestyle" },
+            { w: "traffic", ipa: "/ˈtræfɪk/", m: "giao thông", c: "lifestyle" },
+            { w: "transport", ipa: "/ˈtrænspɔːt/", m: "phương tiện đi lại", c: "lifestyle" },
+            { w: "travel", ipa: "/ˈtrævl/", m: "du lịch, di chuyển", c: "lifestyle" },
+            { w: "vacation", ipa: "/veɪˈkeɪʃn/", m: "kỳ nghỉ", c: "lifestyle" },
+            { w: "weather", ipa: "/ˈweðər/", m: "thời tiết", c: "lifestyle" },
+
+            // --- CHỦ ĐỀ 4: CÔNG NGHỆ & KHOA HỌC (tech) ---
+            { w: "access", ipa: "/ˈækses/", m: "truy cập", c: "tech" },
+            { w: "accurate", ipa: "/ˈækjərət/", m: "chính xác", c: "tech" },
+            { w: "advance", ipa: "/ədˈvɑːns/", m: "tiến bộ", c: "tech" },
+            { w: "algorithm", ipa: "/ˈælɡərɪðəm/", m: "thuật toán", c: "tech" },
+            { w: "application", ipa: "/ˌæplɪˈkeɪʃn/", m: "ứng dụng", c: "tech" },
+            { w: "artificial", ipa: "/ˌɑːtɪˈfɪʃl/", m: "nhân tạo", c: "tech" },
+            { w: "automatic", ipa: "/ˌɔːtəˈmætɪk/", m: "tự động", c: "tech" },
+            { w: "battery", ipa: "/ˈbætri/", m: "pin, ắc quy", c: "tech" },
+            { w: "browser", ipa: "/ˈbraʊzər/", m: "trình duyệt", c: "tech" },
+            { w: "calculate", ipa: "/ˈkælkjuleɪt/", m: "tính toán", c: "tech" },
+            { w: "channel", ipa: "/ˈtʃænl/", m: "kênh", c: "tech" },
+            { w: "code", ipa: "/kəʊd/", m: "mã lệnh", c: "tech" },
+            { w: "connect", ipa: "/kəˈnekt/", m: "kết nối", c: "tech" },
+            { w: "content", ipa: "/ˈkɒntent/", m: "nội dung", c: "tech" },
+            { w: "control", ipa: "/kənˈtrəʊl/", m: "điều khiển, kiểm soát", c: "tech" },
+            { w: "cyber", ipa: "/ˈsaɪbər/", m: "không gian mạng", c: "tech" },
+            { w: "data", ipa: "/ˈdeɪtə/", m: "dữ liệu", c: "tech" },
+            { w: "database", ipa: "/ˈdeɪtəbeɪs/", m: "cơ sở dữ liệu", c: "tech" },
+            { w: "design", ipa: "/dɪˈzaɪn/", m: "thiết kế", c: "tech" },
+            { w: "device", ipa: "/dɪˈvaɪs/", m: "thiết bị", c: "tech" },
+            { w: "digital", ipa: "/ˈdɪdʒɪtl/", m: "kỹ thuật số", c: "tech" },
+            { w: "display", ipa: "/dɪˈspleɪ/", m: "màn hình, hiển thị", c: "tech" },
+            { w: "download", ipa: "/ˌdaʊnˈləʊd/", m: "tải xuống", c: "tech" },
+            { w: "electric", ipa: "/ɪˈlektrɪk/", m: "chạy bằng điện", c: "tech" },
+            { w: "engineer", ipa: "/ˌendʒɪˈnɪər/", m: "kỹ sư", c: "tech" },
+            { w: "equipment", ipa: "/ɪˈkwɪpmənt/", m: "trang thiết bị", c: "tech" },
+            { w: "error", ipa: "/ˈerər/", m: "lỗi", c: "tech" },
+            { w: "experiment", ipa: "/ɪkˈsperɪmənt/", m: "thí nghiệm", c: "tech" },
+            { w: "feature", ipa: "/ˈfiːtʃər/", m: "tính năng", c: "tech" },
+            { w: "function", ipa: "/ˈfʌŋkʃn/", m: "chức năng, hàm", c: "tech" },
+            { w: "hardware", ipa: "/ˈhɑːdweər/", m: "phần cứng", c: "tech" },
+            { w: "information", ipa: "/ˌɪnfəˈmeɪʃn/", m: "thông tin", c: "tech" },
+            { w: "innovation", ipa: "/ˌɪnəˈveɪʃn/", m: "sự đổi mới sáng tạo", c: "tech" },
+            { w: "install", ipa: "/ɪnˈstɔːl/", m: "cài đặt", c: "tech" },
+            { w: "intelligence", ipa: "/ɪnˈtelɪdʒəns/", m: "trí tuệ", c: "tech" },
+            { w: "internet", ipa: "/ˈɪntənet/", m: "mạng internet", c: "tech" },
+            { w: "invent", ipa: "/ɪnˈvent/", m: "phát minh", c: "tech" },
+            { w: "keyboard", ipa: "/ˈkiːbɔːd/", m: "bàn phím", c: "tech" },
+            { w: "knowledge", ipa: "/ˈnɒlɪdʒ/", m: "kiến thức", c: "tech" },
+            { w: "machine", ipa: "/məˈʃiːn/", m: "máy móc", c: "tech" },
+            { w: "media", ipa: "/ˈmiːdiə/", m: "truyền thông", c: "tech" },
+            { w: "method", ipa: "/ˈmeθəd/", m: "phương pháp", c: "tech" },
+            { w: "mobile", ipa: "/ˈməʊbaɪl/", m: "di động", c: "tech" },
+            { w: "modern", ipa: "/ˈmɒdn/", m: "hiện đại", c: "tech" },
+            { w: "network", ipa: "/ˈnetwɜːk/", m: "mạng lưới", c: "tech" },
+            { w: "online", ipa: "/ˌɒnˈlaɪn/", m: "trực tuyến", c: "tech" },
+            { w: "password", ipa: "/ˈpɑːswɜːd/", m: "mật khẩu", c: "tech" },
+            { w: "platform", ipa: "/ˈplætfɔːm/", m: "nền tảng", c: "tech" },
+            { w: "privacy", ipa: "/ˈprɪvəsi/", m: "quyền riêng tư", c: "tech" },
+            { w: "process", ipa: "/ˈprəʊses/", m: "quy trình, xử lý", c: "tech" },
+            { w: "program", ipa: "/ˈprəʊɡræm/", m: "chương trình", c: "tech" },
+            { w: "progress", ipa: "/ˈprəʊɡres/", m: "tiến triển", c: "tech" },
+            { w: "science", ipa: "/ˈsaɪəns/", m: "khoa học", c: "tech" },
+            { w: "screen", ipa: "/skriːn/", m: "màn hình", c: "tech" },
+            { w: "search", ipa: "/sɜːtʃ/", m: "tìm kiếm", c: "tech" },
+            { w: "security", ipa: "/sɪˈkjʊərəti/", m: "bảo mật, an ninh", c: "tech" },
+            { w: "signal", ipa: "/ˈsɪɡnəl/", m: "tín hiệu", c: "tech" },
+            { w: "software", ipa: "/ˈsɒftweər/", m: "phần mềm", c: "tech" },
+            { w: "system", ipa: "/ˈsɪstəm/", m: "hệ thống", c: "tech" },
+            { w: "technology", ipa: "/tekˈnɒlədʒi/", m: "công nghệ", c: "tech" },
+            { w: "update", ipa: "/ˌʌpˈdeɪt/", m: "cập nhật", c: "tech" },
+            { w: "upload", ipa: "/ˌʌpˈləʊd/", m: "tải lên", c: "tech" },
+            { w: "user", ipa: "/ˈjuːzər/", m: "người dùng", c: "tech" },
+            { w: "virtual", ipa: "/ˈvɜːtʃuəl/", m: "ảo", c: "tech" },
+            { w: "wireless", ipa: "/ˈwaɪələs/", m: "không dây", c: "tech" },
+
+            // --- CHỦ ĐỀ 5: NÂNG CAO & HỌC THUẬT (advanced) ---
+            { w: "abandon", ipa: "/əˈbændən/", m: "từ bỏ, bỏ rơi", c: "advanced" },
+            { w: "abstract", ipa: "/ˈæbstrækt/", m: "trừu tượng", c: "advanced" },
+            { w: "abundant", ipa: "/əˈbʌndənt/", m: "dồi dào, phong phú", c: "advanced" },
+            { w: "accelerate", ipa: "/əkˈseləreɪt/", m: "tăng tốc, thúc đẩy", c: "advanced" },
+            { w: "accommodate", ipa: "/əˈkɒmədeɪt/", m: "đáp ứng, cung cấp chỗ ở", c: "advanced" },
+            { w: "accomplish", ipa: "/əˈkʌmplɪʃ/", m: "hoàn thành xuất sắc", c: "advanced" },
+            { w: "accumulate", ipa: "/əˈkjuːmjəleɪt/", m: "tích lũy", c: "advanced" },
+            { w: "acknowledge", ipa: "/əkˈnɒlɪdʒ/", m: "công nhận, thừa nhận", c: "advanced" },
+            { w: "acquire", ipa: "/əˈkwaɪər/", m: "đạt được, tiếp thu", c: "advanced" },
+            { w: "adapt", ipa: "/əˈdæpt/", m: "thích nghi", c: "advanced" },
+            { w: "adequate", ipa: "/ˈædɪkwət/", m: "đầy đủ, thỏa đáng", c: "advanced" },
+            { w: "advocate", ipa: "/ˈædvəkeɪt/", m: "ủng hộ, biện hộ", c: "advanced" },
+            { w: "ambitious", ipa: "/æmˈbɪʃəs/", m: "tham vọng", c: "advanced" },
+            { w: "anticipate", ipa: "/ænˈtɪsɪpeɪt/", m: "dự đoán, lường trước", c: "advanced" },
+            { w: "apparent", ipa: "/əˈpærənt/", m: "rõ ràng, hiển nhiên", c: "advanced" },
+            { w: "appreciate", ipa: "/əˈpriːʃieɪt/", m: "trân trọng, đánh giá cao", c: "advanced" },
+            { w: "approach", ipa: "/əˈprəʊtʃ/", m: "tiếp cận, phương pháp", c: "advanced" },
+            { w: "appropriate", ipa: "/əˈprəʊpriət/", m: "thích hợp", c: "advanced" },
+            { w: "assess", ipa: "/əˈses/", m: "đánh giá, định giá", c: "advanced" },
+            { w: "assume", ipa: "/əˈsjuːm/", m: "cho rằng, giả định", c: "advanced" },
+            { w: "attitude", ipa: "/ˈætɪtjuːd/", m: "thái độ", c: "advanced" },
+            { w: "authority", ipa: "/ɔːˈθɒrəti/", m: "thẩm quyền, chính quyền", c: "advanced" },
+            { w: "aware", ipa: "/əˈweər/", m: "nhận thức", c: "advanced" },
+            { w: "capable", ipa: "/ˈkeɪpəbl/", m: "có khả năng", c: "advanced" },
+            { w: "capacity", ipa: "/kəˈpæsəti/", m: "sức chứa, năng lực", c: "advanced" },
+            { w: "category", ipa: "/ˈkætəɡəri/", m: "hạng mục, thể loại", c: "advanced" },
+            { w: "challenge", ipa: "/ˈtʃælɪndʒ/", m: "thử thách", c: "advanced" },
+            { w: "circumstance", ipa: "/ˈsɜːkəmstəns/", m: "hoàn cảnh, tình huống", c: "advanced" },
+            { w: "clarify", ipa: "/ˈklærəfaɪ/", m: "làm rõ", c: "advanced" },
+            { w: "coherent", ipa: "/kəʊˈhɪərənt/", m: "mạch lạc, chặt chẽ", c: "advanced" },
+            { w: "commit", ipa: "/kəˈmɪt/", m: "cam kết", c: "advanced" },
+            { w: "complex", ipa: "/ˈkɒmpleks/", m: "phức tạp", c: "advanced" },
+            { w: "comprehensive", ipa: "/ˌkɒmprɪˈhensɪv/", m: "toàn diện", c: "advanced" },
+            { w: "concentrate", ipa: "/ˈkɒnsntreɪt/", m: "tập trung", c: "advanced" },
+            { w: "concept", ipa: "/ˈkɒnsept/", m: "khái niệm", c: "advanced" },
+            { w: "conclude", ipa: "/kənˈkluːd/", m: "kết luận", c: "advanced" },
+            { w: "conduct", ipa: "/kənˈdʌkt/", m: "tiến hành, thực hiện", c: "advanced" },
+            { w: "conflict", ipa: "/ˈkɒnflɪkt/", m: "xung đột", c: "advanced" },
+            { w: "consequence", ipa: "/ˈkɒnsɪkwəns/", m: "hậu quả, kết quả", c: "advanced" },
+            { w: "consistent", ipa: "/kənˈsɪstənt/", m: "nhất quán, kiên định", c: "advanced" },
+            { w: "constitute", ipa: "/ˈkɒnstɪtjuːt/", m: "cấu thành, tạo nên", c: "advanced" },
+            { w: "contribute", ipa: "/kənˈtrɪbjuːt/", m: "đóng góp", c: "advanced" },
+            { w: "controversial", ipa: "/ˌkɒntrəˈvɜːʃl/", m: "gây tranh cãi", c: "advanced" },
+            { w: "crucial", ipa: "/ˈkruːʃl/", m: "cốt yếu, quan trọng", c: "advanced" },
+            { w: "curious", ipa: "/ˈkjʊəriəs/", m: "tò mò, ham hiểu biết", c: "advanced" },
+            { w: "demonstrate", ipa: "/ˈdemənstreɪt/", m: "chứng minh, minh họa", c: "advanced" },
+            { w: "determine", ipa: "/dɪˈtɜːmɪn/", m: "xác định, quyết tâm", c: "advanced" },
+            { w: "dimension", ipa: "/daɪˈmenʃn/", m: "khía cạnh, kích thước", c: "advanced" },
+            { w: "distinct", ipa: "/dɪˈstɪŋkt/", m: "riêng biệt, rõ rệt", c: "advanced" },
+            { w: "diverse", ipa: "/daɪˈvɜːs/", m: "đa dạng", c: "advanced" },
+            { w: "dominant", ipa: "/ˈdɒmɪnənt/", m: "chiếm ưu thế", c: "advanced" },
+            { w: "eliminate", ipa: "/ɪˈlɪmɪneɪt/", m: "loại bỏ", c: "advanced" },
+            { w: "emerge", ipa: "/ɪˈmɜːdʒ/", m: "nổi lên, xuất hiện", c: "advanced" },
+            { w: "emphasize", ipa: "/ˈemfəsaɪz/", m: "nhấn mạnh", c: "advanced" },
+            { w: "enhance", ipa: "/ɪnˈhɑːns/", m: "nâng cao, tăng cường", c: "advanced" },
+            { w: "essential", ipa: "/ɪˈsenʃl/", m: "thiết yếu", c: "advanced" },
+            { w: "evidence", ipa: "/ˈevɪdəns/", m: "bằng chứng", c: "advanced" },
+            { w: "evolve", ipa: "/ɪˈvɒlv/", m: "tiến hóa, phát triển", c: "advanced" },
+            { w: "flexible", ipa: "/ˈfleksəbl/", m: "linh hoạt", c: "advanced" },
+            { w: "fundamental", ipa: "/ˌfʌndəˈmentl/", m: "cơ bản, nền tảng", c: "advanced" },
+            { w: "generate", ipa: "/ˈdʒenəreɪt/", m: "tạo ra, phát sinh", c: "advanced" },
+            { w: "guarantee", ipa: "/ˌɡærənˈtiː/", m: "bảo đảm", c: "advanced" },
+            { w: "hypothesis", ipa: "/haɪˈpɒθəsɪs/", m: "giả thuyết", c: "advanced" },
+            { w: "identify", ipa: "/aɪˈdentɪfaɪ/", m: "nhận diện, xác định", c: "advanced" },
+            { w: "illustrate", ipa: "/ˈɪləstreɪt/", m: "minh họa", c: "advanced" },
+            { w: "impact", ipa: "/ˈɪmpækt/", m: "tác động, ảnh hưởng", c: "advanced" },
+            { w: "implement", ipa: "/ˈɪmplɪment/", m: "triển khai, thực thi", c: "advanced" },
+            { w: "imply", ipa: "/ɪmˈplaɪ/", m: "ngụ ý, hàm ý", c: "advanced" },
+            { w: "inevitable", ipa: "/ɪnˈevɪtəbl/", m: "không thể tránh khỏi", c: "advanced" },
+            { w: "influence", ipa: "/ˈɪnfluəns/", m: "ảnh hưởng", c: "advanced" },
+            { w: "initiative", ipa: "/ɪˈnɪʃətɪv/", m: "sáng kiến, thế chủ động", c: "advanced" },
+            { w: "insight", ipa: "/ˈɪnsaɪt/", m: "sự thấu hiểu sâu sắc", c: "advanced" },
+            { w: "inspire", ipa: "/ɪnˈspaɪər/", m: "truyền cảm hứng", c: "advanced" },
+            { w: "integrate", ipa: "/ˈɪntɪɡreɪt/", m: "tích hợp, hội nhập", c: "advanced" },
+            { w: "interpret", ipa: "/ɪnˈtɜːprɪt/", m: "diễn giải, phiên dịch", c: "advanced" },
+            { w: "justify", ipa: "/ˈdʒʌstɪfaɪ/", m: "biện minh, chứng minh là đúng", c: "advanced" },
+            { w: "maintain", ipa: "/meɪnˈteɪn/", m: "duy trì", c: "advanced" },
+            { w: "mechanism", ipa: "/ˈmekənɪzəm/", m: "cơ chế", c: "advanced" },
+            { w: "motivate", ipa: "/ˈməʊtɪveɪt/", m: "thúc đẩy, tạo động lực", c: "advanced" },
+            { w: "objective", ipa: "/əbˈdʒektɪv/", m: "khách quan, mục tiêu", c: "advanced" },
+            { w: "obtain", ipa: "/əbˈteɪn/", m: "đạt được, thu được", c: "advanced" },
+            { w: "obvious", ipa: "/ˈɒbviəs/", m: "rõ ràng, hiển nhiên", c: "advanced" },
+            { w: "outcome", ipa: "/ˈaʊtkʌm/", m: "kết quả", c: "advanced" },
+            { w: "overcome", ipa: "/ˌəʊvəˈkʌm/", m: "vượt qua", c: "advanced" },
+            { w: "perceive", ipa: "/pəˈsiːv/", m: "nhận thức, cảm nhận", c: "advanced" },
+            { w: "perspective", ipa: "/pəˈspektɪv/", m: "góc nhìn, quan điểm", c: "advanced" },
+            { w: "phenomenon", ipa: "/fəˈnɒmɪnən/", m: "hiện tượng", c: "advanced" },
+            { w: "potential", ipa: "/pəˈtenʃl/", m: "tiềm năng", c: "advanced" },
+            { w: "principle", ipa: "/ˈprɪnsəpl/", m: "nguyên tắc, nguyên lý", c: "advanced" },
+            { w: "priority", ipa: "/praɪˈɒrəti/", m: "sự ưu tiên", c: "advanced" },
+            { w: "pursue", ipa: "/pəˈsjuː/", m: "theo đuổi", c: "advanced" },
+            { w: "relevant", ipa: "/ˈreləvənt/", m: "liên quan, thích hợp", c: "advanced" },
+            { w: "reliable", ipa: "/rɪˈlaɪəbl/", m: "đáng tin cậy", c: "advanced" },
+            { w: "require", ipa: "/rɪˈkwaɪər/", m: "đòi hỏi, yêu cầu", c: "advanced" },
+            { w: "resolve", ipa: "/rɪˈzɒlv/", m: "giải quyết, kiên quyết", c: "advanced" },
+            { w: "significant", ipa: "/sɪɡˈnɪfɪkənt/", m: "đáng kể, quan trọng", c: "advanced" },
+            { w: "sustainable", ipa: "/səˈsteɪnəbl/", m: "bền vững", c: "advanced" },
+            { w: "transform", ipa: "/trænsˈfɔːm/", m: "biến đổi, chuyển hóa", c: "advanced" },
+            { w: "ultimate", ipa: "/ˈʌltɪmət/", m: "cuối cùng, tối thượng", c: "advanced" },
+            { w: "utilize", ipa: "/ˈjuːtəlaɪz/", m: "tận dụng, sử dụng", c: "advanced" }
+        ];
+
+        const CAT_MAP = {
+            1: "basic",
+            2: "business",
+            3: "lifestyle",
+            4: "tech",
+            5: "advanced"
+        };
+
+        if (Array.isArray(window.VOCAB_3000) && window.VOCAB_3000.length > 0) {
+            const existingWords = new Set(VOCABULARY_DB.map(item => (item.w || "").toLowerCase()));
+            const extraWords = window.VOCAB_3000
+            .filter(item => item && item.w && !existingWords.has(item.w.toLowerCase()))
+            .map(item => ({
+            w: item.w,
+            ipa: item.ipa || "",
+            m: item.m || item.vi || "",
+            c: item.c || CAT_MAP[item.cat] || "basic"
+            }));
+            VOCABULARY_DB.push(...extraWords);
+        }
+
+        const CATEGORIES = [
+            { id: "all", name: "Tất Cả Từ Vựng", icon: "ph-globe", color: "cyan" },
+            { id: "basic", name: "Giao Tiếp Cơ Bản", icon: "ph-chat-circle-dots", color: "emerald" },
+            { id: "business", name: "Công Sở & Kinh Doanh", icon: "ph-briefcase", color: "amber" },
+            { id: "lifestyle", name: "Du Lịch & Đời Sống", icon: "ph-airplane-tilt", color: "rose" },
+            { id: "tech", name: "Công Nghệ & Khoa Học", icon: "ph-cpu", color: "sky" },
+            { id: "advanced", name: "Nâng Cao & Học Thuật", icon: "ph-graduation-cap", color: "purple" }
+        ];
+
+        /**
+         * ============================================================================
+         * 2. HỆ THỐNG ÂM THANH BÀN PHÍM CƠ (WEB AUDIO API) & GIỌNG ĐỌC (WEB SPEECH API)
+         * ============================================================================
+         */
+        class SoundEngine {
+            constructor() {
+                this.ctx = null;
+                this.sfxEnabled = true;
+                this.ttsEnabled = true;
+                this.voices = [];
+                this.selectedVoiceURI = "";
+                this.speechRate = 1.0;
+                this.lastSpokenItem = null;
+
+                this.initVoices();
+            }
+
+            initAudioContext() {
+                if (!this.ctx) {
+                    const AudioContext = window.AudioContext || window.webkitAudioContext;
+                    this.ctx = new AudioContext();
+                }
+                if (this.ctx.state === 'suspended') {
+                    this.ctx.resume();
+                }
+            }
+
+            // Tiếng gõ phím cơ (Mechanical Switch Thock/Click)
+            playKeyClick() {
+                if (!this.sfxEnabled) return;
+                try {
+                    this.initAudioContext();
+                    const now = this.ctx.currentTime;
+
+                    // Tạo tiếng click tần số cao nhẹ
+                    const osc = this.ctx.createOscillator();
+                    const gain = this.ctx.createGain();
+                    osc.type = 'triangle';
+                    osc.frequency.setValueAtTime(1200 + Math.random() * 300, now);
+                    osc.frequency.exponentialRampToValueAtTime(180, now + 0.035);
+
+                    gain.gain.setValueAtTime(0.18, now);
+                    gain.gain.exponentialRampToValueAtTime(0.001, now + 0.035);
+
+                    osc.connect(gain);
+                    gain.connect(this.ctx.destination);
+                    osc.start(now);
+                    osc.stop(now + 0.04);
+
+                    // Tạo tiếng "thock" trầm của đáy phím
+                    const subOsc = this.ctx.createOscillator();
+                    const subGain = this.ctx.createGain();
+                    subOsc.type = 'sine';
+                    subOsc.frequency.setValueAtTime(240, now);
+                    subOsc.frequency.exponentialRampToValueAtTime(75, now + 0.045);
+
+                    subGain.gain.setValueAtTime(0.22, now);
+                    subGain.gain.exponentialRampToValueAtTime(0.001, now + 0.045);
+
+                    subOsc.connect(subGain);
+                    subGain.connect(this.ctx.destination);
+                    subOsc.start(now);
+                    subOsc.stop(now + 0.05);
+                } catch (e) { /* Bỏ qua lỗi trình duyệt chặn audio trước tương tác */ }
+            }
+
+            // Âm thanh gõ sai phím
+            playErrorSound() {
+                if (!this.sfxEnabled) return;
+                try {
+                    this.initAudioContext();
+                    const now = this.ctx.currentTime;
+                    const osc = this.ctx.createOscillator();
+                    const gain = this.ctx.createGain();
+
+                    osc.type = 'sawtooth';
+                    osc.frequency.setValueAtTime(150, now);
+                    osc.frequency.linearRampToValueAtTime(110, now + 0.12);
+
+                    gain.gain.setValueAtTime(0.14, now);
+                    gain.gain.exponentialRampToValueAtTime(0.001, now + 0.12);
+
+                    osc.connect(gain);
+                    gain.connect(this.ctx.destination);
+                    osc.start(now);
+                    osc.stop(now + 0.13);
+                } catch (e) {}
+            }
+
+            // Âm thanh hoàn thành từ (Chime sáng lấp lánh theo Combo)
+            playWordComplete(combo = 1) {
+                if (!this.sfxEnabled) return;
+                try {
+                    this.initAudioContext();
+                    const now = this.ctx.currentTime;
+                    const baseFreq = Math.min(523.25 + (combo * 18), 1046.5); // C5 tăng dần theo combo
+
+                    [baseFreq, baseFreq * 1.25].forEach((freq, idx) => {
+                        const osc = this.ctx.createOscillator();
+                        const gain = this.ctx.createGain();
+                        osc.type = 'sine';
+                        osc.frequency.setValueAtTime(freq, now + idx * 0.045);
+
+                        gain.gain.setValueAtTime(0.15, now + idx * 0.045);
+                        gain.gain.exponentialRampToValueAtTime(0.001, now + idx * 0.045 + 0.18);
+
+                        osc.connect(gain);
+                        gain.connect(this.ctx.destination);
+                        osc.start(now + idx * 0.045);
+                        osc.stop(now + idx * 0.045 + 0.2);
+                    });
+                } catch (e) {}
+            }
+
+            // Âm thanh mất mạng khi từ chạm đáy
+            playMissSound() {
+                if (!this.sfxEnabled) return;
+                try {
+                    this.initAudioContext();
+                    const now = this.ctx.currentTime;
+                    const osc = this.ctx.createOscillator();
+                    const gain = this.ctx.createGain();
+
+                    osc.type = 'triangle';
+                    osc.frequency.setValueAtTime(220, now);
+                    osc.frequency.exponentialRampToValueAtTime(65, now + 0.35);
+
+                    gain.gain.setValueAtTime(0.25, now);
+                    gain.gain.exponentialRampToValueAtTime(0.001, now + 0.35);
+
+                    osc.connect(gain);
+                    gain.connect(this.ctx.destination);
+                    osc.start(now);
+                    osc.stop(now + 0.36);
+                } catch (e) {}
+            }
+
+            // Khởi tạo danh sách giọng đọc tiếng Anh từ trình duyệt
+            initVoices() {
+                const load = () => {
+                    if (!('speechSynthesis' in window)) return;
+                    const allVoices = window.speechSynthesis.getVoices();
+                    this.voices = allVoices.filter(v => v.lang.toLowerCase().startsWith('en'));
+                    if (this.voices.length === 0) this.voices = allVoices;
+
+                    const selectEl = document.getElementById('voiceSelect');
+                    if (!selectEl || this.voices.length === 0) return;
+
+                    // Ưu tiên Samantha (en-US), không có thì dùng giọng en-US khác
+                    const chosen = this.voices.find(v => v.name.includes('Samantha') && v.lang === 'en-US')
+                        || this.voices.find(v => v.lang === 'en-US')
+                        || this.voices[0];
+                    this.selectedVoiceURI = chosen.voiceURI;
+
+                    selectEl.innerHTML = '';
+                    this.voices.forEach(voice => {
+                        const opt = document.createElement('option');
+                        opt.value = voice.voiceURI;
+                        opt.textContent = `${voice.name} (${voice.lang})`;
+                        opt.selected = voice.voiceURI === this.selectedVoiceURI;
+                        selectEl.appendChild(opt);
+                    });
+                };
+
+                load();
+                if ('speechSynthesis' in window) {
+                    window.speechSynthesis.onvoiceschanged = load;
+                }
+            } 
+
+            // Phát âm từ tiếng Anh
+            speak(wordObj, force = false) {
+                if (!wordObj) return;
+                this.lastSpokenItem = wordObj;
+
+                const replayBtn = document.getElementById('replayLastWordBtn');
+                const lastLabel = document.getElementById('lastWordLabel');
+                if (replayBtn && lastLabel) {
+                    replayBtn.disabled = false;
+                    lastLabel.textContent = wordObj.w;
+                }
+
+                showPronunciationToast(wordObj);
+
+                if (!this.ttsEnabled && !force) return;
+                if (!('speechSynthesis' in window)) return;
+
+                try {
+                    window.speechSynthesis.cancel();
+
+                    const utterance = new SpeechSynthesisUtterance(wordObj.w);
+                    utterance.lang = 'en-US';
+                    utterance.rate = this.speechRate;
+                    utterance.pitch = 1.0;
+
+                    const chosen = this.voices.find(v => v.voiceURI === this.selectedVoiceURI);
+                    if (chosen) utterance.voice = chosen;
+
+                    window.speechSynthesis.speak(utterance);
+                } catch (e) {
+                    console.warn("Lỗi phát âm SpeechSynthesis:", e);
+                }
+            }
+        }
+
+        const soundEngine = new SoundEngine();
+
+        /**
+         * ============================================================================
+         * 3. HIỆU ỨNG HẠT NỔ (PARTICLE EXPLOSION ENGINE)
+         * ============================================================================
+         */
+        const particleCanvas = document.getElementById('particleCanvas');
+        const pCtx = particleCanvas.getContext('2d');
+        let particles = [];
+
+        function resizeCanvas() {
+            particleCanvas.width = window.innerWidth;
+            particleCanvas.height = window.innerHeight;
+        }
+        window.addEventListener('resize', resizeCanvas);
+        resizeCanvas();
+
+        function createExplosion(x, y, color = '#22d3ee', count = 28) {
+            const palette = [color, '#a855f7', '#34d399', '#fbbf24', '#ffffff'];
+            for (let i = 0; i < count; i++) {
+                const angle = (Math.PI * 2 * i) / count + (Math.random() - 0.5) * 0.5;
+                const speed = 2 + Math.random() * 6.5;
+                particles.push({
+                    x,
+                    y,
+                    vx: Math.cos(angle) * speed,
+                    vy: Math.sin(angle) * speed - 1.5,
+                    size: 2.5 + Math.random() * 4,
+                    color: palette[Math.floor(Math.random() * palette.length)],
+                    alpha: 1,
+                    decay: 0.018 + Math.random() * 0.02
+                });
+            }
+        }
+
+        function updateAndDrawParticles() {
+            pCtx.clearRect(0, 0, particleCanvas.width, particleCanvas.height);
+            for (let i = particles.length - 1; i >= 0; i--) {
+                const p = particles[i];
+                p.x += p.vx;
+                p.y += p.vy;
+                p.vy += 0.14; // Trọng lực nhẹ
+                p.alpha -= p.decay;
+
+                if (p.alpha <= 0) {
+                    particles.splice(i, 1);
+                    continue;
+                }
+
+                pCtx.save();
+                pCtx.globalAlpha = p.alpha;
+                pCtx.fillStyle = p.color;
+                pCtx.shadowBlur = 10;
+                pCtx.shadowColor = p.color;
+                pCtx.beginPath();
+                pCtx.arc(p.x, p.y, p.size, 0, Math.PI * 2);
+                pCtx.fill();
+                pCtx.restore();
+            }
+        }
+
+        /**
+         * ============================================================================
+         * 4. TRẠNG THÁI & LOGIC TRÒ CHƠI CHÍNH (GAME ENGINE)
+         * ============================================================================
+         */
+        let speedMul = 1;
+        const SPEED_PRESETS = {
+            chill: { baseSpeed: 30, spawnInterval: 3000, speedScale: 0 },
+            normal: { baseSpeed: 50, spawnInterval: 2500, speedScale: 0 },
+            fast: { baseSpeed: 70, spawnInterval: 2000, speedScale: 0 },
+            progressive: { baseSpeed: 50, spawnInterval: 2000, speedScale: 0.45 }
+        };
+
+        let gameState = {
+            status: 'menu', // 'menu' | 'playing' | 'paused' | 'gameover'
+            category: 'all',
+            speedMode: 'normal',
+            score: 0,
+            combo: 0,
+            maxCombo: 0,
+            lives: 5,
+            maxLives: 5,
+            activeWords: [], // Mảng các từ đang rơi trên màn hình
+            lockedWordId: null, // ID của từ người chơi đang gõ dở
+            typedBuffer: '', // Chuỗi ký tự đã gõ đúng cho từ đang khóa
+            learnedWords: [], // Danh sách từ đã hoàn thành trong lượt chơi
+            missedWords: [], // Danh sách từ bị rơi mất trong lượt chơi
+            totalKeystrokes: 0,
+            correctKeystrokes: 0,
+            startTime: 0,
+            pausedDuration: 0,
+            lastPauseTime: 0,
+            lastFrameTime: 0,
+            spawnTimer: 0,
+            wordIdCounter: 1,
+            pool: []
+        };
+
+        // Khởi tạo giao diện chọn chủ đề khi tải trang
+        function initCategoryUI() {
+            const container = document.getElementById('categorySelector');
+            container.innerHTML = '';
+            CATEGORIES.forEach(cat => {
+                const count = cat.id === 'all' 
+                    ? VOCABULARY_DB.length 
+                    : VOCABULARY_DB.filter(item => item.c === cat.id).length;
+
+                const isSelected = gameState.category === cat.id;
+                const btn = document.createElement('button');
+                btn.type = 'button';
+                btn.onclick = () => selectCategory(cat.id);
+                btn.className = `cat-opt btn-vibe p-2.5 rounded-xl border text-left transition-all ${
+                    isSelected 
+                    ? 'border-2 border-cyan-400 bg-cyan-950/40' 
+                    : 'border-slate-700 bg-slate-900/80 hover:border-slate-500'
+                }`;
+                btn.innerHTML = `
+                    <div class="flex items-center justify-between mb-1">
+                        <i class="ph-fill ${cat.icon} text-base sm:text-lg text-cyan-400"></i>
+                        <span class="text-[10px] font-mono-code px-1.5 py-0.5 rounded bg-slate-800 text-slate-300">${count}</span>
+                    </div>
+                    <div class="font-bold text-xs text-white truncate">${cat.name}</div>
+                `;
+                container.appendChild(btn);
+            });
+            updateVocabCountBadge();
+        }
+
+        function selectCategory(catId) {
+            gameState.category = catId;
+            initCategoryUI();
+        }
+
+        function updateVocabCountBadge() {
+            const count = gameState.category === 'all' 
+                ? VOCABULARY_DB.length 
+                : VOCABULARY_DB.filter(item => item.c === gameState.category).length;
+            const catObj = CATEGORIES.find(c => c.id === gameState.category);
+            document.getElementById('vocabCountBadge').textContent = `${catObj.name} (${count} từ)`;
+        }
+
+        function selectSpeed(mode) {
+            gameState.speedMode = mode;
+            document.querySelectorAll('.speed-opt').forEach(btn => {
+                const isMatch = btn.dataset.speed === mode;
+                btn.className = isMatch
+                    ? 'speed-opt btn-vibe p-2.5 rounded-xl border-2 border-cyan-400 bg-cyan-950/40 text-left'
+                    : 'speed-opt btn-vibe p-2.5 rounded-xl border border-slate-700 bg-slate-900/80 text-left hover:border-slate-500';
+            });
+        }
+
+        // Trộn mảng ngẫu nhiên (Fisher-Yates Shuffle)
+        function shuffleArray(array) {
+            const arr = [...array];
+            for (let i = arr.length - 1; i > 0; i--) {
+                const j = Math.floor(Math.random() * (i + 1));
+                [arr[i], arr[j]] = [arr[j], arr[i]];
+            }
+            return arr;
+        }
+
+        function getNextWordFromPool() {
+            if (gameState.pool.length === 0) {
+                const filtered = gameState.category === 'all'
+                    ? VOCABULARY_DB
+                    : VOCABULARY_DB.filter(item => item.c === gameState.category);
+                gameState.pool = shuffleArray(filtered);
+            }
+            // Tránh sinh từ trùng chữ cái đầu với các từ đang rơi trên màn hình để dễ khóa mục tiêu
+            const activeFirstChars = new Set(gameState.activeWords.map(w => w.data.w[0].toLowerCase()));
+            const uniqueIdx = gameState.pool.findIndex(item => !activeFirstChars.has(item.w[0].toLowerCase()));
+            if (uniqueIdx !== -1) {
+                return gameState.pool.splice(uniqueIdx, 1)[0];
+            }
+            return gameState.pool.pop();
+        }
+
+        // Bắt đầu ván chơi mới
+        function startGame() {
+            soundEngine.initAudioContext();
+
+            // Reset toàn bộ thông số
+            gameState.status = 'playing';
+            gameState.score = 0;
+            gameState.combo = 0;
+            gameState.maxCombo = 0;
+            gameState.lives = gameState.maxLives;
+            gameState.activeWords = [];
+            gameState.lockedWordId = null;
+            gameState.typedBuffer = '';
+            gameState.learnedWords = [];
+            gameState.missedWords = [];
+            gameState.totalKeystrokes = 0;
+            gameState.correctKeystrokes = 0;
+            gameState.startTime = performance.now();
+            gameState.pausedDuration = 0;
+            gameState.lastFrameTime = performance.now();
+            gameState.spawnTimer = 9999; // Sinh ngay từ đầu tiên
+            gameState.pool = [];
+
+            // Xóa DOM từ cũ
+            document.getElementById('wordsContainer').innerHTML = '';
+            updateHUD();
+            updateActiveTypingUI();
+
+            // Ẩn các overlay & hiện nút Pause
+            document.getElementById('startScreen').classList.add('hidden');
+            document.getElementById('gameOverScreen').classList.add('hidden');
+            document.getElementById('gameOverScreen').classList.remove('flex');
+            document.getElementById('pauseScreen').classList.add('hidden');
+            document.getElementById('pauseScreen').classList.remove('flex');
+            document.getElementById('pauseBtn').classList.remove('hidden');
+
+            focusMobileInput();
+        }
+
+        // Sinh một từ mới rơi từ trên xuống
+        function spawnWord() {
+            const arena = document.getElementById('gameArena');
+            const arenaWidth = arena.clientWidth;
+            const wordData = getNextWordFromPool();
+            if (!wordData) return;
+
+            const id = gameState.wordIdCounter++;
+            // Tính toán tọa độ X an toàn (tránh tràn mép trái/phải màn hình)
+            const margin = Math.min(130, arenaWidth * 0.18);
+            let x = margin + Math.random() * (arenaWidth - margin * 2);
+
+            // Tránh đè lên các từ vừa mới sinh ở phía trên cùng
+            const topWords = gameState.activeWords.filter(w => w.y < 110);
+            for (let attempt = 0; attempt < 8; attempt++) {
+                const tooClose = topWords.some(w => Math.abs(w.x - x) < 150);
+                if (!tooClose) break;
+                x = margin + Math.random() * (arenaWidth - margin * 2);
+            }
+
+            const preset = SPEED_PRESETS[gameState.speedMode];
+            const bonusSpeed = gameState.speedMode === 'progressive' 
+                ? Math.min(85, gameState.learnedWords.length * preset.speedScale * 2.5) 
+                : 0;
+            // Từ dài rơi chậm hơn một chút để cân bằng trải nghiệm
+            const lengthFactor = Math.max(0.78, 1.12 - wordData.w.length * 0.03);
+            const speed = (preset.baseSpeed + bonusSpeed) * lengthFactor;
+
+            // Tạo phần tử DOM cho thẻ từ
+            const card = document.createElement('div');
+            card.id = `word-card-${id}`;
+            card.className = 'falling-word-card px-3.5 py-2 rounded-2xl bg-slate-900/90 border border-slate-700/90 shadow-lg backdrop-blur-md text-center min-w-[115px] sm:min-w-[140px]';
+            card.style.left = `${x}px`;
+            card.style.top = `-75px`;
+
+            card.innerHTML = `
+                <div class="word-letters font-mono-code font-extrabold text-base sm:text-xl tracking-wider text-white mb-0.5">
+                    ${renderWordLettersHTML(wordData.w, '')}
+                </div>
+                <div class="text-[11px] sm:text-xs font-medium text-slate-300 leading-tight">
+                    ${wordData.m}
+                </div>
+            `;
+
+            document.getElementById('wordsContainer').appendChild(card);
+
+            gameState.activeWords.push({
+                id,
+                data: wordData,
+                x,
+                y: -75,
+                speed,
+                el: card
+            });
+        }
+
+        // Render từng chữ cái của từ (chữ đã gõ sáng màu xanh/vàng)
+        function renderWordLettersHTML(fullWord, typedPrefix) {
+            let html = '';
+            for (let i = 0; i < fullWord.length; i++) {
+                const ch = fullWord[i];
+                if (i < typedPrefix.length) {
+                    html += `<span class="text-cyan-400 drop-shadow-[0_0_8px_rgba(34,211,238,0.85)]">${ch}</span>`;
+                } else if (i === typedPrefix.length && typedPrefix.length > 0) {
+                    html += `<span class="text-amber-300 underline decoration-amber-400 decoration-2 underline-offset-4">${ch}</span>`;
+                } else {
+                    html += `<span class="text-slate-100">${ch}</span>`;
+                }
+            }
+            return html;
+        }
+
+        // Xử lý sự kiện gõ phím của người chơi
+        function handleKeyInput(key) {
+            if (gameState.status !== 'playing') return;
+
+            // Chỉ nhận chữ cái a-z
+            if (!/^[a-zA-Z]$/.test(key)) return;
+            const char = key.toLowerCase();
+            gameState.totalKeystrokes++;
+
+            // Trường hợp 1: Đang khóa một từ cụ thể
+            if (gameState.lockedWordId !== null) {
+                const targetObj = gameState.activeWords.find(w => w.id === gameState.lockedWordId);
+                if (!targetObj) {
+                    gameState.lockedWordId = null;
+                    gameState.typedBuffer = '';
+                } else {
+                    const expectedChar = targetObj.data.w[gameState.typedBuffer.length].toLowerCase();
+                    if (char === expectedChar) {
+                        gameState.correctKeystrokes++;
+                        gameState.typedBuffer += char;
+                        soundEngine.playKeyClick();
+                        updateWordCardVisual(targetObj);
+                        updateActiveTypingUI();
+
+                        // Kiểm tra hoàn thành từ!
+                        if (gameState.typedBuffer.length === targetObj.data.w.length) {
+                            completeWord(targetObj);
+                        }
+                    } else {
+                        // Gõ nhầm ký tự
+                        gameState.combo = 0;
+                        soundEngine.playErrorSound();
+                        triggerCardShake(targetObj.el);
+                        updateHUD();
+                    }
+                    return;
+                }
+            }
+
+            // Trường hợp 2: Chưa khóa từ nào -> Tìm từ đang rơi thấp nhất (nguy hiểm nhất) bắt đầu bằng ký tự này
+            const candidates = gameState.activeWords
+                .filter(w => w.data.w[0].toLowerCase() === char)
+                .sort((a, b) => b.y - a.y);
+
+            if (candidates.length > 0) {
+                const targetObj = candidates[0];
+                gameState.lockedWordId = targetObj.id;
+                gameState.typedBuffer = char;
+                gameState.correctKeystrokes++;
+                soundEngine.playKeyClick();
+
+                targetObj.el.classList.add('locked');
+                updateWordCardVisual(targetObj);
+                updateActiveTypingUI();
+
+                // Nếu từ chỉ có 1 chữ cái
+                if (gameState.typedBuffer.length === targetObj.data.w.length) {
+                    completeWord(targetObj);
+                }
+            } else {
+                // Không có từ nào khớp chữ cái đầu
+                gameState.combo = 0;
+                soundEngine.playErrorSound();
+                updateHUD();
+            }
+        }
+
+        function updateWordCardVisual(wordObj) {
+            const lettersDiv = wordObj.el.querySelector('.word-letters');
+            if (lettersDiv) {
+                lettersDiv.innerHTML = renderWordLettersHTML(wordObj.data.w, gameState.typedBuffer);
+            }
+        }
+
+        function triggerCardShake(el) {
+            el.classList.remove('shake-card');
+            void el.offsetWidth; // Force reflow
+            el.classList.add('shake-card');
+        }
+
+        // Hoàn thành gõ 1 từ: Phát nổ + Cộng điểm + Tự động đọc phát âm!
+        function completeWord(wordObj) {
+            const rect = wordObj.el.getBoundingClientRect();
+            const centerX = rect.left + rect.width / 2;
+            const centerY = rect.top + rect.height / 2;
+
+            // 1. Hiệu ứng hạt nổ
+            createExplosion(centerX, centerY, '#22d3ee', 32);
+
+            // 2. Tính điểm & Combo
+            gameState.combo++;
+            if (gameState.combo > gameState.maxCombo) {
+                gameState.maxCombo = gameState.combo;
+            }
+            const wordPoints = (wordObj.data.w.length * 10) + Math.min(gameState.combo * 5, 100);
+            gameState.score += wordPoints;
+
+            // Hiển thị điểm bay lên
+            spawnFloatingScore(wordObj.x, wordObj.y, `+${wordPoints}`);
+
+            // 3. Lưu vào danh sách từ đã học (tránh trùng lặp)
+            if (!gameState.learnedWords.some(item => item.w === wordObj.data.w)) {
+                gameState.learnedWords.unshift(wordObj.data);
+            }
+
+            // 4. Âm thanh hoàn thành & TỰ ĐỘNG ĐỌC PHÁT ÂM TIẾNG ANH
+            soundEngine.playWordComplete(gameState.combo);
+            soundEngine.speak(wordObj.data);
+
+            // 5. Xóa từ khỏi màn hình & reset khóa mục tiêu
+            wordObj.el.remove();
+            gameState.activeWords = gameState.activeWords.filter(w => w.id !== wordObj.id);
+            gameState.lockedWordId = null;
+            gameState.typedBuffer = '';
+
+            updateHUD();
+            updateActiveTypingUI();
+        }
+
+        function spawnFloatingScore(x, y, text) {
+            const arena = document.getElementById('gameArena');
+            const popup = document.createElement('div');
+            popup.className = 'floating-popup font-mono-code font-extrabold text-base sm:text-lg text-emerald-400 drop-shadow-[0_2px_8px_rgba(16,185,129,0.8)]';
+            popup.style.left = `${x}px`;
+            popup.style.top = `${y}px`;
+            popup.textContent = text;
+            arena.appendChild(popup);
+            setTimeout(() => popup.remove(), 850);
+        }
+
+        // Vòng lặp cập nhật game (60 FPS)
+        function gameLoop(timestamp) {
+            updateAndDrawParticles();
+
+            if (gameState.status === 'playing') {
+                const dt = (timestamp - gameState.lastFrameTime) / 1000;
+                gameState.lastFrameTime = timestamp;
+
+                const arena = document.getElementById('gameArena');
+                const maxHeight = arena.clientHeight - 12;
+
+                // Bộ đếm thời gian sinh từ mới
+                const preset = SPEED_PRESETS[gameState.speedMode];
+                const dynamicInterval = gameState.speedMode === 'progressive'
+                    ? Math.max(950, preset.spawnInterval - gameState.learnedWords.length * 25)
+                    : preset.spawnInterval;
+
+                gameState.spawnTimer += dt * 1000;
+                if (gameState.spawnTimer >= dynamicInterval / speedMul || gameState.activeWords.length === 0) {
+                    spawnWord();
+                    gameState.spawnTimer = 0;
+                }
+
+                // Cập nhật vị trí rơi của từng từ
+                for (let i = gameState.activeWords.length - 1; i >= 0; i--) {
+                    const w = gameState.activeWords[i];
+                    w.y += w.speed * speedMul * dt;
+                    w.el.style.top = `${w.y}px`;
+
+                    // Kiểm tra từ chạm vạch đỏ dưới đáy
+                    if (w.y + w.el.offsetHeight >= maxHeight) {
+                        handleWordMissed(w);
+                    }
+                }
+
+                // Cập nhật WPM định kỳ
+                updateHUD();
+            } else {
+                gameState.lastFrameTime = timestamp;
+            }
+
+            requestAnimationFrame(gameLoop);
+        }
+
+        // Xử lý khi từ rơi chạm đáy mà chưa gõ xong
+        function handleWordMissed(wordObj) {
+            const rect = wordObj.el.getBoundingClientRect();
+            createExplosion(rect.left + rect.width / 2, rect.top, '#f43f5e', 20);
+            soundEngine.playMissSound();
+
+            // Lưu vào danh sách từ chưa thuộc để cuối giờ ôn tập
+            if (!gameState.missedWords.some(item => item.w === wordObj.data.w) &&
+                !gameState.learnedWords.some(item => item.w === wordObj.data.w)) {
+                gameState.missedWords.push(wordObj.data);
+            }
+
+            if (gameState.lockedWordId === wordObj.id) {
+                gameState.lockedWordId = null;
+                gameState.typedBuffer = '';
+                updateActiveTypingUI();
+            }
+
+            wordObj.el.remove();
+            gameState.activeWords = gameState.activeWords.filter(w => w.id !== wordObj.id);
+
+            gameState.lives--;
+            gameState.combo = 0;
+            updateHUD();
+
+            if (gameState.lives <= 0) {
+                endGame();
+            }
+        }
+
+        // Tính tốc độ gõ WPM thực tế
+        function calculateWPM() {
+            if (!gameState.startTime) return 0;
+            const now = gameState.status === 'paused' ? gameState.lastPauseTime : performance.now();
+            const elapsedMinutes = (now - gameState.startTime - gameState.pausedDuration) / 60000;
+            if (elapsedMinutes <= 0.02) return 0;
+            // Chuẩn quốc tế: 1 từ = 5 ký tự gõ đúng
+            return Math.round((gameState.correctKeystrokes / 5) / elapsedMinutes);
+        }
+
+        function calculateAccuracy() {
+            if (gameState.totalKeystrokes === 0) return 100;
+            return Math.round((gameState.correctKeystrokes / gameState.totalKeystrokes) * 100);
+        }
+
+        // Cập nhật thanh chỉ số HUD
+        function updateHUD() {
+            document.getElementById('scoreDisplay').textContent = gameState.score.toLocaleString();
+            document.getElementById('comboDisplay').textContent = `${gameState.combo}x`;
+            document.getElementById('wpmDisplay').textContent = `${calculateWPM()} WPM`;
+
+            const livesContainer = document.getElementById('livesDisplay');
+            let heartsHTML = '';
+            for (let i = 0; i < gameState.maxLives; i++) {
+                if (i < gameState.lives) {
+                    heartsHTML += '<i class="ph-fill ph-heart text-rose-500 text-base sm:text-lg transition-transform"></i>';
+                } else {
+                    heartsHTML += '<i class="ph-fill ph-heart text-slate-700 text-base sm:text-lg"></i>';
+                }
+            }
+            livesContainer.innerHTML = heartsHTML;
+        }
+
+        function updateActiveTypingUI() {
+            const indicator = document.getElementById('activeTypingIndicator');
+            const bufferText = document.getElementById('typedBufferText');
+            if (gameState.lockedWordId !== null && gameState.typedBuffer.length > 0) {
+                indicator.classList.remove('opacity-0');
+                bufferText.textContent = gameState.typedBuffer;
+            } else {
+                indicator.classList.add('opacity-0');
+                bufferText.textContent = '';
+            }
+        }
+
+        // Hiển thị thông báo từ vừa đọc phát âm ở đầu màn hình
+        let toastTimeout = null;
+        function showPronunciationToast(wordObj) {
+            const toast = document.getElementById('pronunciationToast');
+            document.getElementById('toastWord').textContent = wordObj.w;
+            document.getElementById('toastIpa').textContent = wordObj.ipa;
+            document.getElementById('toastMeaning').textContent = wordObj.m;
+
+            toast.classList.remove('opacity-0', '-translate-y-2');
+            toast.classList.add('opacity-100', 'translate-y-0');
+
+            clearTimeout(toastTimeout);
+            toastTimeout = setTimeout(() => {
+                toast.classList.remove('opacity-100', 'translate-y-0');
+                toast.classList.add('opacity-0', '-translate-y-2');
+            }, 2200);
+        }
+
+        // Tạm dừng / Tiếp tục
+        function togglePause() {
+            if (gameState.status === 'playing') {
+                gameState.status = 'paused';
+                gameState.lastPauseTime = performance.now();
+                document.getElementById('pauseScreen').classList.remove('hidden');
+                document.getElementById('pauseScreen').classList.add('flex');
+                document.getElementById('pauseIcon').className = 'ph-bold ph-play text-base sm:text-lg';
+            } else if (gameState.status === 'paused') {
+                gameState.status = 'playing';
+                gameState.pausedDuration += performance.now() - gameState.lastPauseTime;
+                gameState.lastFrameTime = performance.now();
+                document.getElementById('pauseScreen').classList.add('hidden');
+                document.getElementById('pauseScreen').classList.remove('flex');
+                document.getElementById('pauseIcon').className = 'ph-bold ph-pause text-base sm:text-lg';
+                focusMobileInput();
+            }
+        }
+
+        // Kết thúc ván & Mở bảng thống kê
+        function endGame() {
+            gameState.status = 'gameover';
+            document.getElementById('pauseScreen').classList.add('hidden');
+            document.getElementById('pauseScreen').classList.remove('flex');
+            document.getElementById('pauseBtn').classList.add('hidden');
+
+            // Điền thông số thống kê
+            document.getElementById('finalScore').textContent = gameState.score.toLocaleString();
+            document.getElementById('finalWpm').textContent = `${calculateWPM()} WPM`;
+            document.getElementById('finalAccuracy').textContent = `${calculateAccuracy()}%`;
+            document.getElementById('finalWordsCount').textContent = gameState.learnedWords.length;
+            document.getElementById('finalMaxCombo').textContent = `${gameState.maxCombo}x`;
+
+            // Render danh sách từ vựng đã gõ + từ bị lỡ để ôn tập
+            const listEl = document.getElementById('learnedWordsList');
+            listEl.innerHTML = '';
+
+            const allSessionWords = [
+                ...gameState.learnedWords.map(w => ({ ...w, status: 'learned' })),
+                ...gameState.missedWords.map(w => ({ ...w, status: 'missed' }))
+            ];
+
+            document.getElementById('reviewedCountLabel').textContent = `${allSessionWords.length} từ`;
+
+            if (allSessionWords.length === 0) {
+                listEl.innerHTML = `
+                    <div class="text-center py-8 text-slate-400 text-sm">
+                        Bạn chưa hoàn thành từ nào trong lượt này. Hãy thử lại nhé!
+                    </div>
+                `;
+            } else {
+                allSessionWords.forEach(item => {
+                    const row = document.createElement('div');
+                    row.className = `flex items-center justify-between p-2.5 sm:p-3 rounded-xl border ${
+                        item.status === 'learned' 
+                        ? 'bg-slate-900/90 border-slate-800' 
+                        : 'bg-rose-950/25 border-rose-500/30'
+                    }`;
+
+                    row.innerHTML = `
+                        <div class="flex items-center gap-3 min-w-0">
+                            <span class="w-2 h-2 rounded-full shrink-0 ${item.status === 'learned' ? 'bg-emerald-400' : 'bg-rose-400'}" 
+                                  title="${item.status === 'learned' ? 'Đã thuộc' : 'Cần ôn lại'}"></span>
+                            <div class="truncate">
+                                <div class="flex items-center gap-2">
+                                    <span class="font-mono-code font-bold text-sm sm:text-base text-white">${item.w}</span>
+                                    <span class="text-xs text-slate-400 font-mono-code">${item.ipa}</span>
+                                </div>
+                                <div class="text-xs text-slate-300 truncate">${item.m}</div>
+                            </div>
+                        </div>
+                        <button type="button" class="speak-review-btn btn-vibe shrink-0 ml-2 px-3 py-1.5 rounded-lg bg-cyan-500/15 hover:bg-cyan-500/30 border border-cyan-500/30 text-cyan-300 text-xs font-semibold flex items-center gap-1.5">
+                            <i class="ph-fill ph-speaker-high text-sm"></i> Nghe
+                        </button>
+                    `;
+
+                    row.querySelector('.speak-review-btn').onclick = () => soundEngine.speak(item, true);
+                    listEl.appendChild(row);
+                });
+            }
+
+            const overScreen = document.getElementById('gameOverScreen');
+            overScreen.classList.remove('hidden');
+            overScreen.classList.add('flex');
+        }
+
+        function returnToMenu() {
+            gameState.status = 'menu';
+            document.getElementById('wordsContainer').innerHTML = '';
+            gameState.activeWords = [];
+            document.getElementById('pauseScreen').classList.add('hidden');
+            document.getElementById('pauseScreen').classList.remove('flex');
+            document.getElementById('gameOverScreen').classList.add('hidden');
+            document.getElementById('gameOverScreen').classList.remove('flex');
+            document.getElementById('pauseBtn').classList.add('hidden');
+            document.getElementById('startScreen').classList.remove('hidden');
+        }
+
+        /**
+         * ============================================================================
+         * 5. CÁC HÀM ĐIỀU KHIỂN ÂM THANH & SỰ KIỆN BÀN PHÍM TOÀN CỤC
+         * ============================================================================
+         */
+        function toggleSfx() {
+            soundEngine.sfxEnabled = !soundEngine.sfxEnabled;
+            const btn = document.getElementById('toggleSfxBtn');
+            btn.classList.toggle('text-emerald-400', soundEngine.sfxEnabled);
+            btn.classList.toggle('text-slate-500', !soundEngine.sfxEnabled);
+            if (soundEngine.sfxEnabled) soundEngine.playKeyClick();
+        }
+
+        function toggleTts() {
+            soundEngine.ttsEnabled = !soundEngine.ttsEnabled;
+            const btn = document.getElementById('toggleTtsBtn');
+            btn.classList.toggle('text-cyan-400', soundEngine.ttsEnabled);
+            btn.classList.toggle('text-slate-500', !soundEngine.ttsEnabled);
+        }
+
+        function replayLastSpokenWord() {
+            if (soundEngine.lastSpokenItem) {
+                soundEngine.speak(soundEngine.lastSpokenItem, true);
+            }
+        }
+
+        function openVoiceSettings() {
+            if (gameState.status === 'playing') togglePause();
+            const modal = document.getElementById('voiceSettingsModal');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+        }
+
+        function closeVoiceSettings() {
+            const modal = document.getElementById('voiceSettingsModal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+        }
+
+        function updateVoiceSelection() {
+            const selectEl = document.getElementById('voiceSelect');
+            soundEngine.selectedVoiceURI = selectEl.value;
+        }
+
+        function updateSpeechRate(val) {
+            soundEngine.speechRate = parseFloat(val);
+            document.getElementById('speechRateValue').textContent = `${soundEngine.speechRate.toFixed(1)}x`;
+        }
+
+        function testVoice() {
+            soundEngine.speak({ w: "Pronunciation", ipa: "/prəˌnʌnsiˈeɪʃn/", m: "sự phát âm" }, true);
+        }
+
+        function focusMobileInput() {
+            if (gameState.status === 'playing') {
+                const input = document.getElementById('mobileHiddenInput');
+                input.focus({ preventScroll: true });
+            }
+        }
+
+        // Lắng nghe sự kiện bàn phím vật lý toàn trang
+        window.addEventListener('keydown', (e) => {
+            // Bỏ qua nếu đang mở select box
+            if (document.activeElement && document.activeElement.tagName === 'SELECT') return;
+
+            if (e.key === 'Tab') {
+                e.preventDefault();
+                replayLastSpokenWord();
+                return;
+            }
+
+            if (e.key === 'Escape') {
+                if (!document.getElementById('voiceSettingsModal').classList.contains('hidden')) {
+                    closeVoiceSettings();
+                    return;
+                }
+                if (gameState.status === 'playing') {
+                    // Nếu đang khóa 1 từ thì nhấn ESC để hủy khóa từ đó trước; nếu không khóa từ nào thì tạm dừng game
+                    if (gameState.lockedWordId !== null) {
+                        const lockedObj = gameState.activeWords.find(w => w.id === gameState.lockedWordId);
+                        if (lockedObj) {
+                            lockedObj.el.classList.remove('locked');
+                            gameState.typedBuffer = '';
+                            updateWordCardVisual(lockedObj);
+                        }
+                        gameState.lockedWordId = null;
+                        gameState.typedBuffer = '';
+                        updateActiveTypingUI();
+                    } else {
+                        togglePause();
+                    }
+                } else if (gameState.status === 'paused') {
+                    togglePause();
+                }
+                return;
+            }
+
+            if (gameState.status === 'playing' && !e.ctrlKey && !e.metaKey && !e.altKey) {
+                if (/^[a-zA-Z]$/.test(e.key)) {
+                    e.preventDefault();
+                    handleKeyInput(e.key);
+                }
+            }
+        });
+
+        // Hỗ trợ nhập liệu trên bàn phím ảo điện thoại / tablet
+        document.getElementById('mobileHiddenInput').addEventListener('input', (e) => {
+            const val = e.target.value;
+            if (val && val.length > 0) {
+                const lastChar = val[val.length - 1];
+                handleKeyInput(lastChar);
+            }
+            e.target.value = '';
+        });
+
+        // Khởi chạy ứng dụng khi tải xong
+        window.onload = function () {
+            initCategoryUI();
+            requestAnimationFrame(gameLoop);
+        };
+    </script>
+    <script src="learn-mode.js"></script>
+</body>
+</html>
