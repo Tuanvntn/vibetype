@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-    <title>VibeType 3000 - Học Tiếng Anh Thả Chữ</title>
+    <title>3000 Từ Vựng Thông Dụng- Học Tiếng Anh Thả Chữ</title>
     <!-- Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
     <!-- Google Fonts: Inter & JetBrains Mono -->
@@ -158,7 +158,7 @@
                 <h1 class="font-extrabold text-base sm:text-lg tracking-tight bg-gradient-to-r from-cyan-400 via-sky-300 to-purple-400 bg-clip-text text-transparent">
                     VIBETYPE 3000
                 </h1>
-                <p class="text-[10px] sm:text-xs text-slate-400 hidden sm:block">3000 • Luyện Phím & Phát Âm</p>
+                <p class="text-[10px] sm:text-xs text-slate-400 hidden sm:block">3000 Từ Vựng Thông Dụng • Luyện Phím & Phát Âm</p>
             </div>
         </div>
 
@@ -236,7 +236,7 @@
         <div id="wordsContainer" class="absolute inset-0"></div>
 
         <!-- Hiển thị từ vừa đọc phát âm ở góc trên giữa (Subtle Feedback) -->
-        <div id="pronunciationToast" class="pointer-events-none absolute top-4 left-1/2 -translate-x-1/2 z-20 opacity-0 transition-all duration-300 transform -translate-y-2">
+        <div id="pronunciationToast" class="pointer-events-none absolute top-20 left-1/2 -translate-x-1/2 z-30 opacity-0 transition-all duration-300 transform -translate-y-2 whitespace-nowrap">
             <div class="flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-slate-900/90 border border-cyan-500/40 shadow-lg shadow-cyan-500/10">
                 <i class="ph-fill ph-speaker-high text-cyan-400 animate-pulse"></i>
                 <span id="toastWord" class="font-mono-code font-bold text-cyan-300 text-sm sm:text-base">example</span>
@@ -273,7 +273,10 @@
                     <i class="ph-fill ph-sparkle"></i>3000 VOCABULARY EDITION
                 </div>
                 <h2 class="text-2xl sm:text-4xl font-extrabold tracking-tight text-white mb-2">
-                    Thả Chữ Luyện Phím <span class="bg-gradient-to-r from-cyan-400 to-purple-400 bg-clip-text text-transparent">VibeType</span>
+                    Thả Chữ Luyện Phím 
+                </h2>
+                <h2 class="text-2xl sm:text-4xl font-extrabold tracking-tight text-white mb-2">
+                    <span class="bg-gradient-to-r from-cyan-400 to-purple-400 bg-clip-text text-transparent">3000 Từ Vựng Thông Dụng</span>
                 </h2>
                 <p class="text-xs sm:text-sm text-slate-300 max-w-lg mx-auto leading-relaxed">
                     Gõ chính xác các từ tiếng Anh đang rơi để kích hoạt vụ nổ hạt, ghi nhớ nghĩa tiếng Việt và <strong class="text-cyan-300">tự động nghe phát âm chuẩn bản xứ</strong> ngay lập tức!
@@ -495,7 +498,7 @@
     <script>
         /**
          * ============================================================================
-         * 1. KHO DỮ LIỆU TỪ VỰNG OXFORD 3000 (PHÂN LOẠI CHỦ ĐỀ, IPA & NGHĨA TIẾNG VIỆT)
+         * 1. KHO DỮ LIỆU 3000 TỪ VỰNG THÔNG DỤNG (PHÂN LOẠI CHỦ ĐỀ, IPA & NGHĨA TIẾNG VIỆT)
          * ============================================================================
          */
         // Thay thế mảng cứng cũ bằng dữ liệu từ words-data.js
@@ -1963,7 +1966,7 @@
             const val = e.target.value;
             if (val && val.length > 0) {
                 const lastChar = val[val.length - 1];
-                handleKeyInput(lastChar);
+                handleKeyInput(/[ưƯ]/.test(lastChar) ? 'w' : lastChar);
             }
             e.target.value = '';
         });
@@ -1975,5 +1978,6 @@
         };
     </script>
     <script src="learn-mode.js"></script>
+    <script src="examples-data.js"></script>
 </body>
 </html>

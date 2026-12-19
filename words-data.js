@@ -1,18002 +1,3003 @@
+/* 3000 từ tiếng Anh thông dụng: w = từ, ipa = phiên âm, m = nghĩa, c = chủ đề */
 window.VOCAB_3000 = [
-  {
-    "w": "abandon",
-    "ipa": "/əˈbændən/",
-    "vi": "từ bỏ, ruồng bỏ",
-    "cat": 5
-  },
-  {
-    "w": "ability",
-    "ipa": "/əˈbɪləti/",
-    "vi": "khả năng, năng lực",
-    "cat": 1
-  },
-  {
-    "w": "able",
-    "ipa": "/ˈeɪbəl/",
-    "vi": "có thể, đủ năng lực",
-    "cat": 1
-  },
-  {
-    "w": "about",
-    "ipa": "/əˈbaʊt/",
-    "vi": "khoảng, về",
-    "cat": 1
-  },
-  {
-    "w": "above",
-    "ipa": "/əˈbʌv/",
-    "vi": "ở trên, phía trên",
-    "cat": 1
-  },
-  {
-    "w": "abroad",
-    "ipa": "/əˈbrɔːd/",
-    "vi": "ở nước ngoài",
-    "cat": 3
-  },
-  {
-    "w": "absence",
-    "ipa": "/ˈæbsəns/",
-    "vi": "sự vắng mặt",
-    "cat": 2
-  },
-  {
-    "w": "absolute",
-    "ipa": "/ˈæbsəluːt/",
-    "vi": "tuyệt đối, hoàn toàn",
-    "cat": 5
-  },
-  {
-    "w": "absorb",
-    "ipa": "/əbˈzɔːb/",
-    "vi": "hấp thụ, tiếp thu",
-    "cat": 4
-  },
-  {
-    "w": "abstract",
-    "ipa": "/ˈæbstrækt/",
-    "vi": "trừu tượng, tóm tắt",
-    "cat": 5
-  },
-  {
-    "w": "academic",
-    "ipa": "/ˌækəˈdemɪk/",
-    "vi": "thuộc học thuật",
-    "cat": 5
-  },
-  {
-    "w": "accept",
-    "ipa": "/əkˈsept/",
-    "vi": "chấp nhận, đồng ý",
-    "cat": 1
-  },
-  {
-    "w": "access",
-    "ipa": "/ˈækses/",
-    "vi": "truy cập, tiếp cận",
-    "cat": 4
-  },
-  {
-    "w": "accident",
-    "ipa": "/ˈæksɪdənt/",
-    "vi": "tai nạn, sự tình cờ",
-    "cat": 3
-  },
-  {
-    "w": "account",
-    "ipa": "/əˈkaʊnt/",
-    "vi": "tài khoản, báo cáo",
-    "cat": 2
-  },
-  {
-    "w": "accurate",
-    "ipa": "/ˈækjərət/",
-    "vi": "chính xác",
-    "cat": 4
-  },
-  {
-    "w": "achieve",
-    "ipa": "/əˈtʃiːv/",
-    "vi": "đạt được, hoàn thành",
-    "cat": 2
-  },
-  {
-    "w": "acid",
-    "ipa": "/ˈæsɪd/",
-    "vi": "axit, chua",
-    "cat": 4
-  },
-  {
-    "w": "acknowledge",
-    "ipa": "/əkˈnɒlɪdʒ/",
-    "vi": "công nhận, thừa nhận",
-    "cat": 5
-  },
-  {
-    "w": "acquire",
-    "ipa": "/əˈkwaɪər/",
-    "vi": "thu được, lĩnh hội",
-    "cat": 5
-  },
-  {
-    "w": "across",
-    "ipa": "/əˈkrɒs/",
-    "vi": "băng qua, khắp",
-    "cat": 3
-  },
-  {
-    "w": "action",
-    "ipa": "/ˈækʃən/",
-    "vi": "hành động",
-    "cat": 1
-  },
-  {
-    "w": "active",
-    "ipa": "/ˈæktɪv/",
-    "vi": "chủ động, năng động",
-    "cat": 1
-  },
-  {
-    "w": "actor",
-    "ipa": "/ˈæktər/",
-    "vi": "diễn viên nam",
-    "cat": 3
-  },
-  {
-    "w": "actual",
-    "ipa": "/ˈæktʃuəl/",
-    "vi": "thực tế, có thật",
-    "cat": 2
-  },
-  {
-    "w": "adapt",
-    "ipa": "/əˈdæpt/",
-    "vi": "thích nghi, điều chỉnh",
-    "cat": 4
-  },
-  {
-    "w": "add",
-    "ipa": "/æd/",
-    "vi": "thêm vào, cộng",
-    "cat": 1
-  },
-  {
-    "w": "address",
-    "ipa": "/əˈdres/",
-    "vi": "địa chỉ, phát biểu",
-    "cat": 2
-  },
-  {
-    "w": "adjust",
-    "ipa": "/əˈdʒʌst/",
-    "vi": "điều chỉnh, căn chỉnh",
-    "cat": 4
-  },
-  {
-    "w": "administer",
-    "ipa": "/ədˈmɪnɪstər/",
-    "vi": "quản lý, điều hành",
-    "cat": 2
-  },
-  {
-    "w": "admire",
-    "ipa": "/ədˈmaɪər/",
-    "vi": "ngưỡng mộ, khâm phục",
-    "cat": 1
-  },
-  {
-    "w": "admit",
-    "ipa": "/ədˈmɪt/",
-    "vi": "thừa nhận, cho vào",
-    "cat": 2
-  },
-  {
-    "w": "adopt",
-    "ipa": "/əˈdɒpt/",
-    "vi": "nhận nuôi, áp dụng",
-    "cat": 5
-  },
-  {
-    "w": "adult",
-    "ipa": "/ˈædʌlt/",
-    "vi": "người trưởng thành",
-    "cat": 3
-  },
-  {
-    "w": "advance",
-    "ipa": "/ədˈvɑːns/",
-    "vi": "tiến bộ, ứng trước",
-    "cat": 2
-  },
-  {
-    "w": "advantage",
-    "ipa": "/ədˈvɑːntɪdʒ/",
-    "vi": "lợi thế, ưu điểm",
-    "cat": 2
-  },
-  {
-    "w": "adventure",
-    "ipa": "/ədˈventʃər/",
-    "vi": "cuộc phiêu lưu",
-    "cat": 3
-  },
-  {
-    "w": "advertise",
-    "ipa": "/ˈædvətaɪz/",
-    "vi": "quảng cáo",
-    "cat": 2
-  },
-  {
-    "w": "advice",
-    "ipa": "/ədˈvaɪs/",
-    "vi": "lời khuyên",
-    "cat": 1
-  },
-  {
-    "w": "advise",
-    "ipa": "/ədˈvaɪz/",
-    "vi": "khuyên bảo, tư vấn",
-    "cat": 2
-  },
-  {
-    "w": "affair",
-    "ipa": "/əˈfeər/",
-    "vi": "sự việc, công việc",
-    "cat": 2
-  },
-  {
-    "w": "affect",
-    "ipa": "/əˈfekt/",
-    "vi": "ảnh hưởng, tác động",
-    "cat": 1
-  },
-  {
-    "w": "afford",
-    "ipa": "/əˈfɔːd/",
-    "vi": "đủ khả năng chi trả",
-    "cat": 2
-  },
-  {
-    "w": "afraid",
-    "ipa": "/əˈfreɪd/",
-    "vi": "sợ hãi, e rằng",
-    "cat": 1
-  },
-  {
-    "w": "after",
-    "ipa": "/ˈɑːftər/",
-    "vi": "sau, sau khi",
-    "cat": 1
-  },
-  {
-    "w": "afternoon",
-    "ipa": "/ˌɑːftəˈnuːn/",
-    "vi": "buổi chiều",
-    "cat": 1
-  },
-  {
-    "w": "again",
-    "ipa": "/əˈɡen/",
-    "vi": "lại, một lần nữa",
-    "cat": 1
-  },
-  {
-    "w": "against",
-    "ipa": "/əˈɡenst/",
-    "vi": "chống lại, trái với",
-    "cat": 1
-  },
-  {
-    "w": "age",
-    "ipa": "/eɪdʒ/",
-    "vi": "tuổi, thời đại",
-    "cat": 1
-  },
-  {
-    "w": "agency",
-    "ipa": "/ˈeɪdʒənsi/",
-    "vi": "cơ quan, đại lý",
-    "cat": 2
-  },
-  {
-    "w": "agenda",
-    "ipa": "/əˈdʒendə/",
-    "vi": "chương trình nghị sự",
-    "cat": 2
-  },
-  {
-    "w": "agent",
-    "ipa": "/ˈeɪdʒənt/",
-    "vi": "đại lý, tác nhân",
-    "cat": 2
-  },
-  {
-    "w": "agree",
-    "ipa": "/əˈɡriː/",
-    "vi": "đồng ý, tán thành",
-    "cat": 1
-  },
-  {
-    "w": "agreement",
-    "ipa": "/əˈɡriːmənt/",
-    "vi": "thỏa thuận, hợp đồng",
-    "cat": 2
-  },
-  {
-    "w": "ahead",
-    "ipa": "/əˈhed/",
-    "vi": "phía trước, dẫn đầu",
-    "cat": 3
-  },
-  {
-    "w": "aim",
-    "ipa": "/eɪm/",
-    "vi": "mục tiêu, nhắm tới",
-    "cat": 2
-  },
-  {
-    "w": "air",
-    "ipa": "/eər/",
-    "vi": "không khí, đường hàng không",
-    "cat": 3
-  },
-  {
-    "w": "airport",
-    "ipa": "/ˈeəpɔːrt/",
-    "vi": "sân bay",
-    "cat": 3
-  },
-  {
-    "w": "alarm",
-    "ipa": "/əˈlɑːm/",
-    "vi": "báo động, báo thức",
-    "cat": 4
-  },
-  {
-    "w": "album",
-    "ipa": "/ˈælbəm/",
-    "vi": "album ảnh/nhạc",
-    "cat": 3
-  },
-  {
-    "w": "alcohol",
-    "ipa": "/ˈælkəhɒl/",
-    "vi": "đồ uống có cồn",
-    "cat": 3
-  },
-  {
-    "w": "alert",
-    "ipa": "/əˈlɜːt/",
-    "vi": "cảnh giác, cảnh báo",
-    "cat": 4
-  },
-  {
-    "w": "algorithm",
-    "ipa": "/ˈælɡərɪðəm/",
-    "vi": "thuật toán",
-    "cat": 4
-  },
-  {
-    "w": "align",
-    "ipa": "/əˈlaɪn/",
-    "vi": "căn chỉnh, liên kết",
-    "cat": 4
-  },
-  {
-    "w": "alive",
-    "ipa": "/əˈlaɪv/",
-    "vi": "còn sống, sinh động",
-    "cat": 1
-  },
-  {
-    "w": "all",
-    "ipa": "/ɔːl/",
-    "vi": "tất cả, toàn bộ",
-    "cat": 1
-  },
-  {
-    "w": "allow",
-    "ipa": "/əˈlaʊ/",
-    "vi": "cho phép",
-    "cat": 1
-  },
-  {
-    "w": "almost",
-    "ipa": "/ˈɔːlməʊst/",
-    "vi": "hầu như, gần như",
-    "cat": 1
-  },
-  {
-    "w": "alone",
-    "ipa": "/əˈləʊn/",
-    "vi": "một mình, cô độc",
-    "cat": 1
-  },
-  {
-    "w": "along",
-    "ipa": "/əˈlɒŋ/",
-    "vi": "dọc theo, cùng với",
-    "cat": 1
-  },
-  {
-    "w": "already",
-    "ipa": "/ɔːlˈredi/",
-    "vi": "đã, rồi",
-    "cat": 1
-  },
-  {
-    "w": "also",
-    "ipa": "/ˈɔːlsəʊ/",
-    "vi": "cũng, ngoài ra",
-    "cat": 1
-  },
-  {
-    "w": "alter",
-    "ipa": "/ˈɔːltər/",
-    "vi": "thay đổi, biến đổi",
-    "cat": 4
-  },
-  {
-    "w": "alternative",
-    "ipa": "/ɒlˈtɜːnətɪv/",
-    "vi": "thay thế, phương án khác",
-    "cat": 5
-  },
-  {
-    "w": "although",
-    "ipa": "/ɔːlˈðəʊ/",
-    "vi": "mặc dù, dù rằng",
-    "cat": 1
-  },
-  {
-    "w": "always",
-    "ipa": "/ˈɔːlweɪz/",
-    "vi": "luôn luôn",
-    "cat": 1
-  },
-  {
-    "w": "amaze",
-    "ipa": "/əˈmeɪz/",
-    "vi": "làm kinh ngạc",
-    "cat": 1
-  },
-  {
-    "w": "ambition",
-    "ipa": "/æmˈbɪʃən/",
-    "vi": "hoài bão, tham vọng",
-    "cat": 5
-  },
-  {
-    "w": "among",
-    "ipa": "/əˈmʌŋ/",
-    "vi": "ở giữa, trong số",
-    "cat": 1
-  },
-  {
-    "w": "amount",
-    "ipa": "/əˈmaʊnt/",
-    "vi": "số lượng, tổng số",
-    "cat": 2
-  },
-  {
-    "w": "analyse",
-    "ipa": "/ˈænəlaɪz/",
-    "vi": "phân tích",
-    "cat": 5
-  },
-  {
-    "w": "analysis",
-    "ipa": "/əˈnæləsɪs/",
-    "vi": "sự phân tích",
-    "cat": 5
-  },
-  {
-    "w": "ancient",
-    "ipa": "/ˈeɪnʃənt/",
-    "vi": "cổ xưa, cổ đại",
-    "cat": 3
-  },
-  {
-    "w": "anger",
-    "ipa": "/ˈæŋɡər/",
-    "vi": "sự tức giận",
-    "cat": 1
-  },
-  {
-    "w": "angle",
-    "ipa": "/ˈæŋɡəl/",
-    "vi": "góc, góc nhìn",
-    "cat": 4
-  },
-  {
-    "w": "angry",
-    "ipa": "/ˈæŋɡri/",
-    "vi": "tức giận, giận dữ",
-    "cat": 1
-  },
-  {
-    "w": "animal",
-    "ipa": "/ˈænɪməl/",
-    "vi": "động vật, con vật",
-    "cat": 1
-  },
-  {
-    "w": "announce",
-    "ipa": "/əˈnaʊns/",
-    "vi": "thông báo, công bố",
-    "cat": 2
-  },
-  {
-    "w": "annoy",
-    "ipa": "/əˈnɔɪ/",
-    "vi": "làm phiền, chọc tức",
-    "cat": 1
-  },
-  {
-    "w": "annual",
-    "ipa": "/ˈænjuəl/",
-    "vi": "hàng năm",
-    "cat": 2
-  },
-  {
-    "w": "another",
-    "ipa": "/əˈnʌðər/",
-    "vi": "một cái khác, người khác",
-    "cat": 1
-  },
-  {
-    "w": "answer",
-    "ipa": "/ˈɑːnsər/",
-    "vi": "câu trả lời, trả lời",
-    "cat": 1
-  },
-  {
-    "w": "anxious",
-    "ipa": "/ˈæŋkʃəs/",
-    "vi": "lo lắng, bồn chồn",
-    "cat": 1
-  },
-  {
-    "w": "any",
-    "ipa": "/ˈeni/",
-    "vi": "bất kỳ, nào",
-    "cat": 1
-  },
-  {
-    "w": "anybody",
-    "ipa": "/ˈenibɒdi/",
-    "vi": "bất kỳ ai",
-    "cat": 1
-  },
-  {
-    "w": "anymore",
-    "ipa": "/ˌeniˈmɔːr/",
-    "vi": "không còn nữa",
-    "cat": 1
-  },
-  {
-    "w": "anyone",
-    "ipa": "/ˈeniwʌn/",
-    "vi": "bất kỳ ai",
-    "cat": 1
-  },
-  {
-    "w": "anything",
-    "ipa": "/ˈeniθɪŋ/",
-    "vi": "bất kỳ điều gì",
-    "cat": 1
-  },
-  {
-    "w": "anyway",
-    "ipa": "/ˈeniweɪ/",
-    "vi": "dù sao đi nữa",
-    "cat": 1
-  },
-  {
-    "w": "anywhere",
-    "ipa": "/ˈeniweər/",
-    "vi": "bất cứ đâu",
-    "cat": 1
-  },
-  {
-    "w": "apart",
-    "ipa": "/əˈpɑːt/",
-    "vi": "cách xa, tách rời",
-    "cat": 3
-  },
-  {
-    "w": "apartment",
-    "ipa": "/əˈpɑːtmənt/",
-    "vi": "căn hộ",
-    "cat": 3
-  },
-  {
-    "w": "apologise",
-    "ipa": "/əˈpɒlədʒaɪz/",
-    "vi": "xin lỗi",
-    "cat": 1
-  },
-  {
-    "w": "apparent",
-    "ipa": "/əˈpærənt/",
-    "vi": "rõ ràng, hiển nhiên",
-    "cat": 5
-  },
-  {
-    "w": "appeal",
-    "ipa": "/əˈpiːl/",
-    "vi": "hấp dẫn, lời kêu gọi",
-    "cat": 5
-  },
-  {
-    "w": "appear",
-    "ipa": "/əˈpɪər/",
-    "vi": "xuất hiện, dường như",
-    "cat": 1
-  },
-  {
-    "w": "apple",
-    "ipa": "/ˈæpəl/",
-    "vi": "quả táo",
-    "cat": 3
-  },
-  {
-    "w": "application",
-    "ipa": "/ˌæplɪˈkeɪʃən/",
-    "vi": "ứng dụng, đơn đăng ký",
-    "cat": 4
-  },
-  {
-    "w": "apply",
-    "ipa": "/əˈplaɪ/",
-    "vi": "áp dụng, ứng tuyển",
-    "cat": 2
-  },
-  {
-    "w": "appoint",
-    "ipa": "/əˈpɔɪnt/",
-    "vi": "bổ nhiệm, chỉ định",
-    "cat": 2
-  },
-  {
-    "w": "appreciate",
-    "ipa": "/əˈpriːʃieɪt/",
-    "vi": "trân trọng, cảm kích",
-    "cat": 2
-  },
-  {
-    "w": "approach",
-    "ipa": "/əˈprəʊtʃ/",
-    "vi": "tiếp cận, phương pháp",
-    "cat": 5
-  },
-  {
-    "w": "appropriate",
-    "ipa": "/əˈprəʊpriət/",
-    "vi": "thích hợp, phù hợp",
-    "cat": 5
-  },
-  {
-    "w": "approve",
-    "ipa": "/əˈpruːv/",
-    "vi": "chấp thuận, phê duyệt",
-    "cat": 2
-  },
-  {
-    "w": "area",
-    "ipa": "/ˈeəriə/",
-    "vi": "khu vực, lĩnh vực",
-    "cat": 3
-  },
-  {
-    "w": "argue",
-    "ipa": "/ˈɑːɡjuː/",
-    "vi": "tranh luận, lý lẽ",
-    "cat": 1
-  },
-  {
-    "w": "argument",
-    "ipa": "/ˈɑːɡjumənt/",
-    "vi": "lập luận, cuộc tranh cãi",
-    "cat": 5
-  },
-  {
-    "w": "arise",
-    "ipa": "/əˈraɪz/",
-    "vi": "nảy sinh, phát sinh",
-    "cat": 5
-  },
-  {
-    "w": "arm",
-    "ipa": "/ɑːm/",
-    "vi": "cánh tay, vũ khí",
-    "cat": 1
-  },
-  {
-    "w": "army",
-    "ipa": "/ˈɑːmi/",
-    "vi": "quân đội",
-    "cat": 3
-  },
-  {
-    "w": "around",
-    "ipa": "/əˈraʊnd/",
-    "vi": "xung quanh, khoảng",
-    "cat": 1
-  },
-  {
-    "w": "arrange",
-    "ipa": "/əˈreɪndʒ/",
-    "vi": "sắp xếp, bố trí",
-    "cat": 2
-  },
-  {
-    "w": "arrangement",
-    "ipa": "/əˈreɪndʒmənt/",
-    "vi": "sự sắp xếp",
-    "cat": 2
-  },
-  {
-    "w": "arrest",
-    "ipa": "/əˈrest/",
-    "vi": "bắt giữ",
-    "cat": 3
-  },
-  {
-    "w": "arrive",
-    "ipa": "/əˈraɪv/",
-    "vi": "đến, tới nơi",
-    "cat": 3
-  },
-  {
-    "w": "arrow",
-    "ipa": "/ˈærəʊ/",
-    "vi": "mũi tên",
-    "cat": 4
-  },
-  {
-    "w": "art",
-    "ipa": "/ɑːt/",
-    "vi": "nghệ thuật",
-    "cat": 3
-  },
-  {
-    "w": "article",
-    "ipa": "/ˈɑːtɪkəl/",
-    "vi": "bài báo, điều khoản",
-    "cat": 2
-  },
-  {
-    "w": "artist",
-    "ipa": "/ˈɑːtɪst/",
-    "vi": "nghệ sĩ",
-    "cat": 3
-  },
-  {
-    "w": "as",
-    "ipa": "/æz/",
-    "vi": "như, khi, vì",
-    "cat": 1
-  },
-  {
-    "w": "ashamed",
-    "ipa": "/əˈʃeɪmd/",
-    "vi": "xấu hổ, hổ thẹn",
-    "cat": 1
-  },
-  {
-    "w": "aside",
-    "ipa": "/əˈsaɪd/",
-    "vi": "sang một bên, để riêng",
-    "cat": 1
-  },
-  {
-    "w": "ask",
-    "ipa": "/ɑːsk/",
-    "vi": "hỏi, yêu cầu",
-    "cat": 1
-  },
-  {
-    "w": "asleep",
-    "ipa": "/əˈsliːp/",
-    "vi": "đang ngủ, ngủ say",
-    "cat": 1
-  },
-  {
-    "w": "aspect",
-    "ipa": "/ˈæspekt/",
-    "vi": "khía cạnh, phương diện",
-    "cat": 5
-  },
-  {
-    "w": "assess",
-    "ipa": "/əˈses/",
-    "vi": "đánh giá, thẩm định",
-    "cat": 2
-  },
-  {
-    "w": "asset",
-    "ipa": "/ˈæset/",
-    "vi": "tài sản",
-    "cat": 2
-  },
-  {
-    "w": "assign",
-    "ipa": "/əˈsaɪn/",
-    "vi": "phân công, giao việc",
-    "cat": 2
-  },
-  {
-    "w": "assist",
-    "ipa": "/əˈsɪst/",
-    "vi": "hỗ trợ, giúp đỡ",
-    "cat": 2
-  },
-  {
-    "w": "associate",
-    "ipa": "/əˈsəʊʃieɪt/",
-    "vi": "liên kết, cộng sự",
-    "cat": 2
-  },
-  {
-    "w": "assume",
-    "ipa": "/əˈsjuːm/",
-    "vi": "giả định, đảm nhận",
-    "cat": 5
-  },
-  {
-    "w": "assure",
-    "ipa": "/əˈʃʊər/",
-    "vi": "đảm bảo, cam đoan",
-    "cat": 2
-  },
-  {
-    "w": "atmosphere",
-    "ipa": "/ˈætməsfɪər/",
-    "vi": "bầu không khí",
-    "cat": 4
-  },
-  {
-    "w": "attach",
-    "ipa": "/əˈtætʃ/",
-    "vi": "đính kèm, gắn vào",
-    "cat": 4
-  },
-  {
-    "w": "attack",
-    "ipa": "/əˈtæk/",
-    "vi": "tấn công",
-    "cat": 3
-  },
-  {
-    "w": "attempt",
-    "ipa": "/əˈtempt/",
-    "vi": "nỗ lực, thử",
-    "cat": 2
-  },
-  {
-    "w": "attend",
-    "ipa": "/əˈtend/",
-    "vi": "tham dự, chăm sóc",
-    "cat": 2
-  },
-  {
-    "w": "attention",
-    "ipa": "/əˈtenʃən/",
-    "vi": "sự chú ý",
-    "cat": 1
-  },
-  {
-    "w": "attitude",
-    "ipa": "/ˈætɪtjuːd/",
-    "vi": "thái độ, quan điểm",
-    "cat": 1
-  },
-  {
-    "w": "attract",
-    "ipa": "/əˈtrækt/",
-    "vi": "thu hút, hấp dẫn",
-    "cat": 2
-  },
-  {
-    "w": "attribute",
-    "ipa": "/ˈætrɪbjuːt/",
-    "vi": "thuộc tính, quy cho",
-    "cat": 4
-  },
-  {
-    "w": "audience",
-    "ipa": "/ˈɔːdiəns/",
-    "vi": "khán giả, thính giả",
-    "cat": 3
-  },
-  {
-    "w": "author",
-    "ipa": "/ˈɔːθər/",
-    "vi": "tác giả",
-    "cat": 3
-  },
-  {
-    "w": "authority",
-    "ipa": "/ɔːˈθɒrəti/",
-    "vi": "chính quyền, thẩm quyền",
-    "cat": 2
-  },
-  {
-    "w": "auto",
-    "ipa": "/ˈɔːtəʊ/",
-    "vi": "tự động",
-    "cat": 4
-  },
-  {
-    "w": "available",
-    "ipa": "/əˈveɪləbəl/",
-    "vi": "có sẵn, rảnh rỗi",
-    "cat": 2
-  },
-  {
-    "w": "average",
-    "ipa": "/ˈævərɪdʒ/",
-    "vi": "trung bình",
-    "cat": 4
-  },
-  {
-    "w": "avoid",
-    "ipa": "/əˈvɔɪd/",
-    "vi": "tránh, né tránh",
-    "cat": 1
-  },
-  {
-    "w": "award",
-    "ipa": "/əˈwɔːd/",
-    "vi": "giải thưởng, trao tặng",
-    "cat": 2
-  },
-  {
-    "w": "aware",
-    "ipa": "/əˈweər/",
-    "vi": "nhận thức được, biết rõ",
-    "cat": 1
-  },
-  {
-    "w": "away",
-    "ipa": "/əˈweɪ/",
-    "vi": "xa, đi khỏi",
-    "cat": 1
-  },
-  {
-    "w": "awful",
-    "ipa": "/ˈɔːfəl/",
-    "vi": "tồi tệ, kinh khủng",
-    "cat": 1
-  },
-  {
-    "w": "baby",
-    "ipa": "/ˈbeɪbi/",
-    "vi": "em bé, trẻ sơ sinh",
-    "cat": 1
-  },
-  {
-    "w": "back",
-    "ipa": "/bæk/",
-    "vi": "lưng, phía sau, quay lại",
-    "cat": 1
-  },
-  {
-    "w": "background",
-    "ipa": "/ˈbækɡraʊnd/",
-    "vi": "nền tảng, lý lịch",
-    "cat": 2
-  },
-  {
-    "w": "bad",
-    "ipa": "/bæd/",
-    "vi": "xấu, tệ, hỏng",
-    "cat": 1
-  },
-  {
-    "w": "bag",
-    "ipa": "/bæɡ/",
-    "vi": "túi, cặp",
-    "cat": 3
-  },
-  {
-    "w": "balance",
-    "ipa": "/ˈbæləns/",
-    "vi": "sự cân bằng, số dư",
-    "cat": 2
-  },
-  {
-    "w": "ball",
-    "ipa": "/bɔːl/",
-    "vi": "quả bóng",
-    "cat": 3
-  },
-  {
-    "w": "ban",
-    "ipa": "/bæn/",
-    "vi": "cấm, lệnh cấm",
-    "cat": 5
-  },
-  {
-    "w": "band",
-    "ipa": "/bænd/",
-    "vi": "ban nhạc, dải băng",
-    "cat": 3
-  },
-  {
-    "w": "bank",
-    "ipa": "/bæŋk/",
-    "vi": "ngân hàng, bờ sông",
-    "cat": 2
-  },
-  {
-    "w": "bar",
-    "ipa": "/bɑːr/",
-    "vi": "quán bar, thanh, rào chắn",
-    "cat": 3
-  },
-  {
-    "w": "barrier",
-    "ipa": "/ˈbæriər/",
-    "vi": "rào cản",
-    "cat": 5
-  },
-  {
-    "w": "base",
-    "ipa": "/beɪs/",
-    "vi": "cơ sở, nền tảng, gốc",
-    "cat": 4
-  },
-  {
-    "w": "basic",
-    "ipa": "/ˈbeɪsɪk/",
-    "vi": "cơ bản, nền tảng",
-    "cat": 1
-  },
-  {
-    "w": "basis",
-    "ipa": "/ˈbeɪsɪs/",
-    "vi": "nền tảng, cơ sở",
-    "cat": 5
-  },
-  {
-    "w": "bath",
-    "ipa": "/bɑːθ/",
-    "vi": "bồn tắm, tắm",
-    "cat": 3
-  },
-  {
-    "w": "battle",
-    "ipa": "/ˈbætəl/",
-    "vi": "trận chiến, đấu tranh",
-    "cat": 3
-  },
-  {
-    "w": "beach",
-    "ipa": "/biːtʃ/",
-    "vi": "bãi biển",
-    "cat": 3
-  },
-  {
-    "w": "bear",
-    "ipa": "/beər/",
-    "vi": "chịu đựng, sinh ra, gấu",
-    "cat": 1
-  },
-  {
-    "w": "beat",
-    "ipa": "/biːt/",
-    "vi": "đánh bại, nhịp đập",
-    "cat": 1
-  },
-  {
-    "w": "beautiful",
-    "ipa": "/ˈbjuːtɪfəl/",
-    "vi": "đẹp, xinh đẹp",
-    "cat": 1
-  },
-  {
-    "w": "beauty",
-    "ipa": "/ˈbjuːti/",
-    "vi": "vẻ đẹp",
-    "cat": 3
-  },
-  {
-    "w": "because",
-    "ipa": "/bɪˈkɒz/",
-    "vi": "bởi vì",
-    "cat": 1
-  },
-  {
-    "w": "become",
-    "ipa": "/bɪˈkʌm/",
-    "vi": "trở nên, trở thành",
-    "cat": 1
-  },
-  {
-    "w": "bed",
-    "ipa": "/bed/",
-    "vi": "giường",
-    "cat": 1
-  },
-  {
-    "w": "bedroom",
-    "ipa": "/ˈbedruːm/",
-    "vi": "phòng ngủ",
-    "cat": 3
-  },
-  {
-    "w": "before",
-    "ipa": "/bɪˈfɔːr/",
-    "vi": "trước, trước khi",
-    "cat": 1
-  },
-  {
-    "w": "begin",
-    "ipa": "/bɪˈɡɪn/",
-    "vi": "bắt đầu",
-    "cat": 1
-  },
-  {
-    "w": "behave",
-    "ipa": "/bɪˈheɪv/",
-    "vi": "cư xử, hoạt động",
-    "cat": 1
-  },
-  {
-    "w": "behind",
-    "ipa": "/bɪˈhaɪnd/",
-    "vi": "phía sau, chậm hơn",
-    "cat": 1
-  },
-  {
-    "w": "belief",
-    "ipa": "/bɪˈliːf/",
-    "vi": "niềm tin",
-    "cat": 5
-  },
-  {
-    "w": "believe",
-    "ipa": "/bɪˈliːv/",
-    "vi": "tin, tin tưởng",
-    "cat": 1
-  },
-  {
-    "w": "bell",
-    "ipa": "/bel/",
-    "vi": "cái chuông",
-    "cat": 3
-  },
-  {
-    "w": "belong",
-    "ipa": "/bɪˈlɒŋ/",
-    "vi": "thuộc về",
-    "cat": 1
-  },
-  {
-    "w": "below",
-    "ipa": "/bɪˈləʊ/",
-    "vi": "ở dưới, thấp hơn",
-    "cat": 1
-  },
-  {
-    "w": "belt",
-    "ipa": "/belt/",
-    "vi": "thắt lưng, dây đai",
-    "cat": 3
-  },
-  {
-    "w": "bench",
-    "ipa": "/bentʃ/",
-    "vi": "ghế dài",
-    "cat": 3
-  },
-  {
-    "w": "bend",
-    "ipa": "/bend/",
-    "vi": "uốn cong, cúi xuống",
-    "cat": 4
-  },
-  {
-    "w": "beneath",
-    "ipa": "/bɪˈniːθ/",
-    "vi": "ở ngay dưới",
-    "cat": 5
-  },
-  {
-    "w": "benefit",
-    "ipa": "/ˈbenɪfɪt/",
-    "vi": "lợi ích, phúc lợi",
-    "cat": 2
-  },
-  {
-    "w": "best",
-    "ipa": "/best/",
-    "vi": "tốt nhất, giỏi nhất",
-    "cat": 1
-  },
-  {
-    "w": "bet",
-    "ipa": "/bet/",
-    "vi": "cá cược, đánh cược",
-    "cat": 3
-  },
-  {
-    "w": "better",
-    "ipa": "/ˈbetər/",
-    "vi": "tốt hơn, khỏe hơn",
-    "cat": 1
-  },
-  {
-    "w": "between",
-    "ipa": "/bɪˈtwiːn/",
-    "vi": "ở giữa",
-    "cat": 1
-  },
-  {
-    "w": "beyond",
-    "ipa": "/bɪˈjɒnd/",
-    "vi": "vượt ra ngoài, xa hơn",
-    "cat": 5
-  },
-  {
-    "w": "bicycle",
-    "ipa": "/ˈbaɪsɪkəl/",
-    "vi": "xe đạp",
-    "cat": 3
-  },
-  {
-    "w": "big",
-    "ipa": "/bɪɡ/",
-    "vi": "lớn, to",
-    "cat": 1
-  },
-  {
-    "w": "bill",
-    "ipa": "/bɪl/",
-    "vi": "hóa đơn, dự luật",
-    "cat": 2
-  },
-  {
-    "w": "billion",
-    "ipa": "/ˈbɪljən/",
-    "vi": "một tỷ",
-    "cat": 2
-  },
-  {
-    "w": "binary",
-    "ipa": "/ˈbaɪnəri/",
-    "vi": "nhị phân",
-    "cat": 4
-  },
-  {
-    "w": "bind",
-    "ipa": "/baɪnd/",
-    "vi": "ràng buộc, đóng sách",
-    "cat": 4
-  },
-  {
-    "w": "biology",
-    "ipa": "/baɪˈɒlədʒi/",
-    "vi": "sinh học",
-    "cat": 4
-  },
-  {
-    "w": "bird",
-    "ipa": "/bɜːd/",
-    "vi": "con chim",
-    "cat": 3
-  },
-  {
-    "w": "birth",
-    "ipa": "/bɜːθ/",
-    "vi": "sự ra đời, sinh nở",
-    "cat": 3
-  },
-  {
-    "w": "bit",
-    "ipa": "/bɪt/",
-    "vi": "một chút, mảnh nhỏ, bit",
-    "cat": 4
-  },
-  {
-    "w": "bite",
-    "ipa": "/baɪt/",
-    "vi": "cắn",
-    "cat": 3
-  },
-  {
-    "w": "bitter",
-    "ipa": "/ˈbɪtər/",
-    "vi": "đắng, cay đắng",
-    "cat": 1
-  },
-  {
-    "w": "black",
-    "ipa": "/blæk/",
-    "vi": "màu đen",
-    "cat": 1
-  },
-  {
-    "w": "blade",
-    "ipa": "/bleɪd/",
-    "vi": "lưỡi dao, cánh quạt",
-    "cat": 4
-  },
-  {
-    "w": "blame",
-    "ipa": "/bleɪm/",
-    "vi": "đổ lỗi, trách móc",
-    "cat": 1
-  },
-  {
-    "w": "blank",
-    "ipa": "/blæŋk/",
-    "vi": "trống, tờ giấy trắng",
-    "cat": 4
-  },
-  {
-    "w": "blind",
-    "ipa": "/blaɪnd/",
-    "vi": "mù, thiếu sáng suốt",
-    "cat": 5
-  },
-  {
-    "w": "block",
-    "ipa": "/blɒk/",
-    "vi": "khối, chặn lại",
-    "cat": 4
-  },
-  {
-    "w": "blood",
-    "ipa": "/blʌd/",
-    "vi": "máu, huyết",
-    "cat": 3
-  },
-  {
-    "w": "blow",
-    "ipa": "/bləʊ/",
-    "vi": "thổi, cú đánh",
-    "cat": 3
-  },
-  {
-    "w": "blue",
-    "ipa": "/bluː/",
-    "vi": "màu xanh dương",
-    "cat": 1
-  },
-  {
-    "w": "board",
-    "ipa": "/bɔːd/",
-    "vi": "bảng, ban quản trị, lên tàu",
-    "cat": 2
-  },
-  {
-    "w": "boat",
-    "ipa": "/bəʊt/",
-    "vi": "thuyền, tàu nhỏ",
-    "cat": 3
-  },
-  {
-    "w": "body",
-    "ipa": "/ˈbɒdi/",
-    "vi": "cơ thể, thân thể",
-    "cat": 1
-  },
-  {
-    "w": "boil",
-    "ipa": "/bɔɪl/",
-    "vi": "đun sôi, sôi",
-    "cat": 3
-  },
-  {
-    "w": "bold",
-    "ipa": "/bəʊld/",
-    "vi": "in đậm, táo bạo",
-    "cat": 4
-  },
-  {
-    "w": "bomb",
-    "ipa": "/bɒm/",
-    "vi": "quả bom, đánh bom",
-    "cat": 3
-  },
-  {
-    "w": "bond",
-    "ipa": "/bɒnd/",
-    "vi": "sự gắn kết, trái phiếu",
-    "cat": 2
-  },
-  {
-    "w": "bone",
-    "ipa": "/bəʊn/",
-    "vi": "xương",
-    "cat": 3
-  },
-  {
-    "w": "book",
-    "ipa": "/bʊk/",
-    "vi": "quyển sách, đặt chỗ",
-    "cat": 3
-  },
-  {
-    "w": "boom",
-    "ipa": "/buːm/",
-    "vi": "bùng nổ, thịnh vượng",
-    "cat": 2
-  },
-  {
-    "w": "boost",
-    "ipa": "/buːst/",
-    "vi": "thúc đẩy, tăng cường",
-    "cat": 2
-  },
-  {
-    "w": "boot",
-    "ipa": "/buːt/",
-    "vi": "ủng, khởi động máy",
-    "cat": 4
-  },
-  {
-    "w": "border",
-    "ipa": "/ˈbɔːdər/",
-    "vi": "biên giới, viền",
-    "cat": 3
-  },
-  {
-    "w": "bored",
-    "ipa": "/bɔːd/",
-    "vi": "chán, buồn chán",
-    "cat": 1
-  },
-  {
-    "w": "boring",
-    "ipa": "/ˈbɔːrɪŋ/",
-    "vi": "nhàm chán",
-    "cat": 1
-  },
-  {
-    "w": "born",
-    "ipa": "/bɔːn/",
-    "vi": "được sinh ra",
-    "cat": 1
-  },
-  {
-    "w": "borrow",
-    "ipa": "/ˈbɒrəʊ/",
-    "vi": "mượn, vay",
-    "cat": 2
-  },
-  {
-    "w": "boss",
-    "ipa": "/bɒs/",
-    "vi": "sếp, ông chủ",
-    "cat": 2
-  },
-  {
-    "w": "both",
-    "ipa": "/bəʊθ/",
-    "vi": "cả hai",
-    "cat": 1
-  },
-  {
-    "w": "bother",
-    "ipa": "/ˈbɒðər/",
-    "vi": "làm phiền, bận tâm",
-    "cat": 1
-  },
-  {
-    "w": "bottle",
-    "ipa": "/ˈbɒtəl/",
-    "vi": "cái chai",
-    "cat": 3
-  },
-  {
-    "w": "bottom",
-    "ipa": "/ˈbɒtəm/",
-    "vi": "đáy, phần dưới cùng",
-    "cat": 1
-  },
-  {
-    "w": "bound",
-    "ipa": "/baʊnd/",
-    "vi": "bị ràng buộc, giới hạn",
-    "cat": 5
-  },
-  {
-    "w": "boundary",
-    "ipa": "/ˈbaʊndri/",
-    "vi": "ranh giới",
-    "cat": 5
-  },
-  {
-    "w": "bowl",
-    "ipa": "/bəʊl/",
-    "vi": "cái bát, tô",
-    "cat": 3
-  },
-  {
-    "w": "box",
-    "ipa": "/bɒks/",
-    "vi": "cái hộp, ô",
-    "cat": 3
-  },
-  {
-    "w": "boy",
-    "ipa": "/bɔɪ/",
-    "vi": "bé trai, cậu bé",
-    "cat": 1
-  },
-  {
-    "w": "brain",
-    "ipa": "/breɪn/",
-    "vi": "não bộ, trí thông minh",
-    "cat": 4
-  },
-  {
-    "w": "branch",
-    "ipa": "/brɑːntʃ/",
-    "vi": "cành cây, chi nhánh",
-    "cat": 2
-  },
-  {
-    "w": "brand",
-    "ipa": "/brænd/",
-    "vi": "thương hiệu, nhãn hiệu",
-    "cat": 2
-  },
-  {
-    "w": "brave",
-    "ipa": "/breɪv/",
-    "vi": "dũng cảm, gan dạ",
-    "cat": 1
-  },
-  {
-    "w": "bread",
-    "ipa": "/bred/",
-    "vi": "bánh mì",
-    "cat": 3
-  },
-  {
-    "w": "break",
-    "ipa": "/breɪk/",
-    "vi": "làm vỡ, giờ nghỉ, phá vỡ",
-    "cat": 1
-  },
-  {
-    "w": "breakfast",
-    "ipa": "/ˈbrekfəst/",
-    "vi": "bữa sáng",
-    "cat": 3
-  },
-  {
-    "w": "breath",
-    "ipa": "/breθ/",
-    "vi": "hơi thở",
-    "cat": 3
-  },
-  {
-    "w": "breathe",
-    "ipa": "/briːð/",
-    "vi": "hít thở, thở",
-    "cat": 3
-  },
-  {
-    "w": "bridge",
-    "ipa": "/brɪdʒ/",
-    "vi": "cây cầu, cầu nối",
-    "cat": 3
-  },
-  {
-    "w": "brief",
-    "ipa": "/briːf/",
-    "vi": "ngắn gọn, tóm tắt",
-    "cat": 2
-  },
-  {
-    "w": "bright",
-    "ipa": "/braɪt/",
-    "vi": "sáng, thông minh, tươi sáng",
-    "cat": 1
-  },
-  {
-    "w": "brilliant",
-    "ipa": "/ˈbrɪliənt/",
-    "vi": "rực rỡ, xuất sắc",
-    "cat": 1
-  },
-  {
-    "w": "bring",
-    "ipa": "/brɪŋ/",
-    "vi": "mang đến, đem lại",
-    "cat": 1
-  },
-  {
-    "w": "broad",
-    "ipa": "/brɔːd/",
-    "vi": "rộng, bao quát",
-    "cat": 5
-  },
-  {
-    "w": "broadcast",
-    "ipa": "/ˈbrɔːdkɑːst/",
-    "vi": "phát sóng, phát thanh",
-    "cat": 4
-  },
-  {
-    "w": "broken",
-    "ipa": "/ˈbrəʊkən/",
-    "vi": "bị vỡ, hỏng",
-    "cat": 1
-  },
-  {
-    "w": "brother",
-    "ipa": "/ˈbrʌðər/",
-    "vi": "anh/em trai",
-    "cat": 1
-  },
-  {
-    "w": "brown",
-    "ipa": "/braʊn/",
-    "vi": "màu nâu",
-    "cat": 1
-  },
-  {
-    "w": "browser",
-    "ipa": "/ˈbraʊzər/",
-    "vi": "trình duyệt",
-    "cat": 4
-  },
-  {
-    "w": "brush",
-    "ipa": "/brʌʃ/",
-    "vi": "bàn chải, chải, quét",
-    "cat": 3
-  },
-  {
-    "w": "bubble",
-    "ipa": "/ˈbʌbəl/",
-    "vi": "bong bóng",
-    "cat": 4
-  },
-  {
-    "w": "bucket",
-    "ipa": "/ˈbʌkɪt/",
-    "vi": "cái xô",
-    "cat": 3
-  },
-  {
-    "w": "budget",
-    "ipa": "/ˈbʌdʒɪt/",
-    "vi": "ngân sách",
-    "cat": 2
-  },
-  {
-    "w": "buffer",
-    "ipa": "/ˈbʌfər/",
-    "vi": "bộ đệm",
-    "cat": 4
-  },
-  {
-    "w": "bug",
-    "ipa": "/bʌɡ/",
-    "vi": "lỗi phần mềm, bọ",
-    "cat": 4
-  },
-  {
-    "w": "build",
-    "ipa": "/bɪld/",
-    "vi": "xây dựng, tạo dựng",
-    "cat": 2
-  },
-  {
-    "w": "building",
-    "ipa": "/ˈbɪldɪŋ/",
-    "vi": "tòa nhà, công trình",
-    "cat": 3
-  },
-  {
-    "w": "bulb",
-    "ipa": "/bʌlb/",
-    "vi": "bóng đèn",
-    "cat": 4
-  },
-  {
-    "w": "bulk",
-    "ipa": "/bʌlk/",
-    "vi": "phần lớn, số lượng lớn",
-    "cat": 2
-  },
-  {
-    "w": "bullet",
-    "ipa": "/ˈbʊlɪt/",
-    "vi": "viên đạn, dấu đầu dòng",
-    "cat": 4
-  },
-  {
-    "w": "bunch",
-    "ipa": "/bʌntʃ/",
-    "vi": "bó, chùm, nhóm",
-    "cat": 1
-  },
-  {
-    "w": "burden",
-    "ipa": "/ˈbɜːdən/",
-    "vi": "gánh nặng",
-    "cat": 5
-  },
-  {
-    "w": "bureau",
-    "ipa": "/ˈbjʊərəʊ/",
-    "vi": "cục, văn phòng",
-    "cat": 2
-  },
-  {
-    "w": "burn",
-    "ipa": "/bɜːn/",
-    "vi": "đốt, cháy, bỏng",
-    "cat": 3
-  },
-  {
-    "w": "burst",
-    "ipa": "/bɜːst/",
-    "vi": "nổ tung, bùng phát",
-    "cat": 5
-  },
-  {
-    "w": "bury",
-    "ipa": "/ˈberi/",
-    "vi": "chôn cất, giấu kỹ",
-    "cat": 3
-  },
-  {
-    "w": "bus",
-    "ipa": "/bʌs/",
-    "vi": "xe buýt",
-    "cat": 3
-  },
-  {
-    "w": "business",
-    "ipa": "/ˈbɪznəs/",
-    "vi": "kinh doanh, doanh nghiệp",
-    "cat": 2
-  },
-  {
-    "w": "busy",
-    "ipa": "/ˈbɪzi/",
-    "vi": "bận rộn",
-    "cat": 1
-  },
-  {
-    "w": "but",
-    "ipa": "/bʌt/",
-    "vi": "nhưng, ngoại trừ",
-    "cat": 1
-  },
-  {
-    "w": "butter",
-    "ipa": "/ˈbʌtər/",
-    "vi": "bơ",
-    "cat": 3
-  },
-  {
-    "w": "button",
-    "ipa": "/ˈbʌtən/",
-    "vi": "cái nút, nút bấm",
-    "cat": 4
-  },
-  {
-    "w": "buy",
-    "ipa": "/baɪ/",
-    "vi": "mua",
-    "cat": 1
-  },
-  {
-    "w": "buyer",
-    "ipa": "/ˈbaɪər/",
-    "vi": "người mua",
-    "cat": 2
-  },
-  {
-    "w": "by",
-    "ipa": "/baɪ/",
-    "vi": "bởi, bên cạnh, trước",
-    "cat": 1
-  },
-  {
-    "w": "byte",
-    "ipa": "/baɪt/",
-    "vi": "byte (8 bit)",
-    "cat": 4
-  },
-  {
-    "w": "cable",
-    "ipa": "/ˈkeɪbəl/",
-    "vi": "dây cáp",
-    "cat": 4
-  },
-  {
-    "w": "cache",
-    "ipa": "/kæʃ/",
-    "vi": "bộ nhớ đệm",
-    "cat": 4
-  },
-  {
-    "w": "cafe",
-    "ipa": "/ˈkæfeɪ/",
-    "vi": "quán cà phê",
-    "cat": 3
-  },
-  {
-    "w": "cake",
-    "ipa": "/keɪk/",
-    "vi": "bánh ngọt",
-    "cat": 3
-  },
-  {
-    "w": "calculate",
-    "ipa": "/ˈkælkjuleɪt/",
-    "vi": "tính toán",
-    "cat": 4
-  },
-  {
-    "w": "call",
-    "ipa": "/kɔːl/",
-    "vi": "gọi, cuộc gọi",
-    "cat": 1
-  },
-  {
-    "w": "calm",
-    "ipa": "/kɑːm/",
-    "vi": "bình tĩnh, yên ả",
-    "cat": 1
-  },
-  {
-    "w": "camera",
-    "ipa": "/ˈkæmərə/",
-    "vi": "máy ảnh, camera",
-    "cat": 3
-  },
-  {
-    "w": "camp",
-    "ipa": "/kæmp/",
-    "vi": "cắm trại, trại",
-    "cat": 3
-  },
-  {
-    "w": "campaign",
-    "ipa": "/kæmˈpeɪn/",
-    "vi": "chiến dịch",
-    "cat": 2
-  },
-  {
-    "w": "campus",
-    "ipa": "/ˈkæmpəs/",
-    "vi": "khuôn viên trường",
-    "cat": 5
-  },
-  {
-    "w": "can",
-    "ipa": "/kæn/",
-    "vi": "có thể, lon/hộp",
-    "cat": 1
-  },
-  {
-    "w": "cancel",
-    "ipa": "/ˈkænsəl/",
-    "vi": "hủy bỏ",
-    "cat": 2
-  },
-  {
-    "w": "cancer",
-    "ipa": "/ˈkænsər/",
-    "vi": "bệnh ung thư",
-    "cat": 3
-  },
-  {
-    "w": "candidate",
-    "ipa": "/ˈkændɪdət/",
-    "vi": "ứng viên, thí sinh",
-    "cat": 2
-  },
-  {
-    "w": "cap",
-    "ipa": "/kæp/",
-    "vi": "mũ lưỡi trai, nắp, giới hạn",
-    "cat": 3
-  },
-  {
-    "w": "capable",
-    "ipa": "/ˈkeɪpəbəl/",
-    "vi": "có năng lực, có thể",
-    "cat": 5
-  },
-  {
-    "w": "capacity",
-    "ipa": "/kəˈpæsəti/",
-    "vi": "sức chứa, công suất",
-    "cat": 4
-  },
-  {
-    "w": "capital",
-    "ipa": "/ˈkæpɪtəl/",
-    "vi": "thủ đô, vốn",
-    "cat": 2
-  },
-  {
-    "w": "captain",
-    "ipa": "/ˈkæptɪn/",
-    "vi": "đội trưởng, thuyền trưởng",
-    "cat": 3
-  },
-  {
-    "w": "capture",
-    "ipa": "/ˈkæptʃər/",
-    "vi": "nắm bắt, ghi lại",
-    "cat": 4
-  },
-  {
-    "w": "car",
-    "ipa": "/kɑːr/",
-    "vi": "xe hơi, ô tô",
-    "cat": 3
-  },
-  {
-    "w": "card",
-    "ipa": "/kɑːd/",
-    "vi": "thẻ, tấm thiệp",
-    "cat": 3
-  },
-  {
-    "w": "care",
-    "ipa": "/keər/",
-    "vi": "quan tâm, chăm sóc",
-    "cat": 1
-  },
-  {
-    "w": "career",
-    "ipa": "/kəˈrɪər/",
-    "vi": "sự nghiệp, nghề nghiệp",
-    "cat": 2
-  },
-  {
-    "w": "careful",
-    "ipa": "/ˈkeəfəl/",
-    "vi": "cẩn thận, chu đáo",
-    "cat": 1
-  },
-  {
-    "w": "careless",
-    "ipa": "/ˈkeələs/",
-    "vi": "bất cẩn, cẩu thả",
-    "cat": 1
-  },
-  {
-    "w": "carry",
-    "ipa": "/ˈkæri/",
-    "vi": "mang, vác, chở",
-    "cat": 1
-  },
-  {
-    "w": "case",
-    "ipa": "/keɪs/",
-    "vi": "trường hợp, vụ việc, hộp",
-    "cat": 2
-  },
-  {
-    "w": "cash",
-    "ipa": "/kæʃ/",
-    "vi": "tiền mặt",
-    "cat": 2
-  },
-  {
-    "w": "cast",
-    "ipa": "/kɑːst/",
-    "vi": "tung, ném, dàn diễn viên",
-    "cat": 3
-  },
-  {
-    "w": "castle",
-    "ipa": "/ˈkɑːsəl/",
-    "vi": "lâu đài",
-    "cat": 3
-  },
-  {
-    "w": "casual",
-    "ipa": "/ˈkæʒuəl/",
-    "vi": "bình thường, không trang trọng",
-    "cat": 1
-  },
-  {
-    "w": "cat",
-    "ipa": "/kæt/",
-    "vi": "con mèo",
-    "cat": 3
-  },
-  {
-    "w": "catch",
-    "ipa": "/kætʃ/",
-    "vi": "bắt, kịp, hiểu được",
-    "cat": 1
-  },
-  {
-    "w": "category",
-    "ipa": "/ˈkætəɡəri/",
-    "vi": "danh mục, loại",
-    "cat": 2
-  },
-  {
-    "w": "cause",
-    "ipa": "/kɔːz/",
-    "vi": "nguyên nhân, gây ra",
-    "cat": 1
-  },
-  {
-    "w": "ceiling",
-    "ipa": "/ˈsiːlɪŋ/",
-    "vi": "trần nhà",
-    "cat": 3
-  },
-  {
-    "w": "celebrate",
-    "ipa": "/ˈselɪbreɪt/",
-    "vi": "ăn mừng, kỷ niệm",
-    "cat": 3
-  },
-  {
-    "w": "cell",
-    "ipa": "/sel/",
-    "vi": "tế bào, ô, pin",
-    "cat": 4
-  },
-  {
-    "w": "cent",
-    "ipa": "/sent/",
-    "vi": "xu (1/100 đô la)",
-    "cat": 2
-  },
-  {
-    "w": "central",
-    "ipa": "/ˈsentrəl/",
-    "vi": "trung tâm, cốt lõi",
-    "cat": 2
-  },
-  {
-    "w": "centre",
-    "ipa": "/ˈsentər/",
-    "vi": "trung tâm",
-    "cat": 3
-  },
-  {
-    "w": "century",
-    "ipa": "/ˈsentʃəri/",
-    "vi": "thế kỷ",
-    "cat": 3
-  },
-  {
-    "w": "ceremony",
-    "ipa": "/ˈserəməni/",
-    "vi": "buổi lễ, nghi thức",
-    "cat": 3
-  },
-  {
-    "w": "certain",
-    "ipa": "/ˈsɜːtən/",
-    "vi": "chắc chắn, nhất định",
-    "cat": 1
-  },
-  {
-    "w": "certainly",
-    "ipa": "/ˈsɜːtənli/",
-    "vi": "chắc chắn rồi",
-    "cat": 1
-  },
-  {
-    "w": "chain",
-    "ipa": "/tʃeɪn/",
-    "vi": "chuỗi, xích",
-    "cat": 2
-  },
-  {
-    "w": "chair",
-    "ipa": "/tʃeər/",
-    "vi": "cái ghế, chủ tọa",
-    "cat": 3
-  },
-  {
-    "w": "challenge",
-    "ipa": "/ˈtʃælɪndʒ/",
-    "vi": "thử thách, thách thức",
-    "cat": 2
-  },
-  {
-    "w": "chamber",
-    "ipa": "/ˈtʃeɪmbər/",
-    "vi": "buồng, phòng họp",
-    "cat": 5
-  },
-  {
-    "w": "champion",
-    "ipa": "/ˈtʃæmpiən/",
-    "vi": "nhà vô địch",
-    "cat": 3
-  },
-  {
-    "w": "chance",
-    "ipa": "/tʃɑːns/",
-    "vi": "cơ hội, sự tình cờ",
-    "cat": 1
-  },
-  {
-    "w": "change",
-    "ipa": "/tʃeɪndʒ/",
-    "vi": "thay đổi, tiền lẻ",
-    "cat": 1
-  },
-  {
-    "w": "channel",
-    "ipa": "/ˈtʃænəl/",
-    "vi": "kênh, luồng",
-    "cat": 4
-  },
-  {
-    "w": "chapter",
-    "ipa": "/ˈtʃæptər/",
-    "vi": "chương (sách)",
-    "cat": 5
-  },
-  {
-    "w": "character",
-    "ipa": "/ˈkærəktər/",
-    "vi": "nhân vật, tính cách, ký tự",
-    "cat": 4
-  },
-  {
-    "w": "charge",
-    "ipa": "/tʃɑːdʒ/",
-    "vi": "tính phí, nạp điện, trách nhiệm",
-    "cat": 2
-  },
-  {
-    "w": "charity",
-    "ipa": "/ˈtʃærəti/",
-    "vi": "từ thiện, tổ chức từ thiện",
-    "cat": 3
-  },
-  {
-    "w": "chart",
-    "ipa": "/tʃɑːt/",
-    "vi": "biểu đồ, đồ thị",
-    "cat": 2
-  },
-  {
-    "w": "chase",
-    "ipa": "/tʃeɪs/",
-    "vi": "đuổi theo, săn đuổi",
-    "cat": 3
-  },
-  {
-    "w": "cheap",
-    "ipa": "/tʃiːp/",
-    "vi": "rẻ, giá rẻ",
-    "cat": 3
-  },
-  {
-    "w": "cheat",
-    "ipa": "/tʃiːt/",
-    "vi": "gian lận, lừa dối",
-    "cat": 1
-  },
-  {
-    "w": "check",
-    "ipa": "/tʃek/",
-    "vi": "kiểm tra, séc",
-    "cat": 2
-  },
-  {
-    "w": "cheek",
-    "ipa": "/tʃiːk/",
-    "vi": "má",
-    "cat": 3
-  },
-  {
-    "w": "cheer",
-    "ipa": "/tʃɪər/",
-    "vi": "cổ vũ, reo hò",
-    "cat": 1
-  },
-  {
-    "w": "cheese",
-    "ipa": "/tʃiːz/",
-    "vi": "phô mai",
-    "cat": 3
-  },
-  {
-    "w": "chemical",
-    "ipa": "/ˈkemɪkəl/",
-    "vi": "hóa chất, thuộc hóa học",
-    "cat": 4
-  },
-  {
-    "w": "chest",
-    "ipa": "/tʃest/",
-    "vi": "ngực, rương",
-    "cat": 3
-  },
-  {
-    "w": "chicken",
-    "ipa": "/ˈtʃɪkɪn/",
-    "vi": "thịt gà, con gà",
-    "cat": 3
-  },
-  {
-    "w": "chief",
-    "ipa": "/tʃiːf/",
-    "vi": "chính, đứng đầu, lãnh đạo",
-    "cat": 2
-  },
-  {
-    "w": "child",
-    "ipa": "/tʃaɪld/",
-    "vi": "đứa trẻ",
-    "cat": 1
-  },
-  {
-    "w": "childhood",
-    "ipa": "/ˈtʃaɪldhʊd/",
-    "vi": "tuổi thơ",
-    "cat": 1
-  },
-  {
-    "w": "chip",
-    "ipa": "/tʃɪp/",
-    "vi": "vi mạch, khoai tây chiên, mẻ",
-    "cat": 4
-  },
-  {
-    "w": "choice",
-    "ipa": "/tʃɔɪs/",
-    "vi": "sự lựa chọn",
-    "cat": 1
-  },
-  {
-    "w": "choose",
-    "ipa": "/tʃuːz/",
-    "vi": "chọn, lựa chọn",
-    "cat": 1
-  },
-  {
-    "w": "church",
-    "ipa": "/tʃɜːtʃ/",
-    "vi": "nhà thờ",
-    "cat": 3
-  },
-  {
-    "w": "circle",
-    "ipa": "/ˈsɜːkəl/",
-    "vi": "hình tròn, vòng tròn",
-    "cat": 4
-  },
-  {
-    "w": "circuit",
-    "ipa": "/ˈsɜːkɪt/",
-    "vi": "mạch điện, vòng đua",
-    "cat": 4
-  },
-  {
-    "w": "circumstance",
-    "ipa": "/ˈsɜːkəmstəns/",
-    "vi": "hoàn cảnh, tình huống",
-    "cat": 5
-  },
-  {
-    "w": "cite",
-    "ipa": "/saɪt/",
-    "vi": "trích dẫn, nêu dẫn chứng",
-    "cat": 5
-  },
-  {
-    "w": "citizen",
-    "ipa": "/ˈsɪtɪzən/",
-    "vi": "công dân",
-    "cat": 3
-  },
-  {
-    "w": "city",
-    "ipa": "/ˈsɪti/",
-    "vi": "thành phố",
-    "cat": 3
-  },
-  {
-    "w": "civil",
-    "ipa": "/ˈsɪvəl/",
-    "vi": "dân sự, lịch sự",
-    "cat": 5
-  },
-  {
-    "w": "claim",
-    "ipa": "/kleɪm/",
-    "vi": "tuyên bố, yêu cầu bồi thường",
-    "cat": 2
-  },
-  {
-    "w": "class",
-    "ipa": "/klɑːs/",
-    "vi": "lớp học, hạng, loại",
-    "cat": 1
-  },
-  {
-    "w": "classic",
-    "ipa": "/ˈklæsɪk/",
-    "vi": "cổ điển, kinh điển",
-    "cat": 3
-  },
-  {
-    "w": "classify",
-    "ipa": "/ˈklæsɪfaɪ/",
-    "vi": "phân loại",
-    "cat": 4
-  },
-  {
-    "w": "clean",
-    "ipa": "/kliːn/",
-    "vi": "sạch sẽ, dọn dẹp",
-    "cat": 1
-  },
-  {
-    "w": "clear",
-    "ipa": "/klɪər/",
-    "vi": "rõ ràng, quang đãng, xóa sạch",
-    "cat": 1
-  },
-  {
-    "w": "clerk",
-    "ipa": "/klɑːk/",
-    "vi": "nhân viên văn phòng, thư ký",
-    "cat": 2
-  },
-  {
-    "w": "clever",
-    "ipa": "/ˈklevər/",
-    "vi": "khôn ngoan, thông minh",
-    "cat": 1
-  },
-  {
-    "w": "click",
-    "ipa": "/klɪk/",
-    "vi": "nhấp chuột, tiếng lách cách",
-    "cat": 4
-  },
-  {
-    "w": "client",
-    "ipa": "/ˈklaɪənt/",
-    "vi": "khách hàng",
-    "cat": 2
-  },
-  {
-    "w": "climate",
-    "ipa": "/ˈklaɪmət/",
-    "vi": "khí hậu",
-    "cat": 4
-  },
-  {
-    "w": "climb",
-    "ipa": "/klaɪm/",
-    "vi": "leo, trèo, tăng lên",
-    "cat": 3
-  },
-  {
-    "w": "clinic",
-    "ipa": "/ˈklɪnɪk/",
-    "vi": "phòng khám",
-    "cat": 3
-  },
-  {
-    "w": "clip",
-    "ipa": "/klɪp/",
-    "vi": "kẹp, đoạn video ngắn",
-    "cat": 4
-  },
-  {
-    "w": "clock",
-    "ipa": "/klɒk/",
-    "vi": "đồng hồ treo tường/để bàn",
-    "cat": 3
-  },
-  {
-    "w": "close",
-    "ipa": "/kləʊz/",
-    "vi": "đóng, gần, thân thiết",
-    "cat": 1
-  },
-  {
-    "w": "closet",
-    "ipa": "/ˈklɒzɪt/",
-    "vi": "tủ quần áo nhỏ",
-    "cat": 3
-  },
-  {
-    "w": "cloth",
-    "ipa": "/klɒθ/",
-    "vi": "vải, khăn lau",
-    "cat": 3
-  },
-  {
-    "w": "clothes",
-    "ipa": "/kləʊðz/",
-    "vi": "quần áo",
-    "cat": 3
-  },
-  {
-    "w": "cloud",
-    "ipa": "/klaʊd/",
-    "vi": "đám mây, đám mây dữ liệu",
-    "cat": 4
-  },
-  {
-    "w": "club",
-    "ipa": "/klʌb/",
-    "vi": "câu lạc bộ",
-    "cat": 3
-  },
-  {
-    "w": "clue",
-    "ipa": "/kluː/",
-    "vi": "manh mối, gợi ý",
-    "cat": 1
-  },
-  {
-    "w": "cluster",
-    "ipa": "/ˈklʌstər/",
-    "vi": "cụm, chùm",
-    "cat": 4
-  },
-  {
-    "w": "coach",
-    "ipa": "/kəʊtʃ/",
-    "vi": "huấn luyện viên, xe khách",
-    "cat": 2
-  },
-  {
-    "w": "coal",
-    "ipa": "/kəʊl/",
-    "vi": "than đá",
-    "cat": 4
-  },
-  {
-    "w": "coast",
-    "ipa": "/kəʊst/",
-    "vi": "bờ biển, vùng ven biển",
-    "cat": 3
-  },
-  {
-    "w": "coat",
-    "ipa": "/kəʊt/",
-    "vi": "áo khoác, lớp phủ",
-    "cat": 3
-  },
-  {
-    "w": "code",
-    "ipa": "/kəʊd/",
-    "vi": "mã, mã lập trình, mật mã",
-    "cat": 4
-  },
-  {
-    "w": "coffee",
-    "ipa": "/ˈkɒfi/",
-    "vi": "cà phê",
-    "cat": 3
-  },
-  {
-    "w": "coin",
-    "ipa": "/kɔɪn/",
-    "vi": "tiền xu, đặt ra từ mới",
-    "cat": 2
-  },
-  {
-    "w": "cold",
-    "ipa": "/kəʊld/",
-    "vi": "lạnh, cảm lạnh, lạnh lùng",
-    "cat": 1
-  },
-  {
-    "w": "collapse",
-    "ipa": "/kəˈlæps/",
-    "vi": "sụp đổ, suy sụp",
-    "cat": 5
-  },
-  {
-    "w": "colleague",
-    "ipa": "/ˈkɒliːɡ/",
-    "vi": "đồng nghiệp",
-    "cat": 2
-  },
-  {
-    "w": "collect",
-    "ipa": "/kəˈlekt/",
-    "vi": "thu thập, sưu tầm",
-    "cat": 2
-  },
-  {
-    "w": "collection",
-    "ipa": "/kəˈlekʃən/",
-    "vi": "bộ sưu tập, sự thu thập",
-    "cat": 3
-  },
-  {
-    "w": "college",
-    "ipa": "/ˈkɒlɪdʒ/",
-    "vi": "cao đẳng, đại học",
-    "cat": 5
-  },
-  {
-    "w": "colour",
-    "ipa": "/ˈkʌlər/",
-    "vi": "màu sắc",
-    "cat": 1
-  },
-  {
-    "w": "column",
-    "ipa": "/ˈkɒləm/",
-    "vi": "cột, chuyên mục",
-    "cat": 4
-  },
-  {
-    "w": "combine",
-    "ipa": "/kəmˈbaɪn/",
-    "vi": "kết hợp, phối hợp",
-    "cat": 4
-  },
-  {
-    "w": "come",
-    "ipa": "/kʌm/",
-    "vi": "đến, tới",
-    "cat": 1
-  },
-  {
-    "w": "comedy",
-    "ipa": "/ˈkɒmədi/",
-    "vi": "hài kịch, phim hài",
-    "cat": 3
-  },
-  {
-    "w": "comfort",
-    "ipa": "/ˈkʌmfət/",
-    "vi": "sự thoải mái, an ủi",
-    "cat": 1
-  },
-  {
-    "w": "comfortable",
-    "ipa": "/ˈkʌmfətəbəl/",
-    "vi": "thoải mái, dễ chịu",
-    "cat": 1
-  },
-  {
-    "w": "command",
-    "ipa": "/kəˈmɑːnd/",
-    "vi": "ra lệnh, câu lệnh",
-    "cat": 4
-  },
-  {
-    "w": "comment",
-    "ipa": "/ˈkɒment/",
-    "vi": "bình luận, nhận xét",
-    "cat": 2
-  },
-  {
-    "w": "commerce",
-    "ipa": "/ˈkɒmɜːs/",
-    "vi": "thương mại",
-    "cat": 2
-  },
-  {
-    "w": "commit",
-    "ipa": "/kəˈmɪt/",
-    "vi": "cam kết, phạm phải",
-    "cat": 2
-  },
-  {
-    "w": "committee",
-    "ipa": "/kəˈmɪti/",
-    "vi": "ủy ban, ban chấp hành",
-    "cat": 2
-  },
-  {
-    "w": "common",
-    "ipa": "/ˈkɒmən/",
-    "vi": "phổ biến, chung",
-    "cat": 1
-  },
-  {
-    "w": "communicate",
-    "ipa": "/kəˈmjuːnɪkeɪt/",
-    "vi": "giao tiếp, truyền đạt",
-    "cat": 2
-  },
-  {
-    "w": "community",
-    "ipa": "/kəˈmjuːnəti/",
-    "vi": "cộng đồng",
-    "cat": 3
-  },
-  {
-    "w": "company",
-    "ipa": "/ˈkʌmpəni/",
-    "vi": "công ty, sự đồng hành",
-    "cat": 2
-  },
-  {
-    "w": "compare",
-    "ipa": "/kəmˈpeər/",
-    "vi": "so sánh, đối chiếu",
-    "cat": 5
-  },
-  {
-    "w": "compete",
-    "ipa": "/kəmˈpiːt/",
-    "vi": "cạnh tranh, thi đấu",
-    "cat": 2
-  },
-  {
-    "w": "competent",
-    "ipa": "/ˈkɒmpɪtənt/",
-    "vi": "có năng lực, thành thạo",
-    "cat": 2
-  },
-  {
-    "w": "competition",
-    "ipa": "/ˌkɒmpəˈtɪʃən/",
-    "vi": "cuộc thi, sự cạnh tranh",
-    "cat": 2
-  },
-  {
-    "w": "compile",
-    "ipa": "/kəmˈpaɪl/",
-    "vi": "biên dịch, tổng hợp",
-    "cat": 4
-  },
-  {
-    "w": "complain",
-    "ipa": "/kəmˈpleɪn/",
-    "vi": "phàn nàn, khiếu nại",
-    "cat": 1
-  },
-  {
-    "w": "complaint",
-    "ipa": "/kəmˈpleɪnt/",
-    "vi": "lời phàn nàn, khiếu nại",
-    "cat": 2
-  },
-  {
-    "w": "complete",
-    "ipa": "/kəmˈpliːt/",
-    "vi": "hoàn thành, đầy đủ",
-    "cat": 1
-  },
-  {
-    "w": "complex",
-    "ipa": "/ˈkɒmpleks/",
-    "vi": "phức tạp, khu phức hợp",
-    "cat": 4
-  },
-  {
-    "w": "component",
-    "ipa": "/kəmˈpəʊnənt/",
-    "vi": "thành phần, linh kiện",
-    "cat": 4
-  },
-  {
-    "w": "compose",
-    "ipa": "/kəmˈpəʊz/",
-    "vi": "soạn thảo, cấu thành",
-    "cat": 5
-  },
-  {
-    "w": "compound",
-    "ipa": "/ˈkɒmpaʊnd/",
-    "vi": "hợp chất, phức hợp",
-    "cat": 4
-  },
-  {
-    "w": "comprehensive",
-    "ipa": "/ˌkɒmprɪˈhensɪv/",
-    "vi": "toàn diện, bao quát",
-    "cat": 5
-  },
-  {
-    "w": "compress",
-    "ipa": "/kəmˈpres/",
-    "vi": "nén lại",
-    "cat": 4
-  },
-  {
-    "w": "compute",
-    "ipa": "/kəmˈpjuːt/",
-    "vi": "tính toán",
-    "cat": 4
-  },
-  {
-    "w": "computer",
-    "ipa": "/kəmˈpjuːtər/",
-    "vi": "máy tính",
-    "cat": 4
-  },
-  {
-    "w": "concept",
-    "ipa": "/ˈkɒnsept/",
-    "vi": "khái niệm, ý tưởng",
-    "cat": 5
-  },
-  {
-    "w": "concern",
-    "ipa": "/kənˈsɜːn/",
-    "vi": "mối quan tâm, liên quan đến",
-    "cat": 2
-  },
-  {
-    "w": "concert",
-    "ipa": "/ˈkɒnsət/",
-    "vi": "buổi hòa nhạc",
-    "cat": 3
-  },
-  {
-    "w": "conclude",
-    "ipa": "/kənˈkluːd/",
-    "vi": "kết luận, kết thúc",
-    "cat": 5
-  },
-  {
-    "w": "conclusion",
-    "ipa": "/kənˈkluːʒən/",
-    "vi": "kết luận, phần kết",
-    "cat": 5
-  },
-  {
-    "w": "concrete",
-    "ipa": "/ˈkɒŋkriːt/",
-    "vi": "bê tông, cụ thể",
-    "cat": 4
-  },
-  {
-    "w": "condition",
-    "ipa": "/kənˈdɪʃən/",
-    "vi": "điều kiện, tình trạng",
-    "cat": 2
-  },
-  {
-    "w": "conduct",
-    "ipa": "/ˈkɒndʌkt/",
-    "vi": "tiến hành, hạnh kiểm, dẫn điện",
-    "cat": 5
-  },
-  {
-    "w": "conference",
-    "ipa": "/ˈkɒnfərəns/",
-    "vi": "hội nghị, hội thảo",
-    "cat": 2
-  },
-  {
-    "w": "confess",
-    "ipa": "/kənˈfes/",
-    "vi": "thú nhận, thừa nhận",
-    "cat": 5
-  },
-  {
-    "w": "confidence",
-    "ipa": "/ˈkɒnfɪdəns/",
-    "vi": "sự tự tin, tin cậy",
-    "cat": 1
-  },
-  {
-    "w": "confident",
-    "ipa": "/ˈkɒnfɪdənt/",
-    "vi": "tự tin",
-    "cat": 1
-  },
-  {
-    "w": "confirm",
-    "ipa": "/kənˈfɜːm/",
-    "vi": "xác nhận",
-    "cat": 2
-  },
-  {
-    "w": "conflict",
-    "ipa": "/ˈkɒnflɪkt/",
-    "vi": "xung đột, mâu thuẫn",
-    "cat": 2
-  },
-  {
-    "w": "confuse",
-    "ipa": "/kənˈfjuːz/",
-    "vi": "làm bối rối, nhầm lẫn",
-    "cat": 1
-  },
-  {
-    "w": "connect",
-    "ipa": "/kəˈnekt/",
-    "vi": "kết nối, liên kết",
-    "cat": 4
-  },
-  {
-    "w": "conscious",
-    "ipa": "/ˈkɒnʃəs/",
-    "vi": "có ý thức, tỉnh táo",
-    "cat": 5
-  },
-  {
-    "w": "consensus",
-    "ipa": "/kənˈsensəs/",
-    "vi": "sự đồng thuận",
-    "cat": 5
-  },
-  {
-    "w": "consequence",
-    "ipa": "/ˈkɒnsɪkwəns/",
-    "vi": "hậu quả, hệ quả",
-    "cat": 5
-  },
-  {
-    "w": "conservative",
-    "ipa": "/kənˈsɜːvətɪv/",
-    "vi": "bảo thủ, thận trọng",
-    "cat": 5
-  },
-  {
-    "w": "consider",
-    "ipa": "/kənˈsɪdər/",
-    "vi": "cân nhắc, xem xét",
-    "cat": 1
-  },
-  {
-    "w": "considerable",
-    "ipa": "/kənˈsɪdərəbəl/",
-    "vi": "đáng kể, lớn",
-    "cat": 5
-  },
-  {
-    "w": "consist",
-    "ipa": "/kənˈsɪst/",
-    "vi": "bao gồm, gồm có",
-    "cat": 5
-  },
-  {
-    "w": "consistent",
-    "ipa": "/kənˈsɪstənt/",
-    "vi": "nhất quán, kiên định",
-    "cat": 4
-  },
-  {
-    "w": "console",
-    "ipa": "/kənˈsəʊl/",
-    "vi": "bảng điều khiển, an ủi",
-    "cat": 4
-  },
-  {
-    "w": "constant",
-    "ipa": "/ˈkɒnstənt/",
-    "vi": "không đổi, liên tục, hằng số",
-    "cat": 4
-  },
-  {
-    "w": "construct",
-    "ipa": "/kənˈstrʌkt/",
-    "vi": "xây dựng, dựng lên",
-    "cat": 4
-  },
-  {
-    "w": "consult",
-    "ipa": "/kənˈsʌlt/",
-    "vi": "tham khảo ý kiến, tư vấn",
-    "cat": 2
-  },
-  {
-    "w": "consume",
-    "ipa": "/kənˈsjuːm/",
-    "vi": "tiêu thụ, sử dụng",
-    "cat": 2
-  },
-  {
-    "w": "consumer",
-    "ipa": "/kənˈsjuːmər/",
-    "vi": "người tiêu dùng",
-    "cat": 2
-  },
-  {
-    "w": "contact",
-    "ipa": "/ˈkɒntækt/",
-    "vi": "liên hệ, tiếp xúc",
-    "cat": 2
-  },
-  {
-    "w": "contain",
-    "ipa": "/kənˈteɪn/",
-    "vi": "chứa đựng, bao gồm",
-    "cat": 1
-  },
-  {
-    "w": "container",
-    "ipa": "/kənˈteɪnər/",
-    "vi": "thùng chứa, container",
-    "cat": 4
-  },
-  {
-    "w": "content",
-    "ipa": "/ˈkɒntent/",
-    "vi": "nội dung, hài lòng",
-    "cat": 2
-  },
-  {
-    "w": "contest",
-    "ipa": "/ˈkɒntest/",
-    "vi": "cuộc thi, tranh tài",
-    "cat": 3
-  },
-  {
-    "w": "context",
-    "ipa": "/ˈkɒntekst/",
-    "vi": "ngữ cảnh, bối cảnh",
-    "cat": 5
-  },
-  {
-    "w": "continent",
-    "ipa": "/ˈkɒntɪnənt/",
-    "vi": "châu lục",
-    "cat": 3
-  },
-  {
-    "w": "continue",
-    "ipa": "/kənˈtɪnjuː/",
-    "vi": "tiếp tục",
-    "cat": 1
-  },
-  {
-    "w": "contract",
-    "ipa": "/ˈkɒntrækt/",
-    "vi": "hợp đồng, thu hẹp",
-    "cat": 2
-  },
-  {
-    "w": "contrast",
-    "ipa": "/ˈkɒntrɑːst/",
-    "vi": "sự tương phản, đối lập",
-    "cat": 5
-  },
-  {
-    "w": "contribute",
-    "ipa": "/kənˈtrɪbjuːt/",
-    "vi": "đóng góp, góp phần",
-    "cat": 2
-  },
-  {
-    "w": "control",
-    "ipa": "/kənˈtrəʊl/",
-    "vi": "kiểm soát, điều khiển",
-    "cat": 4
-  },
-  {
-    "w": "controversy",
-    "ipa": "/ˈkɒntrəvɜːsi/",
-    "vi": "sự tranh cãi",
-    "cat": 5
-  },
-  {
-    "w": "convenient",
-    "ipa": "/kənˈviːniənt/",
-    "vi": "thuận tiện, tiện lợi",
-    "cat": 3
-  },
-  {
-    "w": "convention",
-    "ipa": "/kənˈvenʃən/",
-    "vi": "quy ước, hội nghị",
-    "cat": 5
-  },
-  {
-    "w": "conversation",
-    "ipa": "/ˌkɒnvəˈseɪʃən/",
-    "vi": "cuộc trò chuyện",
-    "cat": 1
-  },
-  {
-    "w": "convert",
-    "ipa": "/kənˈvɜːt/",
-    "vi": "chuyển đổi",
-    "cat": 4
-  },
-  {
-    "w": "convince",
-    "ipa": "/kənˈvɪns/",
-    "vi": "thuyết phục",
-    "cat": 2
-  },
-  {
-    "w": "cook",
-    "ipa": "/kʊk/",
-    "vi": "nấu ăn, đầu bếp",
-    "cat": 3
-  },
-  {
-    "w": "cookie",
-    "ipa": "/ˈkʊki/",
-    "vi": "bánh quy, cookie trình duyệt",
-    "cat": 4
-  },
-  {
-    "w": "cool",
-    "ipa": "/kuːl/",
-    "vi": "mát mẻ, ngầu, bình tĩnh",
-    "cat": 1
-  },
-  {
-    "w": "copy",
-    "ipa": "/ˈkɒpi/",
-    "vi": "sao chép, bản sao",
-    "cat": 4
-  },
-  {
-    "w": "core",
-    "ipa": "/kɔːr/",
-    "vi": "cốt lõi, lõi",
-    "cat": 4
-  },
-  {
-    "w": "corner",
-    "ipa": "/ˈkɔːnər/",
-    "vi": "góc, góc đường",
-    "cat": 3
-  },
-  {
-    "w": "corporate",
-    "ipa": "/ˈkɔːpərət/",
-    "vi": "thuộc doanh nghiệp/tập đoàn",
-    "cat": 2
-  },
-  {
-    "w": "correct",
-    "ipa": "/kəˈrekt/",
-    "vi": "đúng, chính xác, sửa lại",
-    "cat": 1
-  },
-  {
-    "w": "correspond",
-    "ipa": "/ˌkɒrɪˈspɒnd/",
-    "vi": "tương ứng, trao đổi thư từ",
-    "cat": 5
-  },
-  {
-    "w": "cost",
-    "ipa": "/kɒst/",
-    "vi": "chi phí, trị giá",
-    "cat": 2
-  },
-  {
-    "w": "cotton",
-    "ipa": "/ˈkɒtən/",
-    "vi": "bông, vải cotton",
-    "cat": 3
-  },
-  {
-    "w": "couch",
-    "ipa": "/kaʊtʃ/",
-    "vi": "ghế sofa dài",
-    "cat": 3
-  },
-  {
-    "w": "cough",
-    "ipa": "/kɒf/",
-    "vi": "ho, tiếng ho",
-    "cat": 3
-  },
-  {
-    "w": "could",
-    "ipa": "/kʊd/",
-    "vi": "có thể (quá khứ của can)",
-    "cat": 1
-  },
-  {
-    "w": "council",
-    "ipa": "/ˈkaʊnsəl/",
-    "vi": "hội đồng",
-    "cat": 2
-  },
-  {
-    "w": "count",
-    "ipa": "/kaʊnt/",
-    "vi": "đếm, tính đến, có giá trị",
-    "cat": 1
-  },
-  {
-    "w": "counter",
-    "ipa": "/ˈkaʊntər/",
-    "vi": "quầy, bộ đếm, phản bác",
-    "cat": 4
-  },
-  {
-    "w": "country",
-    "ipa": "/ˈkʌntri/",
-    "vi": "đất nước, vùng quê",
-    "cat": 3
-  },
-  {
-    "w": "county",
-    "ipa": "/ˈkaʊnti/",
-    "vi": "hạt, quận",
-    "cat": 3
-  },
-  {
-    "w": "couple",
-    "ipa": "/ˈkʌpəl/",
-    "vi": "cặp, đôi, vài",
-    "cat": 1
-  },
-  {
-    "w": "courage",
-    "ipa": "/ˈkʌrɪdʒ/",
-    "vi": "lòng can đảm, dũng khí",
-    "cat": 1
-  },
-  {
-    "w": "course",
-    "ipa": "/kɔːs/",
-    "vi": "khóa học, lộ trình, món ăn",
-    "cat": 3
-  },
-  {
-    "w": "court",
-    "ipa": "/kɔːt/",
-    "vi": "tòa án, sân chơi",
-    "cat": 3
-  },
-  {
-    "w": "cousin",
-    "ipa": "/ˈkʌzən/",
-    "vi": "anh/chị/em họ",
-    "cat": 1
-  },
-  {
-    "w": "cover",
-    "ipa": "/ˈkʌvər/",
-    "vi": "che phủ, bìa, bao quát",
-    "cat": 1
-  },
-  {
-    "w": "cow",
-    "ipa": "/kaʊ/",
-    "vi": "con bò cái",
-    "cat": 3
-  },
-  {
-    "w": "crack",
-    "ipa": "/kræk/",
-    "vi": "nứt, phá vỡ, tiếng răng rắc",
-    "cat": 4
-  },
-  {
-    "w": "craft",
-    "ipa": "/krɑːft/",
-    "vi": "thủ công, nghề thủ công, kỹ xảo",
-    "cat": 3
-  },
-  {
-    "w": "crash",
-    "ipa": "/kræʃ/",
-    "vi": "va chạm, sập/treo hệ thống",
-    "cat": 4
-  },
-  {
-    "w": "crazy",
-    "ipa": "/ˈkreɪzi/",
-    "vi": "điên rồ, cuồng nhiệt",
-    "cat": 1
-  },
-  {
-    "w": "cream",
-    "ipa": "/kriːm/",
-    "vi": "kem, màu kem",
-    "cat": 3
-  },
-  {
-    "w": "create",
-    "ipa": "/kriˈeɪt/",
-    "vi": "tạo ra, sáng tạo",
-    "cat": 2
-  },
-  {
-    "w": "creation",
-    "ipa": "/kriˈeɪʃən/",
-    "vi": "sự sáng tạo, tác phẩm",
-    "cat": 5
-  },
-  {
-    "w": "creative",
-    "ipa": "/kriˈeɪtɪv/",
-    "vi": "sáng tạo",
-    "cat": 2
-  },
-  {
-    "w": "creature",
-    "ipa": "/ˈkriːtʃər/",
-    "vi": "sinh vật, tạo vật",
-    "cat": 3
-  },
-  {
-    "w": "credit",
-    "ipa": "/ˈkredɪt/",
-    "vi": "tín dụng, tín chỉ, ghi nhận",
-    "cat": 2
-  },
-  {
-    "w": "crew",
-    "ipa": "/kruː/",
-    "vi": "phi hành đoàn, đội ngũ",
-    "cat": 3
-  },
-  {
-    "w": "crime",
-    "ipa": "/kraɪm/",
-    "vi": "tội ác, tội phạm",
-    "cat": 3
-  },
-  {
-    "w": "crisis",
-    "ipa": "/ˈkraɪsɪs/",
-    "vi": "khủng hoảng",
-    "cat": 2
-  },
-  {
-    "w": "criterion",
-    "ipa": "/kraɪˈtɪəriən/",
-    "vi": "tiêu chí, tiêu chuẩn",
-    "cat": 5
-  },
-  {
-    "w": "critic",
-    "ipa": "/ˈkrɪtɪk/",
-    "vi": "nhà phê bình, người chỉ trích",
-    "cat": 5
-  },
-  {
-    "w": "critical",
-    "ipa": "/ˈkrɪtɪkəl/",
-    "vi": "quan trọng, mang tính phê phán",
-    "cat": 5
-  },
-  {
-    "w": "criticism",
-    "ipa": "/ˈkrɪtɪsɪzəm/",
-    "vi": "sự phê bình, chỉ trích",
-    "cat": 5
-  },
-  {
-    "w": "crop",
-    "ipa": "/krɒp/",
-    "vi": "mùa màng, cây trồng, cắt xén",
-    "cat": 4
-  },
-  {
-    "w": "cross",
-    "ipa": "/krɒs/",
-    "vi": "băng qua, chữ thập, cáu kỉnh",
-    "cat": 3
-  },
-  {
-    "w": "crowd",
-    "ipa": "/kraʊd/",
-    "vi": "đám đông",
-    "cat": 3
-  },
-  {
-    "w": "crown",
-    "ipa": "/kraʊn/",
-    "vi": "vương miện",
-    "cat": 3
-  },
-  {
-    "w": "crucial",
-    "ipa": "/ˈkruːʃəl/",
-    "vi": "then chốt, cực kỳ quan trọng",
-    "cat": 5
-  },
-  {
-    "w": "cruel",
-    "ipa": "/ˈkruːəl/",
-    "vi": "tàn nhẫn, độc ác",
-    "cat": 1
-  },
-  {
-    "w": "crush",
-    "ipa": "/krʌʃ/",
-    "vi": "nghiền nát, cảm nắng",
-    "cat": 1
-  },
-  {
-    "w": "cry",
-    "ipa": "/kraɪ/",
-    "vi": "khóc, kêu lên",
-    "cat": 1
-  },
-  {
-    "w": "crystal",
-    "ipa": "/ˈkrɪstəl/",
-    "vi": "pha lê, tinh thể",
-    "cat": 4
-  },
-  {
-    "w": "culture",
-    "ipa": "/ˈkʌltʃər/",
-    "vi": "văn hóa",
-    "cat": 3
-  },
-  {
-    "w": "cup",
-    "ipa": "/kʌp/",
-    "vi": "cái cốc, chiếc cúp",
-    "cat": 3
-  },
-  {
-    "w": "curious",
-    "ipa": "/ˈkjʊəriəs/",
-    "vi": "tò mò, ham hiểu biết",
-    "cat": 1
-  },
-  {
-    "w": "currency",
-    "ipa": "/ˈkʌrənsi/",
-    "vi": "tiền tệ, lưu hành",
-    "cat": 2
-  },
-  {
-    "w": "current",
-    "ipa": "/ˈkʌrənt/",
-    "vi": "hiện tại, dòng chảy, dòng điện",
-    "cat": 4
-  },
-  {
-    "w": "curtain",
-    "ipa": "/ˈkɜːtən/",
-    "vi": "rèm cửa, màn sân khấu",
-    "cat": 3
-  },
-  {
-    "w": "curve",
-    "ipa": "/kɜːv/",
-    "vi": "đường cong, uốn cong",
-    "cat": 4
-  },
-  {
-    "w": "custom",
-    "ipa": "/ˈkʌstəm/",
-    "vi": "phong tục, tập quán, tùy chỉnh",
-    "cat": 3
-  },
-  {
-    "w": "customer",
-    "ipa": "/ˈkʌstəmər/",
-    "vi": "khách hàng",
-    "cat": 2
-  },
-  {
-    "w": "cut",
-    "ipa": "/kʌt/",
-    "vi": "cắt, giảm bớt",
-    "cat": 1
-  },
-  {
-    "w": "cycle",
-    "ipa": "/ˈsaɪkəl/",
-    "vi": "chu kỳ, xe đạp",
-    "cat": 4
-  },
-  {
-    "w": "dad",
-    "ipa": "/dæd/",
-    "vi": "bố, ba",
-    "cat": 1
-  },
-  {
-    "w": "daily",
-    "ipa": "/ˈdeɪli/",
-    "vi": "hàng ngày",
-    "cat": 1
-  },
-  {
-    "w": "damage",
-    "ipa": "/ˈdæmɪdʒ/",
-    "vi": "thiệt hại, làm hư hại",
-    "cat": 2
-  },
-  {
-    "w": "dance",
-    "ipa": "/dɑːns/",
-    "vi": "nhảy múa, khiêu vũ",
-    "cat": 3
-  },
-  {
-    "w": "danger",
-    "ipa": "/ˈdeɪndʒər/",
-    "vi": "mối nguy hiểm",
-    "cat": 1
-  },
-  {
-    "w": "dangerous",
-    "ipa": "/ˈdeɪndʒərəs/",
-    "vi": "nguy hiểm",
-    "cat": 1
-  },
-  {
-    "w": "dare",
-    "ipa": "/deər/",
-    "vi": "dám, thách thức",
-    "cat": 1
-  },
-  {
-    "w": "dark",
-    "ipa": "/dɑːk/",
-    "vi": "tối, tối tăm, sẫm màu",
-    "cat": 1
-  },
-  {
-    "w": "data",
-    "ipa": "/ˈdeɪtə/",
-    "vi": "dữ liệu",
-    "cat": 4
-  },
-  {
-    "w": "database",
-    "ipa": "/ˈdeɪtəbeɪs/",
-    "vi": "cơ sở dữ liệu",
-    "cat": 4
-  },
-  {
-    "w": "date",
-    "ipa": "/deɪt/",
-    "vi": "ngày tháng, hẹn hò, chà là",
-    "cat": 1
-  },
-  {
-    "w": "daughter",
-    "ipa": "/ˈdɔːtər/",
-    "vi": "con gái",
-    "cat": 1
-  },
-  {
-    "w": "day",
-    "ipa": "/deɪ/",
-    "vi": "ngày, ban ngày",
-    "cat": 1
-  },
-  {
-    "w": "dead",
-    "ipa": "/ded/",
-    "vi": "chết, đã tắt, hết pin",
-    "cat": 1
-  },
-  {
-    "w": "deadline",
-    "ipa": "/ˈdedlaɪn/",
-    "vi": "hạn chót",
-    "cat": 2
-  },
-  {
-    "w": "deal",
-    "ipa": "/diːl/",
-    "vi": "thỏa thuận, xử lý, nhiều",
-    "cat": 2
-  },
-  {
-    "w": "dear",
-    "ipa": "/dɪər/",
-    "vi": "thân mến, đắt đỏ",
-    "cat": 1
-  },
-  {
-    "w": "death",
-    "ipa": "/deθ/",
-    "vi": "cái chết, sự tử vong",
-    "cat": 3
-  },
-  {
-    "w": "debate",
-    "ipa": "/dɪˈbeɪt/",
-    "vi": "cuộc tranh luận, tranh biện",
-    "cat": 5
-  },
-  {
-    "w": "debt",
-    "ipa": "/det/",
-    "vi": "món nợ, công nợ",
-    "cat": 2
-  },
-  {
-    "w": "decade",
-    "ipa": "/ˈdekeɪd/",
-    "vi": "thập kỷ (10 năm)",
-    "cat": 3
-  },
-  {
-    "w": "decent",
-    "ipa": "/ˈdiːsənt/",
-    "vi": "đàng hoàng, tử tế, khá ổn",
-    "cat": 1
-  },
-  {
-    "w": "decide",
-    "ipa": "/dɪˈsaɪd/",
-    "vi": "quyết định",
-    "cat": 1
-  },
-  {
-    "w": "decision",
-    "ipa": "/dɪˈsɪʒən/",
-    "vi": "sự quyết định",
-    "cat": 2
-  },
-  {
-    "w": "declare",
-    "ipa": "/dɪˈkleər/",
-    "vi": "tuyên bố, khai báo",
-    "cat": 5
-  },
-  {
-    "w": "decline",
-    "ipa": "/dɪˈklaɪn/",
-    "vi": "từ chối, suy giảm",
-    "cat": 2
-  },
-  {
-    "w": "decorate",
-    "ipa": "/ˈdekəreɪt/",
-    "vi": "trang trí",
-    "cat": 3
-  },
-  {
-    "w": "decrease",
-    "ipa": "/dɪˈkriːs/",
-    "vi": "giảm, sự sụt giảm",
-    "cat": 4
-  },
-  {
-    "w": "deep",
-    "ipa": "/diːp/",
-    "vi": "sâu, sâu sắc",
-    "cat": 1
-  },
-  {
-    "w": "deer",
-    "ipa": "/dɪər/",
-    "vi": "con hươu, con nai",
-    "cat": 3
-  },
-  {
-    "w": "default",
-    "ipa": "/dɪˈfɔːlt/",
-    "vi": "mặc định, vỡ nợ",
-    "cat": 4
-  },
-  {
-    "w": "defeat",
-    "ipa": "/dɪˈfiːt/",
-    "vi": "đánh bại, thất bại",
-    "cat": 3
-  },
-  {
-    "w": "defend",
-    "ipa": "/dɪˈfend/",
-    "vi": "bảo vệ, bào chữa",
-    "cat": 5
-  },
-  {
-    "w": "define",
-    "ipa": "/dɪˈfaɪn/",
-    "vi": "định nghĩa, xác định",
-    "cat": 5
-  },
-  {
-    "w": "definite",
-    "ipa": "/ˈdefɪnət/",
-    "vi": "rõ ràng, dứt khoát",
-    "cat": 1
-  },
-  {
-    "w": "definition",
-    "ipa": "/ˌdefɪˈnɪʃən/",
-    "vi": "định nghĩa",
-    "cat": 5
-  },
-  {
-    "w": "degree",
-    "ipa": "/dɪˈɡriː/",
-    "vi": "mức độ, bằng cấp, độ",
-    "cat": 4
-  },
-  {
-    "w": "delay",
-    "ipa": "/dɪˈleɪ/",
-    "vi": "trì hoãn, độ trễ",
-    "cat": 2
-  },
-  {
-    "w": "delete",
-    "ipa": "/dɪˈliːt/",
-    "vi": "xóa",
-    "cat": 4
-  },
-  {
-    "w": "delicate",
-    "ipa": "/ˈdelɪkət/",
-    "vi": "mong manh, tinh tế",
-    "cat": 5
-  },
-  {
-    "w": "deliver",
-    "ipa": "/dɪˈlɪvər/",
-    "vi": "giao hàng, phân phối, phát biểu",
-    "cat": 2
-  },
-  {
-    "w": "demand",
-    "ipa": "/dɪˈmɑːnd/",
-    "vi": "yêu cầu, nhu cầu",
-    "cat": 2
-  },
-  {
-    "w": "democracy",
-    "ipa": "/dɪˈmɒkrəsi/",
-    "vi": "nền dân chủ",
-    "cat": 5
-  },
-  {
-    "w": "demonstrate",
-    "ipa": "/ˈdemənstreɪt/",
-    "vi": "chứng minh, minh họa, biểu tình",
-    "cat": 5
-  },
-  {
-    "w": "deny",
-    "ipa": "/dɪˈnaɪ/",
-    "vi": "phủ nhận, từ chối",
-    "cat": 2
-  },
-  {
-    "w": "depart",
-    "ipa": "/dɪˈpɑːt/",
-    "vi": "khởi hành, rời đi",
-    "cat": 3
-  },
-  {
-    "w": "department",
-    "ipa": "/dɪˈpɑːtmənt/",
-    "vi": "phòng ban, khoa, bộ",
-    "cat": 2
-  },
-  {
-    "w": "depend",
-    "ipa": "/dɪˈpend/",
-    "vi": "phụ thuộc, dựa vào",
-    "cat": 1
-  },
-  {
-    "w": "deposit",
-    "ipa": "/dɪˈpɒzɪt/",
-    "vi": "tiền đặt cọc, tiền gửi",
-    "cat": 2
-  },
-  {
-    "w": "depress",
-    "ipa": "/dɪˈpres/",
-    "vi": "làm chán nản, suy thoái",
-    "cat": 5
-  },
-  {
-    "w": "depth",
-    "ipa": "/depθ/",
-    "vi": "độ sâu, chiều sâu",
-    "cat": 4
-  },
-  {
-    "w": "derive",
-    "ipa": "/dɪˈraɪv/",
-    "vi": "bắt nguồn từ, rút ra",
-    "cat": 5
-  },
-  {
-    "w": "describe",
-    "ipa": "/dɪˈskraɪb/",
-    "vi": "mô tả, miêu tả",
-    "cat": 1
-  },
-  {
-    "w": "description",
-    "ipa": "/dɪˈskrɪpʃən/",
-    "vi": "sự mô tả",
-    "cat": 1
-  },
-  {
-    "w": "desert",
-    "ipa": "/ˈdezət/",
-    "vi": "sa mạc, rời bỏ",
-    "cat": 3
-  },
-  {
-    "w": "deserve",
-    "ipa": "/dɪˈzɜːv/",
-    "vi": "xứng đáng",
-    "cat": 1
-  },
-  {
-    "w": "design",
-    "ipa": "/dɪˈzaɪn/",
-    "vi": "thiết kế",
-    "cat": 4
-  },
-  {
-    "w": "desire",
-    "ipa": "/dɪˈzaɪər/",
-    "vi": "khát khao, mong muốn",
-    "cat": 5
-  },
-  {
-    "w": "desk",
-    "ipa": "/desk/",
-    "vi": "bàn làm việc, bàn học",
-    "cat": 2
-  },
-  {
-    "w": "despite",
-    "ipa": "/dɪˈspaɪt/",
-    "vi": "bất chấp, mặc dù",
-    "cat": 5
-  },
-  {
-    "w": "destroy",
-    "ipa": "/dɪˈstrɔɪ/",
-    "vi": "phá hủy, hủy diệt",
-    "cat": 3
-  },
-  {
-    "w": "detail",
-    "ipa": "/ˈdiːteɪl/",
-    "vi": "chi tiết",
-    "cat": 2
-  },
-  {
-    "w": "detect",
-    "ipa": "/dɪˈtekt/",
-    "vi": "phát hiện, dò tìm",
-    "cat": 4
-  },
-  {
-    "w": "determine",
-    "ipa": "/dɪˈtɜːmɪn/",
-    "vi": "xác định, quyết tâm",
-    "cat": 5
-  },
-  {
-    "w": "develop",
-    "ipa": "/dɪˈveləp/",
-    "vi": "phát triển",
-    "cat": 2
-  },
-  {
-    "w": "device",
-    "ipa": "/dɪˈvaɪs/",
-    "vi": "thiết bị",
-    "cat": 4
-  },
-  {
-    "w": "devote",
-    "ipa": "/dɪˈvəʊt/",
-    "vi": "cống hiến, dành hết cho",
-    "cat": 5
-  },
-  {
-    "w": "diagram",
-    "ipa": "/ˈdaɪəɡræm/",
-    "vi": "sơ đồ, biểu đồ",
-    "cat": 4
-  },
-  {
-    "w": "dialogue",
-    "ipa": "/ˈdaɪəlɒɡ/",
-    "vi": "cuộc đối thoại",
-    "cat": 1
-  },
-  {
-    "w": "diamond",
-    "ipa": "/ˈdaɪəmənd/",
-    "vi": "kim cương, hình thoi",
-    "cat": 3
-  },
-  {
-    "w": "diary",
-    "ipa": "/ˈdaɪəri/",
-    "vi": "nhật ký",
-    "cat": 3
-  },
-  {
-    "w": "dictionary",
-    "ipa": "/ˈdɪkʃənəri/",
-    "vi": "từ điển",
-    "cat": 1
-  },
-  {
-    "w": "die",
-    "ipa": "/daɪ/",
-    "vi": "chết, qua đời",
-    "cat": 1
-  },
-  {
-    "w": "diet",
-    "ipa": "/ˈdaɪət/",
-    "vi": "chế độ ăn uống",
-    "cat": 3
-  },
-  {
-    "w": "differ",
-    "ipa": "/ˈdɪfər/",
-    "vi": "khác nhau, bất đồng",
-    "cat": 1
-  },
-  {
-    "w": "difference",
-    "ipa": "/ˈdɪfərəns/",
-    "vi": "sự khác biệt",
-    "cat": 1
-  },
-  {
-    "w": "different",
-    "ipa": "/ˈdɪfərənt/",
-    "vi": "khác nhau",
-    "cat": 1
-  },
-  {
-    "w": "difficult",
-    "ipa": "/ˈdɪfɪkəlt/",
-    "vi": "khó, khó khăn",
-    "cat": 1
-  },
-  {
-    "w": "dig",
-    "ipa": "/dɪɡ/",
-    "vi": "đào, bới",
-    "cat": 3
-  },
-  {
-    "w": "digital",
-    "ipa": "/ˈdɪdʒɪtəl/",
-    "vi": "kỹ thuật số",
-    "cat": 4
-  },
-  {
-    "w": "dilemma",
-    "ipa": "/daɪˈlemə/",
-    "vi": "thế tiến thoái lưỡng nan",
-    "cat": 5
-  },
-  {
-    "w": "dimension",
-    "ipa": "/daɪˈmenʃən/",
-    "vi": "chiều, kích thước",
-    "cat": 4
-  },
-  {
-    "w": "dinner",
-    "ipa": "/ˈdɪnər/",
-    "vi": "bữa tối",
-    "cat": 3
-  },
-  {
-    "w": "direct",
-    "ipa": "/dəˈrekt/",
-    "vi": "trực tiếp, chỉ đạo, hướng dẫn",
-    "cat": 2
-  },
-  {
-    "w": "direction",
-    "ipa": "/dəˈrekʃən/",
-    "vi": "hướng, phương hướng",
-    "cat": 3
-  },
-  {
-    "w": "director",
-    "ipa": "/dəˈrektər/",
-    "vi": "giám đốc, đạo diễn",
-    "cat": 2
-  },
-  {
-    "w": "dirt",
-    "ipa": "/dɜːt/",
-    "vi": "đất bẩn, bụi bẩn",
-    "cat": 3
-  },
-  {
-    "w": "disagree",
-    "ipa": "/ˌdɪsəˈɡriː/",
-    "vi": "không đồng ý, bất đồng",
-    "cat": 1
-  },
-  {
-    "w": "disappear",
-    "ipa": "/ˌdɪsəˈpɪər/",
-    "vi": "biến mất",
-    "cat": 1
-  },
-  {
-    "w": "disappoint",
-    "ipa": "/ˌdɪsəˈpɔɪnt/",
-    "vi": "làm thất vọng",
-    "cat": 1
-  },
-  {
-    "w": "disaster",
-    "ipa": "/dɪˈzɑːstər/",
-    "vi": "thảm họa",
-    "cat": 3
-  },
-  {
-    "w": "disc",
-    "ipa": "/dɪsk/",
-    "vi": "đĩa (quang/lưu trữ)",
-    "cat": 4
-  },
-  {
-    "w": "discharge",
-    "ipa": "/dɪsˈtʃɑːdʒ/",
-    "vi": "xả ra, xuất viện, phóng điện",
-    "cat": 4
-  },
-  {
-    "w": "discipline",
-    "ipa": "/ˈdɪsəplɪn/",
-    "vi": "kỷ luật, ngành học",
-    "cat": 5
-  },
-  {
-    "w": "disclose",
-    "ipa": "/dɪsˈkləʊz/",
-    "vi": "tiết lộ, công bố",
-    "cat": 2
-  },
-  {
-    "w": "discount",
-    "ipa": "/ˈdɪskaʊnt/",
-    "vi": "giảm giá, chiết khấu",
-    "cat": 2
-  },
-  {
-    "w": "discover",
-    "ipa": "/dɪˈskʌvər/",
-    "vi": "khám phá, phát hiện",
-    "cat": 4
-  },
-  {
-    "w": "discuss",
-    "ipa": "/dɪˈskʌs/",
-    "vi": "thảo luận, bàn bạc",
-    "cat": 2
-  },
-  {
-    "w": "disease",
-    "ipa": "/dɪˈziːz/",
-    "vi": "bệnh tật, dịch bệnh",
-    "cat": 3
-  },
-  {
-    "w": "dish",
-    "ipa": "/dɪʃ/",
-    "vi": "món ăn, cái đĩa",
-    "cat": 3
-  },
-  {
-    "w": "disk",
-    "ipa": "/dɪsk/",
-    "vi": "ổ đĩa, đĩa từ",
-    "cat": 4
-  },
-  {
-    "w": "dismiss",
-    "ipa": "/dɪsˈmɪs/",
-    "vi": "sa thải, gạt bỏ",
-    "cat": 2
-  },
-  {
-    "w": "display",
-    "ipa": "/dɪˈspleɪ/",
-    "vi": "hiển thị, trưng bày",
-    "cat": 4
-  },
-  {
-    "w": "dispute",
-    "ipa": "/dɪˈspjuːt/",
-    "vi": "tranh chấp, tranh cãi",
-    "cat": 2
-  },
-  {
-    "w": "distance",
-    "ipa": "/ˈdɪstəns/",
-    "vi": "khoảng cách",
-    "cat": 3
-  },
-  {
-    "w": "distinct",
-    "ipa": "/dɪˈstɪŋkt/",
-    "vi": "riêng biệt, rõ ràng",
-    "cat": 5
-  },
-  {
-    "w": "distinguish",
-    "ipa": "/dɪˈstɪŋɡwɪʃ/",
-    "vi": "phân biệt",
-    "cat": 5
-  },
-  {
-    "w": "distribute",
-    "ipa": "/dɪˈstrɪbjuːt/",
-    "vi": "phân phối, phân phát",
-    "cat": 2
-  },
-  {
-    "w": "district",
-    "ipa": "/ˈdɪstrɪkt/",
-    "vi": "quận, huyện, khu vực",
-    "cat": 3
-  },
-  {
-    "w": "disturb",
-    "ipa": "/dɪˈstɜːb/",
-    "vi": "làm phiền, làm xáo trộn",
-    "cat": 1
-  },
-  {
-    "w": "dive",
-    "ipa": "/daɪv/",
-    "vi": "lặn, lao xuống",
-    "cat": 3
-  },
-  {
-    "w": "diverse",
-    "ipa": "/daɪˈvɜːs/",
-    "vi": "đa dạng, phong phú",
-    "cat": 5
-  },
-  {
-    "w": "divide",
-    "ipa": "/dɪˈvaɪd/",
-    "vi": "chia, phân chia",
-    "cat": 4
-  },
-  {
-    "w": "divorce",
-    "ipa": "/dɪˈvɔːs/",
-    "vi": "ly hôn",
-    "cat": 3
-  },
-  {
-    "w": "doctor",
-    "ipa": "/ˈdɒktər/",
-    "vi": "bác sĩ, tiến sĩ",
-    "cat": 3
-  },
-  {
-    "w": "document",
-    "ipa": "/ˈdɒkjument/",
-    "vi": "tài liệu, văn bản",
-    "cat": 2
-  },
-  {
-    "w": "dog",
-    "ipa": "/dɒɡ/",
-    "vi": "con chó",
-    "cat": 3
-  },
-  {
-    "w": "dollar",
-    "ipa": "/ˈdɒlər/",
-    "vi": "đô la",
-    "cat": 2
-  },
-  {
-    "w": "domain",
-    "ipa": "/dəʊˈmeɪn/",
-    "vi": "lĩnh vực, tên miền",
-    "cat": 4
-  },
-  {
-    "w": "domestic",
-    "ipa": "/dəˈmestɪk/",
-    "vi": "nội địa, trong nước, gia đình",
-    "cat": 2
-  },
-  {
-    "w": "dominant",
-    "ipa": "/ˈdɒmɪnənt/",
-    "vi": "chi phối, chiếm ưu thế",
-    "cat": 5
-  },
-  {
-    "w": "donate",
-    "ipa": "/dəʊˈneɪt/",
-    "vi": "quyên góp, hiến tặng",
-    "cat": 3
-  },
-  {
-    "w": "door",
-    "ipa": "/dɔːr/",
-    "vi": "cửa ra vào",
-    "cat": 3
-  },
-  {
-    "w": "double",
-    "ipa": "/ˈdʌbəl/",
-    "vi": "gấp đôi, đôi",
-    "cat": 1
-  },
-  {
-    "w": "doubt",
-    "ipa": "/daʊt/",
-    "vi": "sự nghi ngờ, nghi ngờ",
-    "cat": 1
-  },
-  {
-    "w": "down",
-    "ipa": "/daʊn/",
-    "vi": "xuống, phía dưới",
-    "cat": 1
-  },
-  {
-    "w": "download",
-    "ipa": "/ˌdaʊnˈləʊd/",
-    "vi": "tải xuống",
-    "cat": 4
-  },
-  {
-    "w": "downstairs",
-    "ipa": "/ˌdaʊnˈsteəz/",
-    "vi": "ở tầng dưới, xuống cầu thang",
-    "cat": 3
-  },
-  {
-    "w": "dozen",
-    "ipa": "/ˈdʌzən/",
-    "vi": "một tá (12 cái)",
-    "cat": 2
-  },
-  {
-    "w": "draft",
-    "ipa": "/drɑːft/",
-    "vi": "bản nháp, phác thảo",
-    "cat": 2
-  },
-  {
-    "w": "drag",
-    "ipa": "/dræɡ/",
-    "vi": "kéo, kéo lê",
-    "cat": 4
-  },
-  {
-    "w": "drama",
-    "ipa": "/ˈdrɑːmə/",
-    "vi": "kịch, phim truyền hình",
-    "cat": 3
-  },
-  {
-    "w": "draw",
-    "ipa": "/drɔː/",
-    "vi": "vẽ, kéo, rút ra",
-    "cat": 1
-  },
-  {
-    "w": "drawer",
-    "ipa": "/drɔːr/",
-    "vi": "ngăn kéo",
-    "cat": 3
-  },
-  {
-    "w": "dream",
-    "ipa": "/driːm/",
-    "vi": "giấc mơ, mơ ước",
-    "cat": 1
-  },
-  {
-    "w": "dress",
-    "ipa": "/dres/",
-    "vi": "váy, trang phục, mặc đồ",
-    "cat": 3
-  },
-  {
-    "w": "drink",
-    "ipa": "/drɪŋk/",
-    "vi": "uống, đồ uống",
-    "cat": 3
-  },
-  {
-    "w": "drive",
-    "ipa": "/draɪv/",
-    "vi": "lái xe, thúc đẩy",
-    "cat": 3
-  },
-  {
-    "w": "driver",
-    "ipa": "/ˈdraɪvər/",
-    "vi": "tài xế, người lái xe, trình điều khiển",
-    "cat": 4
-  },
-  {
-    "w": "drop",
-    "ipa": "/drɒp/",
-    "vi": "rơi, thả, giảm",
-    "cat": 1
-  },
-  {
-    "w": "drug",
-    "ipa": "/drʌɡ/",
-    "vi": "thuốc, dược phẩm, ma túy",
-    "cat": 3
-  },
-  {
-    "w": "drum",
-    "ipa": "/drʌm/",
-    "vi": "cái trống",
-    "cat": 3
-  },
-  {
-    "w": "dry",
-    "ipa": "/draɪ/",
-    "vi": "khô, làm khô",
-    "cat": 1
-  },
-  {
-    "w": "due",
-    "ipa": "/djuː/",
-    "vi": "đến hạn, do bởi",
-    "cat": 2
-  },
-  {
-    "w": "dull",
-    "ipa": "/dʌl/",
-    "vi": "buồn tẻ, cùn, mờ đục",
-    "cat": 1
-  },
-  {
-    "w": "dump",
-    "ipa": "/dʌmp/",
-    "vi": "đổ rác, xả dữ liệu",
-    "cat": 4
-  },
-  {
-    "w": "during",
-    "ipa": "/ˈdjʊərɪŋ/",
-    "vi": "trong suốt, trong khoảng thời gian",
-    "cat": 1
-  },
-  {
-    "w": "dust",
-    "ipa": "/dʌst/",
-    "vi": "bụi, phủi bụi",
-    "cat": 3
-  },
-  {
-    "w": "duty",
-    "ipa": "/ˈdjuːti/",
-    "vi": "nhiệm vụ, nghĩa vụ, thuế",
-    "cat": 2
-  },
-  {
-    "w": "dynamic",
-    "ipa": "/daɪˈnæmɪk/",
-    "vi": "năng động, động lực",
-    "cat": 4
-  },
-  {
-    "w": "abandons",
-    "ipa": "/əˈbændən/",
-    "vi": "từ bỏ, ruồng bỏ (số nhiều / dạng số ít)",
-    "cat": 1
-  },
-  {
-    "w": "abandoned",
-    "ipa": "/əˈbændən/",
-    "vi": "từ bỏ, ruồng bỏ (dạng quá khứ / phân từ)",
-    "cat": 2
-  },
-  {
-    "w": "abandoning",
-    "ipa": "/əˈbændən/",
-    "vi": "từ bỏ, ruồng bỏ (dạng tiếp diễn / danh động từ)",
-    "cat": 3
-  },
-  {
-    "w": "abandoner",
-    "ipa": "/əˈbændən/",
-    "vi": "từ bỏ, ruồng bỏ (người/vật thực hiện hoặc mức hơn)",
-    "cat": 4
-  },
-  {
-    "w": "abandonly",
-    "ipa": "/əˈbændən/",
-    "vi": "từ bỏ, ruồng bỏ (trạng từ chỉ cách thức)",
-    "cat": 5
-  },
-  {
-    "w": "abandontion",
-    "ipa": "/əˈbændən/",
-    "vi": "từ bỏ, ruồng bỏ (sự/quá trình (danh từ))",
-    "cat": 1
-  },
-  {
-    "w": "abandonment",
-    "ipa": "/əˈbændən/",
-    "vi": "từ bỏ, ruồng bỏ (sự/kết quả (danh từ))",
-    "cat": 2
-  },
-  {
-    "w": "abandonable",
-    "ipa": "/əˈbændən/",
-    "vi": "từ bỏ, ruồng bỏ (có thể (tính từ))",
-    "cat": 3
-  },
-  {
-    "w": "abandonal",
-    "ipa": "/əˈbændən/",
-    "vi": "từ bỏ, ruồng bỏ (thuộc về (tính từ))",
-    "cat": 4
-  },
-  {
-    "w": "abandonive",
-    "ipa": "/əˈbændən/",
-    "vi": "từ bỏ, ruồng bỏ (có tính chất (tính từ))",
-    "cat": 5
-  },
-  {
-    "w": "abandonless",
-    "ipa": "/əˈbændən/",
-    "vi": "từ bỏ, ruồng bỏ (không có, thiếu (tính từ))",
-    "cat": 1
-  },
-  {
-    "w": "abandonful",
-    "ipa": "/əˈbændən/",
-    "vi": "từ bỏ, ruồng bỏ (đầy, nhiều (tính từ))",
-    "cat": 2
-  },
-  {
-    "w": "abandonness",
-    "ipa": "/əˈbændən/",
-    "vi": "từ bỏ, ruồng bỏ (tính chất, trạng thái)",
-    "cat": 3
-  },
-  {
-    "w": "abandonity",
-    "ipa": "/əˈbændən/",
-    "vi": "từ bỏ, ruồng bỏ (tính/trạng thái (danh từ))",
-    "cat": 4
-  },
-  {
-    "w": "abilitis",
-    "ipa": "/əˈbɪləti/",
-    "vi": "khả năng, năng lực (số nhiều / dạng số ít)",
-    "cat": 5
-  },
-  {
-    "w": "abilitied",
-    "ipa": "/əˈbɪləti/",
-    "vi": "khả năng, năng lực (dạng quá khứ / phân từ)",
-    "cat": 1
-  },
-  {
-    "w": "abilitying",
-    "ipa": "/əˈbɪləti/",
-    "vi": "khả năng, năng lực (dạng tiếp diễn / danh động từ)",
-    "cat": 2
-  },
-  {
-    "w": "abilitier",
-    "ipa": "/əˈbɪləti/",
-    "vi": "khả năng, năng lực (người/vật thực hiện hoặc mức hơn)",
-    "cat": 3
-  },
-  {
-    "w": "abilitily",
-    "ipa": "/əˈbɪləti/",
-    "vi": "khả năng, năng lực (trạng từ chỉ cách thức)",
-    "cat": 4
-  },
-  {
-    "w": "abilitytion",
-    "ipa": "/əˈbɪləti/",
-    "vi": "khả năng, năng lực (sự/quá trình (danh từ))",
-    "cat": 5
-  },
-  {
-    "w": "abilityment",
-    "ipa": "/əˈbɪləti/",
-    "vi": "khả năng, năng lực (sự/kết quả (danh từ))",
-    "cat": 1
-  },
-  {
-    "w": "abilityable",
-    "ipa": "/əˈbɪləti/",
-    "vi": "khả năng, năng lực (có thể (tính từ))",
-    "cat": 2
-  },
-  {
-    "w": "abilityal",
-    "ipa": "/əˈbɪləti/",
-    "vi": "khả năng, năng lực (thuộc về (tính từ))",
-    "cat": 3
-  },
-  {
-    "w": "abilityive",
-    "ipa": "/əˈbɪləti/",
-    "vi": "khả năng, năng lực (có tính chất (tính từ))",
-    "cat": 4
-  },
-  {
-    "w": "abilityless",
-    "ipa": "/əˈbɪləti/",
-    "vi": "khả năng, năng lực (không có, thiếu (tính từ))",
-    "cat": 5
-  },
-  {
-    "w": "abilityful",
-    "ipa": "/əˈbɪləti/",
-    "vi": "khả năng, năng lực (đầy, nhiều (tính từ))",
-    "cat": 1
-  },
-  {
-    "w": "abilitiness",
-    "ipa": "/əˈbɪləti/",
-    "vi": "khả năng, năng lực (tính chất, trạng thái)",
-    "cat": 2
-  },
-  {
-    "w": "abilityity",
-    "ipa": "/əˈbɪləti/",
-    "vi": "khả năng, năng lực (tính/trạng thái (danh từ))",
-    "cat": 3
-  },
-  {
-    "w": "ables",
-    "ipa": "/ˈeɪbəl/",
-    "vi": "có thể, đủ năng lực (số nhiều / dạng số ít)",
-    "cat": 4
-  },
-  {
-    "w": "abled",
-    "ipa": "/ˈeɪbəl/",
-    "vi": "có thể, đủ năng lực (dạng quá khứ / phân từ)",
-    "cat": 5
-  },
-  {
-    "w": "abling",
-    "ipa": "/ˈeɪbəl/",
-    "vi": "có thể, đủ năng lực (dạng tiếp diễn / danh động từ)",
-    "cat": 1
-  },
-  {
-    "w": "ableer",
-    "ipa": "/ˈeɪbəl/",
-    "vi": "có thể, đủ năng lực (người/vật thực hiện hoặc mức hơn)",
-    "cat": 2
-  },
-  {
-    "w": "ablely",
-    "ipa": "/ˈeɪbəl/",
-    "vi": "có thể, đủ năng lực (trạng từ chỉ cách thức)",
-    "cat": 3
-  },
-  {
-    "w": "abletion",
-    "ipa": "/ˈeɪbəl/",
-    "vi": "có thể, đủ năng lực (sự/quá trình (danh từ))",
-    "cat": 4
-  },
-  {
-    "w": "ablement",
-    "ipa": "/ˈeɪbəl/",
-    "vi": "có thể, đủ năng lực (sự/kết quả (danh từ))",
-    "cat": 5
-  },
-  {
-    "w": "ablable",
-    "ipa": "/ˈeɪbəl/",
-    "vi": "có thể, đủ năng lực (có thể (tính từ))",
-    "cat": 1
-  },
-  {
-    "w": "ableal",
-    "ipa": "/ˈeɪbəl/",
-    "vi": "có thể, đủ năng lực (thuộc về (tính từ))",
-    "cat": 2
-  },
-  {
-    "w": "ablive",
-    "ipa": "/ˈeɪbəl/",
-    "vi": "có thể, đủ năng lực (có tính chất (tính từ))",
-    "cat": 3
-  },
-  {
-    "w": "ableless",
-    "ipa": "/ˈeɪbəl/",
-    "vi": "có thể, đủ năng lực (không có, thiếu (tính từ))",
-    "cat": 4
-  },
-  {
-    "w": "ableful",
-    "ipa": "/ˈeɪbəl/",
-    "vi": "có thể, đủ năng lực (đầy, nhiều (tính từ))",
-    "cat": 5
-  },
-  {
-    "w": "ableness",
-    "ipa": "/ˈeɪbəl/",
-    "vi": "có thể, đủ năng lực (tính chất, trạng thái)",
-    "cat": 1
-  },
-  {
-    "w": "ableity",
-    "ipa": "/ˈeɪbəl/",
-    "vi": "có thể, đủ năng lực (tính/trạng thái (danh từ))",
-    "cat": 2
-  },
-  {
-    "w": "abouts",
-    "ipa": "/əˈbaʊt/",
-    "vi": "khoảng, về (số nhiều / dạng số ít)",
-    "cat": 3
-  },
-  {
-    "w": "abouted",
-    "ipa": "/əˈbaʊt/",
-    "vi": "khoảng, về (dạng quá khứ / phân từ)",
-    "cat": 4
-  },
-  {
-    "w": "abouting",
-    "ipa": "/əˈbaʊt/",
-    "vi": "khoảng, về (dạng tiếp diễn / danh động từ)",
-    "cat": 5
-  },
-  {
-    "w": "abouter",
-    "ipa": "/əˈbaʊt/",
-    "vi": "khoảng, về (người/vật thực hiện hoặc mức hơn)",
-    "cat": 1
-  },
-  {
-    "w": "aboutly",
-    "ipa": "/əˈbaʊt/",
-    "vi": "khoảng, về (trạng từ chỉ cách thức)",
-    "cat": 2
-  },
-  {
-    "w": "abouttion",
-    "ipa": "/əˈbaʊt/",
-    "vi": "khoảng, về (sự/quá trình (danh từ))",
-    "cat": 3
-  },
-  {
-    "w": "aboutment",
-    "ipa": "/əˈbaʊt/",
-    "vi": "khoảng, về (sự/kết quả (danh từ))",
-    "cat": 4
-  },
-  {
-    "w": "aboutable",
-    "ipa": "/əˈbaʊt/",
-    "vi": "khoảng, về (có thể (tính từ))",
-    "cat": 5
-  },
-  {
-    "w": "aboutal",
-    "ipa": "/əˈbaʊt/",
-    "vi": "khoảng, về (thuộc về (tính từ))",
-    "cat": 1
-  },
-  {
-    "w": "aboutive",
-    "ipa": "/əˈbaʊt/",
-    "vi": "khoảng, về (có tính chất (tính từ))",
-    "cat": 2
-  },
-  {
-    "w": "aboutless",
-    "ipa": "/əˈbaʊt/",
-    "vi": "khoảng, về (không có, thiếu (tính từ))",
-    "cat": 3
-  },
-  {
-    "w": "aboutful",
-    "ipa": "/əˈbaʊt/",
-    "vi": "khoảng, về (đầy, nhiều (tính từ))",
-    "cat": 4
-  },
-  {
-    "w": "aboutness",
-    "ipa": "/əˈbaʊt/",
-    "vi": "khoảng, về (tính chất, trạng thái)",
-    "cat": 5
-  },
-  {
-    "w": "aboutity",
-    "ipa": "/əˈbaʊt/",
-    "vi": "khoảng, về (tính/trạng thái (danh từ))",
-    "cat": 1
-  },
-  {
-    "w": "aboves",
-    "ipa": "/əˈbʌv/",
-    "vi": "ở trên, phía trên (số nhiều / dạng số ít)",
-    "cat": 2
-  },
-  {
-    "w": "aboved",
-    "ipa": "/əˈbʌv/",
-    "vi": "ở trên, phía trên (dạng quá khứ / phân từ)",
-    "cat": 3
-  },
-  {
-    "w": "aboving",
-    "ipa": "/əˈbʌv/",
-    "vi": "ở trên, phía trên (dạng tiếp diễn / danh động từ)",
-    "cat": 4
-  },
-  {
-    "w": "aboveer",
-    "ipa": "/əˈbʌv/",
-    "vi": "ở trên, phía trên (người/vật thực hiện hoặc mức hơn)",
-    "cat": 5
-  },
-  {
-    "w": "abovely",
-    "ipa": "/əˈbʌv/",
-    "vi": "ở trên, phía trên (trạng từ chỉ cách thức)",
-    "cat": 1
-  },
-  {
-    "w": "abovetion",
-    "ipa": "/əˈbʌv/",
-    "vi": "ở trên, phía trên (sự/quá trình (danh từ))",
-    "cat": 2
-  },
-  {
-    "w": "abovement",
-    "ipa": "/əˈbʌv/",
-    "vi": "ở trên, phía trên (sự/kết quả (danh từ))",
-    "cat": 3
-  },
-  {
-    "w": "abovable",
-    "ipa": "/əˈbʌv/",
-    "vi": "ở trên, phía trên (có thể (tính từ))",
-    "cat": 4
-  },
-  {
-    "w": "aboveal",
-    "ipa": "/əˈbʌv/",
-    "vi": "ở trên, phía trên (thuộc về (tính từ))",
-    "cat": 5
-  },
-  {
-    "w": "abovive",
-    "ipa": "/əˈbʌv/",
-    "vi": "ở trên, phía trên (có tính chất (tính từ))",
-    "cat": 1
-  },
-  {
-    "w": "aboveless",
-    "ipa": "/əˈbʌv/",
-    "vi": "ở trên, phía trên (không có, thiếu (tính từ))",
-    "cat": 2
-  },
-  {
-    "w": "aboveful",
-    "ipa": "/əˈbʌv/",
-    "vi": "ở trên, phía trên (đầy, nhiều (tính từ))",
-    "cat": 3
-  },
-  {
-    "w": "aboveness",
-    "ipa": "/əˈbʌv/",
-    "vi": "ở trên, phía trên (tính chất, trạng thái)",
-    "cat": 4
-  },
-  {
-    "w": "aboveity",
-    "ipa": "/əˈbʌv/",
-    "vi": "ở trên, phía trên (tính/trạng thái (danh từ))",
-    "cat": 5
-  },
-  {
-    "w": "abroads",
-    "ipa": "/əˈbrɔːd/",
-    "vi": "ở nước ngoài (số nhiều / dạng số ít)",
-    "cat": 1
-  },
-  {
-    "w": "abroaded",
-    "ipa": "/əˈbrɔːd/",
-    "vi": "ở nước ngoài (dạng quá khứ / phân từ)",
-    "cat": 2
-  },
-  {
-    "w": "abroading",
-    "ipa": "/əˈbrɔːd/",
-    "vi": "ở nước ngoài (dạng tiếp diễn / danh động từ)",
-    "cat": 3
-  },
-  {
-    "w": "abroader",
-    "ipa": "/əˈbrɔːd/",
-    "vi": "ở nước ngoài (người/vật thực hiện hoặc mức hơn)",
-    "cat": 4
-  },
-  {
-    "w": "abroadly",
-    "ipa": "/əˈbrɔːd/",
-    "vi": "ở nước ngoài (trạng từ chỉ cách thức)",
-    "cat": 5
-  },
-  {
-    "w": "abroadtion",
-    "ipa": "/əˈbrɔːd/",
-    "vi": "ở nước ngoài (sự/quá trình (danh từ))",
-    "cat": 1
-  },
-  {
-    "w": "abroadment",
-    "ipa": "/əˈbrɔːd/",
-    "vi": "ở nước ngoài (sự/kết quả (danh từ))",
-    "cat": 2
-  },
-  {
-    "w": "abroadable",
-    "ipa": "/əˈbrɔːd/",
-    "vi": "ở nước ngoài (có thể (tính từ))",
-    "cat": 3
-  },
-  {
-    "w": "abroadal",
-    "ipa": "/əˈbrɔːd/",
-    "vi": "ở nước ngoài (thuộc về (tính từ))",
-    "cat": 4
-  },
-  {
-    "w": "abroadive",
-    "ipa": "/əˈbrɔːd/",
-    "vi": "ở nước ngoài (có tính chất (tính từ))",
-    "cat": 5
-  },
-  {
-    "w": "abroadless",
-    "ipa": "/əˈbrɔːd/",
-    "vi": "ở nước ngoài (không có, thiếu (tính từ))",
-    "cat": 1
-  },
-  {
-    "w": "abroadful",
-    "ipa": "/əˈbrɔːd/",
-    "vi": "ở nước ngoài (đầy, nhiều (tính từ))",
-    "cat": 2
-  },
-  {
-    "w": "abroadness",
-    "ipa": "/əˈbrɔːd/",
-    "vi": "ở nước ngoài (tính chất, trạng thái)",
-    "cat": 3
-  },
-  {
-    "w": "abroadity",
-    "ipa": "/əˈbrɔːd/",
-    "vi": "ở nước ngoài (tính/trạng thái (danh từ))",
-    "cat": 4
-  },
-  {
-    "w": "absences",
-    "ipa": "/ˈæbsəns/",
-    "vi": "sự vắng mặt (số nhiều / dạng số ít)",
-    "cat": 5
-  },
-  {
-    "w": "absenced",
-    "ipa": "/ˈæbsəns/",
-    "vi": "sự vắng mặt (dạng quá khứ / phân từ)",
-    "cat": 1
-  },
-  {
-    "w": "absencing",
-    "ipa": "/ˈæbsəns/",
-    "vi": "sự vắng mặt (dạng tiếp diễn / danh động từ)",
-    "cat": 2
-  },
-  {
-    "w": "absenceer",
-    "ipa": "/ˈæbsəns/",
-    "vi": "sự vắng mặt (người/vật thực hiện hoặc mức hơn)",
-    "cat": 3
-  },
-  {
-    "w": "absencely",
-    "ipa": "/ˈæbsəns/",
-    "vi": "sự vắng mặt (trạng từ chỉ cách thức)",
-    "cat": 4
-  },
-  {
-    "w": "absencetion",
-    "ipa": "/ˈæbsəns/",
-    "vi": "sự vắng mặt (sự/quá trình (danh từ))",
-    "cat": 5
-  },
-  {
-    "w": "absencement",
-    "ipa": "/ˈæbsəns/",
-    "vi": "sự vắng mặt (sự/kết quả (danh từ))",
-    "cat": 1
-  },
-  {
-    "w": "absencable",
-    "ipa": "/ˈæbsəns/",
-    "vi": "sự vắng mặt (có thể (tính từ))",
-    "cat": 2
-  },
-  {
-    "w": "absenceal",
-    "ipa": "/ˈæbsəns/",
-    "vi": "sự vắng mặt (thuộc về (tính từ))",
-    "cat": 3
-  },
-  {
-    "w": "absencive",
-    "ipa": "/ˈæbsəns/",
-    "vi": "sự vắng mặt (có tính chất (tính từ))",
-    "cat": 4
-  },
-  {
-    "w": "absenceless",
-    "ipa": "/ˈæbsəns/",
-    "vi": "sự vắng mặt (không có, thiếu (tính từ))",
-    "cat": 5
-  },
-  {
-    "w": "absenceful",
-    "ipa": "/ˈæbsəns/",
-    "vi": "sự vắng mặt (đầy, nhiều (tính từ))",
-    "cat": 1
-  },
-  {
-    "w": "absenceness",
-    "ipa": "/ˈæbsəns/",
-    "vi": "sự vắng mặt (tính chất, trạng thái)",
-    "cat": 2
-  },
-  {
-    "w": "absenceity",
-    "ipa": "/ˈæbsəns/",
-    "vi": "sự vắng mặt (tính/trạng thái (danh từ))",
-    "cat": 3
-  },
-  {
-    "w": "absolutes",
-    "ipa": "/ˈæbsəluːt/",
-    "vi": "tuyệt đối, hoàn toàn (số nhiều / dạng số ít)",
-    "cat": 4
-  },
-  {
-    "w": "absoluted",
-    "ipa": "/ˈæbsəluːt/",
-    "vi": "tuyệt đối, hoàn toàn (dạng quá khứ / phân từ)",
-    "cat": 5
-  },
-  {
-    "w": "absoluting",
-    "ipa": "/ˈæbsəluːt/",
-    "vi": "tuyệt đối, hoàn toàn (dạng tiếp diễn / danh động từ)",
-    "cat": 1
-  },
-  {
-    "w": "absoluteer",
-    "ipa": "/ˈæbsəluːt/",
-    "vi": "tuyệt đối, hoàn toàn (người/vật thực hiện hoặc mức hơn)",
-    "cat": 2
-  },
-  {
-    "w": "absolutely",
-    "ipa": "/ˈæbsəluːt/",
-    "vi": "tuyệt đối, hoàn toàn (trạng từ chỉ cách thức)",
-    "cat": 3
-  },
-  {
-    "w": "absolutetion",
-    "ipa": "/ˈæbsəluːt/",
-    "vi": "tuyệt đối, hoàn toàn (sự/quá trình (danh từ))",
-    "cat": 4
-  },
-  {
-    "w": "absolutement",
-    "ipa": "/ˈæbsəluːt/",
-    "vi": "tuyệt đối, hoàn toàn (sự/kết quả (danh từ))",
-    "cat": 5
-  },
-  {
-    "w": "absolutable",
-    "ipa": "/ˈæbsəluːt/",
-    "vi": "tuyệt đối, hoàn toàn (có thể (tính từ))",
-    "cat": 1
-  },
-  {
-    "w": "absoluteal",
-    "ipa": "/ˈæbsəluːt/",
-    "vi": "tuyệt đối, hoàn toàn (thuộc về (tính từ))",
-    "cat": 2
-  },
-  {
-    "w": "absolutive",
-    "ipa": "/ˈæbsəluːt/",
-    "vi": "tuyệt đối, hoàn toàn (có tính chất (tính từ))",
-    "cat": 3
-  },
-  {
-    "w": "absoluteless",
-    "ipa": "/ˈæbsəluːt/",
-    "vi": "tuyệt đối, hoàn toàn (không có, thiếu (tính từ))",
-    "cat": 4
-  },
-  {
-    "w": "absoluteful",
-    "ipa": "/ˈæbsəluːt/",
-    "vi": "tuyệt đối, hoàn toàn (đầy, nhiều (tính từ))",
-    "cat": 5
-  },
-  {
-    "w": "absoluteness",
-    "ipa": "/ˈæbsəluːt/",
-    "vi": "tuyệt đối, hoàn toàn (tính chất, trạng thái)",
-    "cat": 1
-  },
-  {
-    "w": "absoluteity",
-    "ipa": "/ˈæbsəluːt/",
-    "vi": "tuyệt đối, hoàn toàn (tính/trạng thái (danh từ))",
-    "cat": 2
-  },
-  {
-    "w": "absorbs",
-    "ipa": "/əbˈzɔːb/",
-    "vi": "hấp thụ, tiếp thu (số nhiều / dạng số ít)",
-    "cat": 3
-  },
-  {
-    "w": "absorbed",
-    "ipa": "/əbˈzɔːb/",
-    "vi": "hấp thụ, tiếp thu (dạng quá khứ / phân từ)",
-    "cat": 4
-  },
-  {
-    "w": "absorbing",
-    "ipa": "/əbˈzɔːb/",
-    "vi": "hấp thụ, tiếp thu (dạng tiếp diễn / danh động từ)",
-    "cat": 5
-  },
-  {
-    "w": "absorber",
-    "ipa": "/əbˈzɔːb/",
-    "vi": "hấp thụ, tiếp thu (người/vật thực hiện hoặc mức hơn)",
-    "cat": 1
-  },
-  {
-    "w": "absorbly",
-    "ipa": "/əbˈzɔːb/",
-    "vi": "hấp thụ, tiếp thu (trạng từ chỉ cách thức)",
-    "cat": 2
-  },
-  {
-    "w": "absorbtion",
-    "ipa": "/əbˈzɔːb/",
-    "vi": "hấp thụ, tiếp thu (sự/quá trình (danh từ))",
-    "cat": 3
-  },
-  {
-    "w": "absorbment",
-    "ipa": "/əbˈzɔːb/",
-    "vi": "hấp thụ, tiếp thu (sự/kết quả (danh từ))",
-    "cat": 4
-  },
-  {
-    "w": "absorbable",
-    "ipa": "/əbˈzɔːb/",
-    "vi": "hấp thụ, tiếp thu (có thể (tính từ))",
-    "cat": 5
-  },
-  {
-    "w": "absorbal",
-    "ipa": "/əbˈzɔːb/",
-    "vi": "hấp thụ, tiếp thu (thuộc về (tính từ))",
-    "cat": 1
-  },
-  {
-    "w": "absorbive",
-    "ipa": "/əbˈzɔːb/",
-    "vi": "hấp thụ, tiếp thu (có tính chất (tính từ))",
-    "cat": 2
-  },
-  {
-    "w": "absorbless",
-    "ipa": "/əbˈzɔːb/",
-    "vi": "hấp thụ, tiếp thu (không có, thiếu (tính từ))",
-    "cat": 3
-  },
-  {
-    "w": "absorbful",
-    "ipa": "/əbˈzɔːb/",
-    "vi": "hấp thụ, tiếp thu (đầy, nhiều (tính từ))",
-    "cat": 4
-  },
-  {
-    "w": "absorbness",
-    "ipa": "/əbˈzɔːb/",
-    "vi": "hấp thụ, tiếp thu (tính chất, trạng thái)",
-    "cat": 5
-  },
-  {
-    "w": "absorbity",
-    "ipa": "/əbˈzɔːb/",
-    "vi": "hấp thụ, tiếp thu (tính/trạng thái (danh từ))",
-    "cat": 1
-  },
-  {
-    "w": "abstracts",
-    "ipa": "/ˈæbstrækt/",
-    "vi": "trừu tượng, tóm tắt (số nhiều / dạng số ít)",
-    "cat": 2
-  },
-  {
-    "w": "abstracted",
-    "ipa": "/ˈæbstrækt/",
-    "vi": "trừu tượng, tóm tắt (dạng quá khứ / phân từ)",
-    "cat": 3
-  },
-  {
-    "w": "abstracting",
-    "ipa": "/ˈæbstrækt/",
-    "vi": "trừu tượng, tóm tắt (dạng tiếp diễn / danh động từ)",
-    "cat": 4
-  },
-  {
-    "w": "abstracter",
-    "ipa": "/ˈæbstrækt/",
-    "vi": "trừu tượng, tóm tắt (người/vật thực hiện hoặc mức hơn)",
-    "cat": 5
-  },
-  {
-    "w": "abstractly",
-    "ipa": "/ˈæbstrækt/",
-    "vi": "trừu tượng, tóm tắt (trạng từ chỉ cách thức)",
-    "cat": 1
-  },
-  {
-    "w": "abstracttion",
-    "ipa": "/ˈæbstrækt/",
-    "vi": "trừu tượng, tóm tắt (sự/quá trình (danh từ))",
-    "cat": 2
-  },
-  {
-    "w": "abstractment",
-    "ipa": "/ˈæbstrækt/",
-    "vi": "trừu tượng, tóm tắt (sự/kết quả (danh từ))",
-    "cat": 3
-  },
-  {
-    "w": "abstractable",
-    "ipa": "/ˈæbstrækt/",
-    "vi": "trừu tượng, tóm tắt (có thể (tính từ))",
-    "cat": 4
-  },
-  {
-    "w": "abstractal",
-    "ipa": "/ˈæbstrækt/",
-    "vi": "trừu tượng, tóm tắt (thuộc về (tính từ))",
-    "cat": 5
-  },
-  {
-    "w": "abstractive",
-    "ipa": "/ˈæbstrækt/",
-    "vi": "trừu tượng, tóm tắt (có tính chất (tính từ))",
-    "cat": 1
-  },
-  {
-    "w": "abstractless",
-    "ipa": "/ˈæbstrækt/",
-    "vi": "trừu tượng, tóm tắt (không có, thiếu (tính từ))",
-    "cat": 2
-  },
-  {
-    "w": "abstractful",
-    "ipa": "/ˈæbstrækt/",
-    "vi": "trừu tượng, tóm tắt (đầy, nhiều (tính từ))",
-    "cat": 3
-  },
-  {
-    "w": "abstractness",
-    "ipa": "/ˈæbstrækt/",
-    "vi": "trừu tượng, tóm tắt (tính chất, trạng thái)",
-    "cat": 4
-  },
-  {
-    "w": "abstractity",
-    "ipa": "/ˈæbstrækt/",
-    "vi": "trừu tượng, tóm tắt (tính/trạng thái (danh từ))",
-    "cat": 5
-  },
-  {
-    "w": "academics",
-    "ipa": "/ˌækəˈdemɪk/",
-    "vi": "thuộc học thuật (số nhiều / dạng số ít)",
-    "cat": 1
-  },
-  {
-    "w": "academiced",
-    "ipa": "/ˌækəˈdemɪk/",
-    "vi": "thuộc học thuật (dạng quá khứ / phân từ)",
-    "cat": 2
-  },
-  {
-    "w": "academicing",
-    "ipa": "/ˌækəˈdemɪk/",
-    "vi": "thuộc học thuật (dạng tiếp diễn / danh động từ)",
-    "cat": 3
-  },
-  {
-    "w": "academicer",
-    "ipa": "/ˌækəˈdemɪk/",
-    "vi": "thuộc học thuật (người/vật thực hiện hoặc mức hơn)",
-    "cat": 4
-  },
-  {
-    "w": "academicly",
-    "ipa": "/ˌækəˈdemɪk/",
-    "vi": "thuộc học thuật (trạng từ chỉ cách thức)",
-    "cat": 5
-  },
-  {
-    "w": "academiction",
-    "ipa": "/ˌækəˈdemɪk/",
-    "vi": "thuộc học thuật (sự/quá trình (danh từ))",
-    "cat": 1
-  },
-  {
-    "w": "academicment",
-    "ipa": "/ˌækəˈdemɪk/",
-    "vi": "thuộc học thuật (sự/kết quả (danh từ))",
-    "cat": 2
-  },
-  {
-    "w": "academicable",
-    "ipa": "/ˌækəˈdemɪk/",
-    "vi": "thuộc học thuật (có thể (tính từ))",
-    "cat": 3
-  },
-  {
-    "w": "academical",
-    "ipa": "/ˌækəˈdemɪk/",
-    "vi": "thuộc học thuật (thuộc về (tính từ))",
-    "cat": 4
-  },
-  {
-    "w": "academicive",
-    "ipa": "/ˌækəˈdemɪk/",
-    "vi": "thuộc học thuật (có tính chất (tính từ))",
-    "cat": 5
-  },
-  {
-    "w": "academicless",
-    "ipa": "/ˌækəˈdemɪk/",
-    "vi": "thuộc học thuật (không có, thiếu (tính từ))",
-    "cat": 1
-  },
-  {
-    "w": "academicful",
-    "ipa": "/ˌækəˈdemɪk/",
-    "vi": "thuộc học thuật (đầy, nhiều (tính từ))",
-    "cat": 2
-  },
-  {
-    "w": "academicness",
-    "ipa": "/ˌækəˈdemɪk/",
-    "vi": "thuộc học thuật (tính chất, trạng thái)",
-    "cat": 3
-  },
-  {
-    "w": "academicity",
-    "ipa": "/ˌækəˈdemɪk/",
-    "vi": "thuộc học thuật (tính/trạng thái (danh từ))",
-    "cat": 4
-  },
-  {
-    "w": "accepts",
-    "ipa": "/əkˈsept/",
-    "vi": "chấp nhận, đồng ý (số nhiều / dạng số ít)",
-    "cat": 5
-  },
-  {
-    "w": "accepted",
-    "ipa": "/əkˈsept/",
-    "vi": "chấp nhận, đồng ý (dạng quá khứ / phân từ)",
-    "cat": 1
-  },
-  {
-    "w": "accepting",
-    "ipa": "/əkˈsept/",
-    "vi": "chấp nhận, đồng ý (dạng tiếp diễn / danh động từ)",
-    "cat": 2
-  },
-  {
-    "w": "accepter",
-    "ipa": "/əkˈsept/",
-    "vi": "chấp nhận, đồng ý (người/vật thực hiện hoặc mức hơn)",
-    "cat": 3
-  },
-  {
-    "w": "acceptly",
-    "ipa": "/əkˈsept/",
-    "vi": "chấp nhận, đồng ý (trạng từ chỉ cách thức)",
-    "cat": 4
-  },
-  {
-    "w": "accepttion",
-    "ipa": "/əkˈsept/",
-    "vi": "chấp nhận, đồng ý (sự/quá trình (danh từ))",
-    "cat": 5
-  },
-  {
-    "w": "acceptment",
-    "ipa": "/əkˈsept/",
-    "vi": "chấp nhận, đồng ý (sự/kết quả (danh từ))",
-    "cat": 1
-  },
-  {
-    "w": "acceptable",
-    "ipa": "/əkˈsept/",
-    "vi": "chấp nhận, đồng ý (có thể (tính từ))",
-    "cat": 2
-  },
-  {
-    "w": "acceptal",
-    "ipa": "/əkˈsept/",
-    "vi": "chấp nhận, đồng ý (thuộc về (tính từ))",
-    "cat": 3
-  },
-  {
-    "w": "acceptive",
-    "ipa": "/əkˈsept/",
-    "vi": "chấp nhận, đồng ý (có tính chất (tính từ))",
-    "cat": 4
-  },
-  {
-    "w": "acceptless",
-    "ipa": "/əkˈsept/",
-    "vi": "chấp nhận, đồng ý (không có, thiếu (tính từ))",
-    "cat": 5
-  },
-  {
-    "w": "acceptful",
-    "ipa": "/əkˈsept/",
-    "vi": "chấp nhận, đồng ý (đầy, nhiều (tính từ))",
-    "cat": 1
-  },
-  {
-    "w": "acceptness",
-    "ipa": "/əkˈsept/",
-    "vi": "chấp nhận, đồng ý (tính chất, trạng thái)",
-    "cat": 2
-  },
-  {
-    "w": "acceptity",
-    "ipa": "/əkˈsept/",
-    "vi": "chấp nhận, đồng ý (tính/trạng thái (danh từ))",
-    "cat": 3
-  },
-  {
-    "w": "accesss",
-    "ipa": "/ˈækses/",
-    "vi": "truy cập, tiếp cận (số nhiều / dạng số ít)",
-    "cat": 4
-  },
-  {
-    "w": "accessed",
-    "ipa": "/ˈækses/",
-    "vi": "truy cập, tiếp cận (dạng quá khứ / phân từ)",
-    "cat": 5
-  },
-  {
-    "w": "accessing",
-    "ipa": "/ˈækses/",
-    "vi": "truy cập, tiếp cận (dạng tiếp diễn / danh động từ)",
-    "cat": 1
-  },
-  {
-    "w": "accesser",
-    "ipa": "/ˈækses/",
-    "vi": "truy cập, tiếp cận (người/vật thực hiện hoặc mức hơn)",
-    "cat": 2
-  },
-  {
-    "w": "accessly",
-    "ipa": "/ˈækses/",
-    "vi": "truy cập, tiếp cận (trạng từ chỉ cách thức)",
-    "cat": 3
-  },
-  {
-    "w": "accesstion",
-    "ipa": "/ˈækses/",
-    "vi": "truy cập, tiếp cận (sự/quá trình (danh từ))",
-    "cat": 4
-  },
-  {
-    "w": "accessment",
-    "ipa": "/ˈækses/",
-    "vi": "truy cập, tiếp cận (sự/kết quả (danh từ))",
-    "cat": 5
-  },
-  {
-    "w": "accessable",
-    "ipa": "/ˈækses/",
-    "vi": "truy cập, tiếp cận (có thể (tính từ))",
-    "cat": 1
-  },
-  {
-    "w": "accessal",
-    "ipa": "/ˈækses/",
-    "vi": "truy cập, tiếp cận (thuộc về (tính từ))",
-    "cat": 2
-  },
-  {
-    "w": "accessive",
-    "ipa": "/ˈækses/",
-    "vi": "truy cập, tiếp cận (có tính chất (tính từ))",
-    "cat": 3
-  },
-  {
-    "w": "accessless",
-    "ipa": "/ˈækses/",
-    "vi": "truy cập, tiếp cận (không có, thiếu (tính từ))",
-    "cat": 4
-  },
-  {
-    "w": "accessful",
-    "ipa": "/ˈækses/",
-    "vi": "truy cập, tiếp cận (đầy, nhiều (tính từ))",
-    "cat": 5
-  },
-  {
-    "w": "accessness",
-    "ipa": "/ˈækses/",
-    "vi": "truy cập, tiếp cận (tính chất, trạng thái)",
-    "cat": 1
-  },
-  {
-    "w": "accessity",
-    "ipa": "/ˈækses/",
-    "vi": "truy cập, tiếp cận (tính/trạng thái (danh từ))",
-    "cat": 2
-  },
-  {
-    "w": "accidents",
-    "ipa": "/ˈæksɪdənt/",
-    "vi": "tai nạn, sự tình cờ (số nhiều / dạng số ít)",
-    "cat": 3
-  },
-  {
-    "w": "accidented",
-    "ipa": "/ˈæksɪdənt/",
-    "vi": "tai nạn, sự tình cờ (dạng quá khứ / phân từ)",
-    "cat": 4
-  },
-  {
-    "w": "accidenting",
-    "ipa": "/ˈæksɪdənt/",
-    "vi": "tai nạn, sự tình cờ (dạng tiếp diễn / danh động từ)",
-    "cat": 5
-  },
-  {
-    "w": "accidenter",
-    "ipa": "/ˈæksɪdənt/",
-    "vi": "tai nạn, sự tình cờ (người/vật thực hiện hoặc mức hơn)",
-    "cat": 1
-  },
-  {
-    "w": "accidently",
-    "ipa": "/ˈæksɪdənt/",
-    "vi": "tai nạn, sự tình cờ (trạng từ chỉ cách thức)",
-    "cat": 2
-  },
-  {
-    "w": "accidenttion",
-    "ipa": "/ˈæksɪdənt/",
-    "vi": "tai nạn, sự tình cờ (sự/quá trình (danh từ))",
-    "cat": 3
-  },
-  {
-    "w": "accidentment",
-    "ipa": "/ˈæksɪdənt/",
-    "vi": "tai nạn, sự tình cờ (sự/kết quả (danh từ))",
-    "cat": 4
-  },
-  {
-    "w": "accidentable",
-    "ipa": "/ˈæksɪdənt/",
-    "vi": "tai nạn, sự tình cờ (có thể (tính từ))",
-    "cat": 5
-  },
-  {
-    "w": "accidental",
-    "ipa": "/ˈæksɪdənt/",
-    "vi": "tai nạn, sự tình cờ (thuộc về (tính từ))",
-    "cat": 1
-  },
-  {
-    "w": "accidentive",
-    "ipa": "/ˈæksɪdənt/",
-    "vi": "tai nạn, sự tình cờ (có tính chất (tính từ))",
-    "cat": 2
-  },
-  {
-    "w": "accidentless",
-    "ipa": "/ˈæksɪdənt/",
-    "vi": "tai nạn, sự tình cờ (không có, thiếu (tính từ))",
-    "cat": 3
-  },
-  {
-    "w": "accidentful",
-    "ipa": "/ˈæksɪdənt/",
-    "vi": "tai nạn, sự tình cờ (đầy, nhiều (tính từ))",
-    "cat": 4
-  },
-  {
-    "w": "accidentness",
-    "ipa": "/ˈæksɪdənt/",
-    "vi": "tai nạn, sự tình cờ (tính chất, trạng thái)",
-    "cat": 5
-  },
-  {
-    "w": "accidentity",
-    "ipa": "/ˈæksɪdənt/",
-    "vi": "tai nạn, sự tình cờ (tính/trạng thái (danh từ))",
-    "cat": 1
-  },
-  {
-    "w": "accounts",
-    "ipa": "/əˈkaʊnt/",
-    "vi": "tài khoản, báo cáo (số nhiều / dạng số ít)",
-    "cat": 2
-  },
-  {
-    "w": "accounted",
-    "ipa": "/əˈkaʊnt/",
-    "vi": "tài khoản, báo cáo (dạng quá khứ / phân từ)",
-    "cat": 3
-  },
-  {
-    "w": "accounting",
-    "ipa": "/əˈkaʊnt/",
-    "vi": "tài khoản, báo cáo (dạng tiếp diễn / danh động từ)",
-    "cat": 4
-  },
-  {
-    "w": "accounter",
-    "ipa": "/əˈkaʊnt/",
-    "vi": "tài khoản, báo cáo (người/vật thực hiện hoặc mức hơn)",
-    "cat": 5
-  },
-  {
-    "w": "accountly",
-    "ipa": "/əˈkaʊnt/",
-    "vi": "tài khoản, báo cáo (trạng từ chỉ cách thức)",
-    "cat": 1
-  },
-  {
-    "w": "accounttion",
-    "ipa": "/əˈkaʊnt/",
-    "vi": "tài khoản, báo cáo (sự/quá trình (danh từ))",
-    "cat": 2
-  },
-  {
-    "w": "accountment",
-    "ipa": "/əˈkaʊnt/",
-    "vi": "tài khoản, báo cáo (sự/kết quả (danh từ))",
-    "cat": 3
-  },
-  {
-    "w": "accountable",
-    "ipa": "/əˈkaʊnt/",
-    "vi": "tài khoản, báo cáo (có thể (tính từ))",
-    "cat": 4
-  },
-  {
-    "w": "accountal",
-    "ipa": "/əˈkaʊnt/",
-    "vi": "tài khoản, báo cáo (thuộc về (tính từ))",
-    "cat": 5
-  },
-  {
-    "w": "accountive",
-    "ipa": "/əˈkaʊnt/",
-    "vi": "tài khoản, báo cáo (có tính chất (tính từ))",
-    "cat": 1
-  },
-  {
-    "w": "accountless",
-    "ipa": "/əˈkaʊnt/",
-    "vi": "tài khoản, báo cáo (không có, thiếu (tính từ))",
-    "cat": 2
-  },
-  {
-    "w": "accountful",
-    "ipa": "/əˈkaʊnt/",
-    "vi": "tài khoản, báo cáo (đầy, nhiều (tính từ))",
-    "cat": 3
-  },
-  {
-    "w": "accountness",
-    "ipa": "/əˈkaʊnt/",
-    "vi": "tài khoản, báo cáo (tính chất, trạng thái)",
-    "cat": 4
-  },
-  {
-    "w": "accountity",
-    "ipa": "/əˈkaʊnt/",
-    "vi": "tài khoản, báo cáo (tính/trạng thái (danh từ))",
-    "cat": 5
-  },
-  {
-    "w": "accurates",
-    "ipa": "/ˈækjərət/",
-    "vi": "chính xác (số nhiều / dạng số ít)",
-    "cat": 1
-  },
-  {
-    "w": "accurated",
-    "ipa": "/ˈækjərət/",
-    "vi": "chính xác (dạng quá khứ / phân từ)",
-    "cat": 2
-  },
-  {
-    "w": "accurating",
-    "ipa": "/ˈækjərət/",
-    "vi": "chính xác (dạng tiếp diễn / danh động từ)",
-    "cat": 3
-  },
-  {
-    "w": "accurateer",
-    "ipa": "/ˈækjərət/",
-    "vi": "chính xác (người/vật thực hiện hoặc mức hơn)",
-    "cat": 4
-  },
-  {
-    "w": "accurately",
-    "ipa": "/ˈækjərət/",
-    "vi": "chính xác (trạng từ chỉ cách thức)",
-    "cat": 5
-  },
-  {
-    "w": "accuratetion",
-    "ipa": "/ˈækjərət/",
-    "vi": "chính xác (sự/quá trình (danh từ))",
-    "cat": 1
-  },
-  {
-    "w": "accuratement",
-    "ipa": "/ˈækjərət/",
-    "vi": "chính xác (sự/kết quả (danh từ))",
-    "cat": 2
-  },
-  {
-    "w": "accuratable",
-    "ipa": "/ˈækjərət/",
-    "vi": "chính xác (có thể (tính từ))",
-    "cat": 3
-  },
-  {
-    "w": "accurateal",
-    "ipa": "/ˈækjərət/",
-    "vi": "chính xác (thuộc về (tính từ))",
-    "cat": 4
-  },
-  {
-    "w": "accurative",
-    "ipa": "/ˈækjərət/",
-    "vi": "chính xác (có tính chất (tính từ))",
-    "cat": 5
-  },
-  {
-    "w": "accurateless",
-    "ipa": "/ˈækjərət/",
-    "vi": "chính xác (không có, thiếu (tính từ))",
-    "cat": 1
-  },
-  {
-    "w": "accurateful",
-    "ipa": "/ˈækjərət/",
-    "vi": "chính xác (đầy, nhiều (tính từ))",
-    "cat": 2
-  },
-  {
-    "w": "accurateness",
-    "ipa": "/ˈækjərət/",
-    "vi": "chính xác (tính chất, trạng thái)",
-    "cat": 3
-  },
-  {
-    "w": "accurateity",
-    "ipa": "/ˈækjərət/",
-    "vi": "chính xác (tính/trạng thái (danh từ))",
-    "cat": 4
-  },
-  {
-    "w": "achieves",
-    "ipa": "/əˈtʃiːv/",
-    "vi": "đạt được, hoàn thành (số nhiều / dạng số ít)",
-    "cat": 5
-  },
-  {
-    "w": "achieved",
-    "ipa": "/əˈtʃiːv/",
-    "vi": "đạt được, hoàn thành (dạng quá khứ / phân từ)",
-    "cat": 1
-  },
-  {
-    "w": "achieving",
-    "ipa": "/əˈtʃiːv/",
-    "vi": "đạt được, hoàn thành (dạng tiếp diễn / danh động từ)",
-    "cat": 2
-  },
-  {
-    "w": "achieveer",
-    "ipa": "/əˈtʃiːv/",
-    "vi": "đạt được, hoàn thành (người/vật thực hiện hoặc mức hơn)",
-    "cat": 3
-  },
-  {
-    "w": "achievely",
-    "ipa": "/əˈtʃiːv/",
-    "vi": "đạt được, hoàn thành (trạng từ chỉ cách thức)",
-    "cat": 4
-  },
-  {
-    "w": "achievetion",
-    "ipa": "/əˈtʃiːv/",
-    "vi": "đạt được, hoàn thành (sự/quá trình (danh từ))",
-    "cat": 5
-  },
-  {
-    "w": "achievement",
-    "ipa": "/əˈtʃiːv/",
-    "vi": "đạt được, hoàn thành (sự/kết quả (danh từ))",
-    "cat": 1
-  },
-  {
-    "w": "achievable",
-    "ipa": "/əˈtʃiːv/",
-    "vi": "đạt được, hoàn thành (có thể (tính từ))",
-    "cat": 2
-  },
-  {
-    "w": "achieveal",
-    "ipa": "/əˈtʃiːv/",
-    "vi": "đạt được, hoàn thành (thuộc về (tính từ))",
-    "cat": 3
-  },
-  {
-    "w": "achievive",
-    "ipa": "/əˈtʃiːv/",
-    "vi": "đạt được, hoàn thành (có tính chất (tính từ))",
-    "cat": 4
-  },
-  {
-    "w": "achieveless",
-    "ipa": "/əˈtʃiːv/",
-    "vi": "đạt được, hoàn thành (không có, thiếu (tính từ))",
-    "cat": 5
-  },
-  {
-    "w": "achieveful",
-    "ipa": "/əˈtʃiːv/",
-    "vi": "đạt được, hoàn thành (đầy, nhiều (tính từ))",
-    "cat": 1
-  },
-  {
-    "w": "achieveness",
-    "ipa": "/əˈtʃiːv/",
-    "vi": "đạt được, hoàn thành (tính chất, trạng thái)",
-    "cat": 2
-  },
-  {
-    "w": "achieveity",
-    "ipa": "/əˈtʃiːv/",
-    "vi": "đạt được, hoàn thành (tính/trạng thái (danh từ))",
-    "cat": 3
-  },
-  {
-    "w": "acids",
-    "ipa": "/ˈæsɪd/",
-    "vi": "axit, chua (số nhiều / dạng số ít)",
-    "cat": 4
-  },
-  {
-    "w": "acided",
-    "ipa": "/ˈæsɪd/",
-    "vi": "axit, chua (dạng quá khứ / phân từ)",
-    "cat": 5
-  },
-  {
-    "w": "aciding",
-    "ipa": "/ˈæsɪd/",
-    "vi": "axit, chua (dạng tiếp diễn / danh động từ)",
-    "cat": 1
-  },
-  {
-    "w": "acider",
-    "ipa": "/ˈæsɪd/",
-    "vi": "axit, chua (người/vật thực hiện hoặc mức hơn)",
-    "cat": 2
-  },
-  {
-    "w": "acidly",
-    "ipa": "/ˈæsɪd/",
-    "vi": "axit, chua (trạng từ chỉ cách thức)",
-    "cat": 3
-  },
-  {
-    "w": "acidtion",
-    "ipa": "/ˈæsɪd/",
-    "vi": "axit, chua (sự/quá trình (danh từ))",
-    "cat": 4
-  },
-  {
-    "w": "acidment",
-    "ipa": "/ˈæsɪd/",
-    "vi": "axit, chua (sự/kết quả (danh từ))",
-    "cat": 5
-  },
-  {
-    "w": "acidable",
-    "ipa": "/ˈæsɪd/",
-    "vi": "axit, chua (có thể (tính từ))",
-    "cat": 1
-  },
-  {
-    "w": "acidal",
-    "ipa": "/ˈæsɪd/",
-    "vi": "axit, chua (thuộc về (tính từ))",
-    "cat": 2
-  },
-  {
-    "w": "acidive",
-    "ipa": "/ˈæsɪd/",
-    "vi": "axit, chua (có tính chất (tính từ))",
-    "cat": 3
-  },
-  {
-    "w": "acidless",
-    "ipa": "/ˈæsɪd/",
-    "vi": "axit, chua (không có, thiếu (tính từ))",
-    "cat": 4
-  },
-  {
-    "w": "acidful",
-    "ipa": "/ˈæsɪd/",
-    "vi": "axit, chua (đầy, nhiều (tính từ))",
-    "cat": 5
-  },
-  {
-    "w": "acidness",
-    "ipa": "/ˈæsɪd/",
-    "vi": "axit, chua (tính chất, trạng thái)",
-    "cat": 1
-  },
-  {
-    "w": "acidity",
-    "ipa": "/ˈæsɪd/",
-    "vi": "axit, chua (tính/trạng thái (danh từ))",
-    "cat": 2
-  },
-  {
-    "w": "acknowledges",
-    "ipa": "/əkˈnɒlɪdʒ/",
-    "vi": "công nhận, thừa nhận (số nhiều / dạng số ít)",
-    "cat": 3
-  },
-  {
-    "w": "acknowledged",
-    "ipa": "/əkˈnɒlɪdʒ/",
-    "vi": "công nhận, thừa nhận (dạng quá khứ / phân từ)",
-    "cat": 4
-  },
-  {
-    "w": "acknowledging",
-    "ipa": "/əkˈnɒlɪdʒ/",
-    "vi": "công nhận, thừa nhận (dạng tiếp diễn / danh động từ)",
-    "cat": 5
-  },
-  {
-    "w": "acknowledgeer",
-    "ipa": "/əkˈnɒlɪdʒ/",
-    "vi": "công nhận, thừa nhận (người/vật thực hiện hoặc mức hơn)",
-    "cat": 1
-  },
-  {
-    "w": "acknowledgely",
-    "ipa": "/əkˈnɒlɪdʒ/",
-    "vi": "công nhận, thừa nhận (trạng từ chỉ cách thức)",
-    "cat": 2
-  },
-  {
-    "w": "acknowledgable",
-    "ipa": "/əkˈnɒlɪdʒ/",
-    "vi": "công nhận, thừa nhận (có thể (tính từ))",
-    "cat": 3
-  },
-  {
-    "w": "acknowledgeal",
-    "ipa": "/əkˈnɒlɪdʒ/",
-    "vi": "công nhận, thừa nhận (thuộc về (tính từ))",
-    "cat": 4
-  },
-  {
-    "w": "acknowledgive",
-    "ipa": "/əkˈnɒlɪdʒ/",
-    "vi": "công nhận, thừa nhận (có tính chất (tính từ))",
-    "cat": 5
-  },
-  {
-    "w": "acknowledgeful",
-    "ipa": "/əkˈnɒlɪdʒ/",
-    "vi": "công nhận, thừa nhận (đầy, nhiều (tính từ))",
-    "cat": 1
-  },
-  {
-    "w": "acknowledgeity",
-    "ipa": "/əkˈnɒlɪdʒ/",
-    "vi": "công nhận, thừa nhận (tính/trạng thái (danh từ))",
-    "cat": 2
-  },
-  {
-    "w": "acquires",
-    "ipa": "/əˈkwaɪər/",
-    "vi": "thu được, lĩnh hội (số nhiều / dạng số ít)",
-    "cat": 3
-  },
-  {
-    "w": "acquired",
-    "ipa": "/əˈkwaɪər/",
-    "vi": "thu được, lĩnh hội (dạng quá khứ / phân từ)",
-    "cat": 4
-  },
-  {
-    "w": "acquiring",
-    "ipa": "/əˈkwaɪər/",
-    "vi": "thu được, lĩnh hội (dạng tiếp diễn / danh động từ)",
-    "cat": 5
-  },
-  {
-    "w": "acquireer",
-    "ipa": "/əˈkwaɪər/",
-    "vi": "thu được, lĩnh hội (người/vật thực hiện hoặc mức hơn)",
-    "cat": 1
-  },
-  {
-    "w": "acquirely",
-    "ipa": "/əˈkwaɪər/",
-    "vi": "thu được, lĩnh hội (trạng từ chỉ cách thức)",
-    "cat": 2
-  },
-  {
-    "w": "acquiretion",
-    "ipa": "/əˈkwaɪər/",
-    "vi": "thu được, lĩnh hội (sự/quá trình (danh từ))",
-    "cat": 3
-  },
-  {
-    "w": "acquirement",
-    "ipa": "/əˈkwaɪər/",
-    "vi": "thu được, lĩnh hội (sự/kết quả (danh từ))",
-    "cat": 4
-  },
-  {
-    "w": "acquirable",
-    "ipa": "/əˈkwaɪər/",
-    "vi": "thu được, lĩnh hội (có thể (tính từ))",
-    "cat": 5
-  },
-  {
-    "w": "acquireal",
-    "ipa": "/əˈkwaɪər/",
-    "vi": "thu được, lĩnh hội (thuộc về (tính từ))",
-    "cat": 1
-  },
-  {
-    "w": "acquirive",
-    "ipa": "/əˈkwaɪər/",
-    "vi": "thu được, lĩnh hội (có tính chất (tính từ))",
-    "cat": 2
-  },
-  {
-    "w": "acquireless",
-    "ipa": "/əˈkwaɪər/",
-    "vi": "thu được, lĩnh hội (không có, thiếu (tính từ))",
-    "cat": 3
-  },
-  {
-    "w": "acquireful",
-    "ipa": "/əˈkwaɪər/",
-    "vi": "thu được, lĩnh hội (đầy, nhiều (tính từ))",
-    "cat": 4
-  },
-  {
-    "w": "acquireness",
-    "ipa": "/əˈkwaɪər/",
-    "vi": "thu được, lĩnh hội (tính chất, trạng thái)",
-    "cat": 5
-  },
-  {
-    "w": "acquireity",
-    "ipa": "/əˈkwaɪər/",
-    "vi": "thu được, lĩnh hội (tính/trạng thái (danh từ))",
-    "cat": 1
-  },
-  {
-    "w": "acrosss",
-    "ipa": "/əˈkrɒs/",
-    "vi": "băng qua, khắp (số nhiều / dạng số ít)",
-    "cat": 2
-  },
-  {
-    "w": "acrossed",
-    "ipa": "/əˈkrɒs/",
-    "vi": "băng qua, khắp (dạng quá khứ / phân từ)",
-    "cat": 3
-  },
-  {
-    "w": "acrossing",
-    "ipa": "/əˈkrɒs/",
-    "vi": "băng qua, khắp (dạng tiếp diễn / danh động từ)",
-    "cat": 4
-  },
-  {
-    "w": "acrosser",
-    "ipa": "/əˈkrɒs/",
-    "vi": "băng qua, khắp (người/vật thực hiện hoặc mức hơn)",
-    "cat": 5
-  },
-  {
-    "w": "acrossly",
-    "ipa": "/əˈkrɒs/",
-    "vi": "băng qua, khắp (trạng từ chỉ cách thức)",
-    "cat": 1
-  },
-  {
-    "w": "acrosstion",
-    "ipa": "/əˈkrɒs/",
-    "vi": "băng qua, khắp (sự/quá trình (danh từ))",
-    "cat": 2
-  },
-  {
-    "w": "acrossment",
-    "ipa": "/əˈkrɒs/",
-    "vi": "băng qua, khắp (sự/kết quả (danh từ))",
-    "cat": 3
-  },
-  {
-    "w": "acrossable",
-    "ipa": "/əˈkrɒs/",
-    "vi": "băng qua, khắp (có thể (tính từ))",
-    "cat": 4
-  },
-  {
-    "w": "acrossal",
-    "ipa": "/əˈkrɒs/",
-    "vi": "băng qua, khắp (thuộc về (tính từ))",
-    "cat": 5
-  },
-  {
-    "w": "acrossive",
-    "ipa": "/əˈkrɒs/",
-    "vi": "băng qua, khắp (có tính chất (tính từ))",
-    "cat": 1
-  },
-  {
-    "w": "acrossless",
-    "ipa": "/əˈkrɒs/",
-    "vi": "băng qua, khắp (không có, thiếu (tính từ))",
-    "cat": 2
-  },
-  {
-    "w": "acrossful",
-    "ipa": "/əˈkrɒs/",
-    "vi": "băng qua, khắp (đầy, nhiều (tính từ))",
-    "cat": 3
-  },
-  {
-    "w": "acrossness",
-    "ipa": "/əˈkrɒs/",
-    "vi": "băng qua, khắp (tính chất, trạng thái)",
-    "cat": 4
-  },
-  {
-    "w": "acrossity",
-    "ipa": "/əˈkrɒs/",
-    "vi": "băng qua, khắp (tính/trạng thái (danh từ))",
-    "cat": 5
-  },
-  {
-    "w": "actions",
-    "ipa": "/ˈækʃən/",
-    "vi": "hành động (số nhiều / dạng số ít)",
-    "cat": 1
-  },
-  {
-    "w": "actioned",
-    "ipa": "/ˈækʃən/",
-    "vi": "hành động (dạng quá khứ / phân từ)",
-    "cat": 2
-  },
-  {
-    "w": "actioning",
-    "ipa": "/ˈækʃən/",
-    "vi": "hành động (dạng tiếp diễn / danh động từ)",
-    "cat": 3
-  },
-  {
-    "w": "actioner",
-    "ipa": "/ˈækʃən/",
-    "vi": "hành động (người/vật thực hiện hoặc mức hơn)",
-    "cat": 4
-  },
-  {
-    "w": "actionly",
-    "ipa": "/ˈækʃən/",
-    "vi": "hành động (trạng từ chỉ cách thức)",
-    "cat": 5
-  },
-  {
-    "w": "actiontion",
-    "ipa": "/ˈækʃən/",
-    "vi": "hành động (sự/quá trình (danh từ))",
-    "cat": 1
-  },
-  {
-    "w": "actionment",
-    "ipa": "/ˈækʃən/",
-    "vi": "hành động (sự/kết quả (danh từ))",
-    "cat": 2
-  },
-  {
-    "w": "actionable",
-    "ipa": "/ˈækʃən/",
-    "vi": "hành động (có thể (tính từ))",
-    "cat": 3
-  },
-  {
-    "w": "actional",
-    "ipa": "/ˈækʃən/",
-    "vi": "hành động (thuộc về (tính từ))",
-    "cat": 4
-  },
-  {
-    "w": "actionive",
-    "ipa": "/ˈækʃən/",
-    "vi": "hành động (có tính chất (tính từ))",
-    "cat": 5
-  },
-  {
-    "w": "actionless",
-    "ipa": "/ˈækʃən/",
-    "vi": "hành động (không có, thiếu (tính từ))",
-    "cat": 1
-  },
-  {
-    "w": "actionful",
-    "ipa": "/ˈækʃən/",
-    "vi": "hành động (đầy, nhiều (tính từ))",
-    "cat": 2
-  },
-  {
-    "w": "actionness",
-    "ipa": "/ˈækʃən/",
-    "vi": "hành động (tính chất, trạng thái)",
-    "cat": 3
-  },
-  {
-    "w": "actionity",
-    "ipa": "/ˈækʃən/",
-    "vi": "hành động (tính/trạng thái (danh từ))",
-    "cat": 4
-  },
-  {
-    "w": "actives",
-    "ipa": "/ˈæktɪv/",
-    "vi": "chủ động, năng động (số nhiều / dạng số ít)",
-    "cat": 5
-  },
-  {
-    "w": "actived",
-    "ipa": "/ˈæktɪv/",
-    "vi": "chủ động, năng động (dạng quá khứ / phân từ)",
-    "cat": 1
-  },
-  {
-    "w": "activing",
-    "ipa": "/ˈæktɪv/",
-    "vi": "chủ động, năng động (dạng tiếp diễn / danh động từ)",
-    "cat": 2
-  },
-  {
-    "w": "activeer",
-    "ipa": "/ˈæktɪv/",
-    "vi": "chủ động, năng động (người/vật thực hiện hoặc mức hơn)",
-    "cat": 3
-  },
-  {
-    "w": "actively",
-    "ipa": "/ˈæktɪv/",
-    "vi": "chủ động, năng động (trạng từ chỉ cách thức)",
-    "cat": 4
-  },
-  {
-    "w": "activetion",
-    "ipa": "/ˈæktɪv/",
-    "vi": "chủ động, năng động (sự/quá trình (danh từ))",
-    "cat": 5
-  },
-  {
-    "w": "activement",
-    "ipa": "/ˈæktɪv/",
-    "vi": "chủ động, năng động (sự/kết quả (danh từ))",
-    "cat": 1
-  },
-  {
-    "w": "activable",
-    "ipa": "/ˈæktɪv/",
-    "vi": "chủ động, năng động (có thể (tính từ))",
-    "cat": 2
-  },
-  {
-    "w": "activeal",
-    "ipa": "/ˈæktɪv/",
-    "vi": "chủ động, năng động (thuộc về (tính từ))",
-    "cat": 3
-  },
-  {
-    "w": "activive",
-    "ipa": "/ˈæktɪv/",
-    "vi": "chủ động, năng động (có tính chất (tính từ))",
-    "cat": 4
-  },
-  {
-    "w": "activeless",
-    "ipa": "/ˈæktɪv/",
-    "vi": "chủ động, năng động (không có, thiếu (tính từ))",
-    "cat": 5
-  },
-  {
-    "w": "activeful",
-    "ipa": "/ˈæktɪv/",
-    "vi": "chủ động, năng động (đầy, nhiều (tính từ))",
-    "cat": 1
-  },
-  {
-    "w": "activeness",
-    "ipa": "/ˈæktɪv/",
-    "vi": "chủ động, năng động (tính chất, trạng thái)",
-    "cat": 2
-  },
-  {
-    "w": "activeity",
-    "ipa": "/ˈæktɪv/",
-    "vi": "chủ động, năng động (tính/trạng thái (danh từ))",
-    "cat": 3
-  },
-  {
-    "w": "actors",
-    "ipa": "/ˈæktər/",
-    "vi": "diễn viên nam (số nhiều / dạng số ít)",
-    "cat": 4
-  },
-  {
-    "w": "actored",
-    "ipa": "/ˈæktər/",
-    "vi": "diễn viên nam (dạng quá khứ / phân từ)",
-    "cat": 5
-  },
-  {
-    "w": "actoring",
-    "ipa": "/ˈæktər/",
-    "vi": "diễn viên nam (dạng tiếp diễn / danh động từ)",
-    "cat": 1
-  },
-  {
-    "w": "actorer",
-    "ipa": "/ˈæktər/",
-    "vi": "diễn viên nam (người/vật thực hiện hoặc mức hơn)",
-    "cat": 2
-  },
-  {
-    "w": "actorly",
-    "ipa": "/ˈæktər/",
-    "vi": "diễn viên nam (trạng từ chỉ cách thức)",
-    "cat": 3
-  },
-  {
-    "w": "actortion",
-    "ipa": "/ˈæktər/",
-    "vi": "diễn viên nam (sự/quá trình (danh từ))",
-    "cat": 4
-  },
-  {
-    "w": "actorment",
-    "ipa": "/ˈæktər/",
-    "vi": "diễn viên nam (sự/kết quả (danh từ))",
-    "cat": 5
-  },
-  {
-    "w": "actorable",
-    "ipa": "/ˈæktər/",
-    "vi": "diễn viên nam (có thể (tính từ))",
-    "cat": 1
-  },
-  {
-    "w": "actoral",
-    "ipa": "/ˈæktər/",
-    "vi": "diễn viên nam (thuộc về (tính từ))",
-    "cat": 2
-  },
-  {
-    "w": "actorive",
-    "ipa": "/ˈæktər/",
-    "vi": "diễn viên nam (có tính chất (tính từ))",
-    "cat": 3
-  },
-  {
-    "w": "actorless",
-    "ipa": "/ˈæktər/",
-    "vi": "diễn viên nam (không có, thiếu (tính từ))",
-    "cat": 4
-  },
-  {
-    "w": "actorful",
-    "ipa": "/ˈæktər/",
-    "vi": "diễn viên nam (đầy, nhiều (tính từ))",
-    "cat": 5
-  },
-  {
-    "w": "actorness",
-    "ipa": "/ˈæktər/",
-    "vi": "diễn viên nam (tính chất, trạng thái)",
-    "cat": 1
-  },
-  {
-    "w": "actority",
-    "ipa": "/ˈæktər/",
-    "vi": "diễn viên nam (tính/trạng thái (danh từ))",
-    "cat": 2
-  },
-  {
-    "w": "actuals",
-    "ipa": "/ˈæktʃuəl/",
-    "vi": "thực tế, có thật (số nhiều / dạng số ít)",
-    "cat": 3
-  },
-  {
-    "w": "actualed",
-    "ipa": "/ˈæktʃuəl/",
-    "vi": "thực tế, có thật (dạng quá khứ / phân từ)",
-    "cat": 4
-  },
-  {
-    "w": "actualing",
-    "ipa": "/ˈæktʃuəl/",
-    "vi": "thực tế, có thật (dạng tiếp diễn / danh động từ)",
-    "cat": 5
-  },
-  {
-    "w": "actualer",
-    "ipa": "/ˈæktʃuəl/",
-    "vi": "thực tế, có thật (người/vật thực hiện hoặc mức hơn)",
-    "cat": 1
-  },
-  {
-    "w": "actually",
-    "ipa": "/ˈæktʃuəl/",
-    "vi": "thực tế, có thật (trạng từ chỉ cách thức)",
-    "cat": 2
-  },
-  {
-    "w": "actualtion",
-    "ipa": "/ˈæktʃuəl/",
-    "vi": "thực tế, có thật (sự/quá trình (danh từ))",
-    "cat": 3
-  },
-  {
-    "w": "actualment",
-    "ipa": "/ˈæktʃuəl/",
-    "vi": "thực tế, có thật (sự/kết quả (danh từ))",
-    "cat": 4
-  },
-  {
-    "w": "actualable",
-    "ipa": "/ˈæktʃuəl/",
-    "vi": "thực tế, có thật (có thể (tính từ))",
-    "cat": 5
-  },
-  {
-    "w": "actualal",
-    "ipa": "/ˈæktʃuəl/",
-    "vi": "thực tế, có thật (thuộc về (tính từ))",
-    "cat": 1
-  },
-  {
-    "w": "actualive",
-    "ipa": "/ˈæktʃuəl/",
-    "vi": "thực tế, có thật (có tính chất (tính từ))",
-    "cat": 2
-  },
-  {
-    "w": "actualless",
-    "ipa": "/ˈæktʃuəl/",
-    "vi": "thực tế, có thật (không có, thiếu (tính từ))",
-    "cat": 3
-  },
-  {
-    "w": "actualful",
-    "ipa": "/ˈæktʃuəl/",
-    "vi": "thực tế, có thật (đầy, nhiều (tính từ))",
-    "cat": 4
-  },
-  {
-    "w": "actualness",
-    "ipa": "/ˈæktʃuəl/",
-    "vi": "thực tế, có thật (tính chất, trạng thái)",
-    "cat": 5
-  },
-  {
-    "w": "actuality",
-    "ipa": "/ˈæktʃuəl/",
-    "vi": "thực tế, có thật (tính/trạng thái (danh từ))",
-    "cat": 1
-  },
-  {
-    "w": "adapts",
-    "ipa": "/əˈdæpt/",
-    "vi": "thích nghi, điều chỉnh (số nhiều / dạng số ít)",
-    "cat": 2
-  },
-  {
-    "w": "adapted",
-    "ipa": "/əˈdæpt/",
-    "vi": "thích nghi, điều chỉnh (dạng quá khứ / phân từ)",
-    "cat": 3
-  },
-  {
-    "w": "adapting",
-    "ipa": "/əˈdæpt/",
-    "vi": "thích nghi, điều chỉnh (dạng tiếp diễn / danh động từ)",
-    "cat": 4
-  },
-  {
-    "w": "adapter",
-    "ipa": "/əˈdæpt/",
-    "vi": "thích nghi, điều chỉnh (người/vật thực hiện hoặc mức hơn)",
-    "cat": 5
-  },
-  {
-    "w": "adaptly",
-    "ipa": "/əˈdæpt/",
-    "vi": "thích nghi, điều chỉnh (trạng từ chỉ cách thức)",
-    "cat": 1
-  },
-  {
-    "w": "adapttion",
-    "ipa": "/əˈdæpt/",
-    "vi": "thích nghi, điều chỉnh (sự/quá trình (danh từ))",
-    "cat": 2
-  },
-  {
-    "w": "adaptment",
-    "ipa": "/əˈdæpt/",
-    "vi": "thích nghi, điều chỉnh (sự/kết quả (danh từ))",
-    "cat": 3
-  },
-  {
-    "w": "adaptable",
-    "ipa": "/əˈdæpt/",
-    "vi": "thích nghi, điều chỉnh (có thể (tính từ))",
-    "cat": 4
-  },
-  {
-    "w": "adaptal",
-    "ipa": "/əˈdæpt/",
-    "vi": "thích nghi, điều chỉnh (thuộc về (tính từ))",
-    "cat": 5
-  },
-  {
-    "w": "adaptive",
-    "ipa": "/əˈdæpt/",
-    "vi": "thích nghi, điều chỉnh (có tính chất (tính từ))",
-    "cat": 1
-  },
-  {
-    "w": "adaptless",
-    "ipa": "/əˈdæpt/",
-    "vi": "thích nghi, điều chỉnh (không có, thiếu (tính từ))",
-    "cat": 2
-  },
-  {
-    "w": "adaptful",
-    "ipa": "/əˈdæpt/",
-    "vi": "thích nghi, điều chỉnh (đầy, nhiều (tính từ))",
-    "cat": 3
-  },
-  {
-    "w": "adaptness",
-    "ipa": "/əˈdæpt/",
-    "vi": "thích nghi, điều chỉnh (tính chất, trạng thái)",
-    "cat": 4
-  },
-  {
-    "w": "adaptity",
-    "ipa": "/əˈdæpt/",
-    "vi": "thích nghi, điều chỉnh (tính/trạng thái (danh từ))",
-    "cat": 5
-  },
-  {
-    "w": "adds",
-    "ipa": "/æd/",
-    "vi": "thêm vào, cộng (số nhiều / dạng số ít)",
-    "cat": 1
-  },
-  {
-    "w": "added",
-    "ipa": "/æd/",
-    "vi": "thêm vào, cộng (dạng quá khứ / phân từ)",
-    "cat": 2
-  },
-  {
-    "w": "adding",
-    "ipa": "/æd/",
-    "vi": "thêm vào, cộng (dạng tiếp diễn / danh động từ)",
-    "cat": 3
-  },
-  {
-    "w": "adder",
-    "ipa": "/æd/",
-    "vi": "thêm vào, cộng (người/vật thực hiện hoặc mức hơn)",
-    "cat": 4
-  },
-  {
-    "w": "addly",
-    "ipa": "/æd/",
-    "vi": "thêm vào, cộng (trạng từ chỉ cách thức)",
-    "cat": 5
-  },
-  {
-    "w": "addtion",
-    "ipa": "/æd/",
-    "vi": "thêm vào, cộng (sự/quá trình (danh từ))",
-    "cat": 1
-  },
-  {
-    "w": "addment",
-    "ipa": "/æd/",
-    "vi": "thêm vào, cộng (sự/kết quả (danh từ))",
-    "cat": 2
-  },
-  {
-    "w": "addable",
-    "ipa": "/æd/",
-    "vi": "thêm vào, cộng (có thể (tính từ))",
-    "cat": 3
-  },
-  {
-    "w": "addal",
-    "ipa": "/æd/",
-    "vi": "thêm vào, cộng (thuộc về (tính từ))",
-    "cat": 4
-  },
-  {
-    "w": "addive",
-    "ipa": "/æd/",
-    "vi": "thêm vào, cộng (có tính chất (tính từ))",
-    "cat": 5
-  },
-  {
-    "w": "addless",
-    "ipa": "/æd/",
-    "vi": "thêm vào, cộng (không có, thiếu (tính từ))",
-    "cat": 1
-  },
-  {
-    "w": "addful",
-    "ipa": "/æd/",
-    "vi": "thêm vào, cộng (đầy, nhiều (tính từ))",
-    "cat": 2
-  },
-  {
-    "w": "addness",
-    "ipa": "/æd/",
-    "vi": "thêm vào, cộng (tính chất, trạng thái)",
-    "cat": 3
-  },
-  {
-    "w": "addity",
-    "ipa": "/æd/",
-    "vi": "thêm vào, cộng (tính/trạng thái (danh từ))",
-    "cat": 4
-  },
-  {
-    "w": "addresss",
-    "ipa": "/əˈdres/",
-    "vi": "địa chỉ, phát biểu (số nhiều / dạng số ít)",
-    "cat": 5
-  },
-  {
-    "w": "addressed",
-    "ipa": "/əˈdres/",
-    "vi": "địa chỉ, phát biểu (dạng quá khứ / phân từ)",
-    "cat": 1
-  },
-  {
-    "w": "addressing",
-    "ipa": "/əˈdres/",
-    "vi": "địa chỉ, phát biểu (dạng tiếp diễn / danh động từ)",
-    "cat": 2
-  },
-  {
-    "w": "addresser",
-    "ipa": "/əˈdres/",
-    "vi": "địa chỉ, phát biểu (người/vật thực hiện hoặc mức hơn)",
-    "cat": 3
-  },
-  {
-    "w": "addressly",
-    "ipa": "/əˈdres/",
-    "vi": "địa chỉ, phát biểu (trạng từ chỉ cách thức)",
-    "cat": 4
-  },
-  {
-    "w": "addresstion",
-    "ipa": "/əˈdres/",
-    "vi": "địa chỉ, phát biểu (sự/quá trình (danh từ))",
-    "cat": 5
-  },
-  {
-    "w": "addressment",
-    "ipa": "/əˈdres/",
-    "vi": "địa chỉ, phát biểu (sự/kết quả (danh từ))",
-    "cat": 1
-  },
-  {
-    "w": "addressable",
-    "ipa": "/əˈdres/",
-    "vi": "địa chỉ, phát biểu (có thể (tính từ))",
-    "cat": 2
-  },
-  {
-    "w": "addressal",
-    "ipa": "/əˈdres/",
-    "vi": "địa chỉ, phát biểu (thuộc về (tính từ))",
-    "cat": 3
-  },
-  {
-    "w": "addressive",
-    "ipa": "/əˈdres/",
-    "vi": "địa chỉ, phát biểu (có tính chất (tính từ))",
-    "cat": 4
-  },
-  {
-    "w": "addressless",
-    "ipa": "/əˈdres/",
-    "vi": "địa chỉ, phát biểu (không có, thiếu (tính từ))",
-    "cat": 5
-  },
-  {
-    "w": "addressful",
-    "ipa": "/əˈdres/",
-    "vi": "địa chỉ, phát biểu (đầy, nhiều (tính từ))",
-    "cat": 1
-  },
-  {
-    "w": "addressness",
-    "ipa": "/əˈdres/",
-    "vi": "địa chỉ, phát biểu (tính chất, trạng thái)",
-    "cat": 2
-  },
-  {
-    "w": "addressity",
-    "ipa": "/əˈdres/",
-    "vi": "địa chỉ, phát biểu (tính/trạng thái (danh từ))",
-    "cat": 3
-  },
-  {
-    "w": "adjusts",
-    "ipa": "/əˈdʒʌst/",
-    "vi": "điều chỉnh, căn chỉnh (số nhiều / dạng số ít)",
-    "cat": 4
-  },
-  {
-    "w": "adjusted",
-    "ipa": "/əˈdʒʌst/",
-    "vi": "điều chỉnh, căn chỉnh (dạng quá khứ / phân từ)",
-    "cat": 5
-  },
-  {
-    "w": "adjusting",
-    "ipa": "/əˈdʒʌst/",
-    "vi": "điều chỉnh, căn chỉnh (dạng tiếp diễn / danh động từ)",
-    "cat": 1
-  },
-  {
-    "w": "adjuster",
-    "ipa": "/əˈdʒʌst/",
-    "vi": "điều chỉnh, căn chỉnh (người/vật thực hiện hoặc mức hơn)",
-    "cat": 2
-  },
-  {
-    "w": "adjustly",
-    "ipa": "/əˈdʒʌst/",
-    "vi": "điều chỉnh, căn chỉnh (trạng từ chỉ cách thức)",
-    "cat": 3
-  },
-  {
-    "w": "adjusttion",
-    "ipa": "/əˈdʒʌst/",
-    "vi": "điều chỉnh, căn chỉnh (sự/quá trình (danh từ))",
-    "cat": 4
-  },
-  {
-    "w": "adjustment",
-    "ipa": "/əˈdʒʌst/",
-    "vi": "điều chỉnh, căn chỉnh (sự/kết quả (danh từ))",
-    "cat": 5
-  },
-  {
-    "w": "adjustable",
-    "ipa": "/əˈdʒʌst/",
-    "vi": "điều chỉnh, căn chỉnh (có thể (tính từ))",
-    "cat": 1
-  },
-  {
-    "w": "adjustal",
-    "ipa": "/əˈdʒʌst/",
-    "vi": "điều chỉnh, căn chỉnh (thuộc về (tính từ))",
-    "cat": 2
-  },
-  {
-    "w": "adjustive",
-    "ipa": "/əˈdʒʌst/",
-    "vi": "điều chỉnh, căn chỉnh (có tính chất (tính từ))",
-    "cat": 3
-  },
-  {
-    "w": "adjustless",
-    "ipa": "/əˈdʒʌst/",
-    "vi": "điều chỉnh, căn chỉnh (không có, thiếu (tính từ))",
-    "cat": 4
-  },
-  {
-    "w": "adjustful",
-    "ipa": "/əˈdʒʌst/",
-    "vi": "điều chỉnh, căn chỉnh (đầy, nhiều (tính từ))",
-    "cat": 5
-  },
-  {
-    "w": "adjustness",
-    "ipa": "/əˈdʒʌst/",
-    "vi": "điều chỉnh, căn chỉnh (tính chất, trạng thái)",
-    "cat": 1
-  },
-  {
-    "w": "adjustity",
-    "ipa": "/əˈdʒʌst/",
-    "vi": "điều chỉnh, căn chỉnh (tính/trạng thái (danh từ))",
-    "cat": 2
-  },
-  {
-    "w": "administers",
-    "ipa": "/ədˈmɪnɪstər/",
-    "vi": "quản lý, điều hành (số nhiều / dạng số ít)",
-    "cat": 3
-  },
-  {
-    "w": "administered",
-    "ipa": "/ədˈmɪnɪstər/",
-    "vi": "quản lý, điều hành (dạng quá khứ / phân từ)",
-    "cat": 4
-  },
-  {
-    "w": "administering",
-    "ipa": "/ədˈmɪnɪstər/",
-    "vi": "quản lý, điều hành (dạng tiếp diễn / danh động từ)",
-    "cat": 5
-  },
-  {
-    "w": "administerer",
-    "ipa": "/ədˈmɪnɪstər/",
-    "vi": "quản lý, điều hành (người/vật thực hiện hoặc mức hơn)",
-    "cat": 1
-  },
-  {
-    "w": "administerly",
-    "ipa": "/ədˈmɪnɪstər/",
-    "vi": "quản lý, điều hành (trạng từ chỉ cách thức)",
-    "cat": 2
-  },
-  {
-    "w": "administertion",
-    "ipa": "/ədˈmɪnɪstər/",
-    "vi": "quản lý, điều hành (sự/quá trình (danh từ))",
-    "cat": 3
-  },
-  {
-    "w": "administerment",
-    "ipa": "/ədˈmɪnɪstər/",
-    "vi": "quản lý, điều hành (sự/kết quả (danh từ))",
-    "cat": 4
-  },
-  {
-    "w": "administerable",
-    "ipa": "/ədˈmɪnɪstər/",
-    "vi": "quản lý, điều hành (có thể (tính từ))",
-    "cat": 5
-  },
-  {
-    "w": "administeral",
-    "ipa": "/ədˈmɪnɪstər/",
-    "vi": "quản lý, điều hành (thuộc về (tính từ))",
-    "cat": 1
-  },
-  {
-    "w": "administerive",
-    "ipa": "/ədˈmɪnɪstər/",
-    "vi": "quản lý, điều hành (có tính chất (tính từ))",
-    "cat": 2
-  },
-  {
-    "w": "administerless",
-    "ipa": "/ədˈmɪnɪstər/",
-    "vi": "quản lý, điều hành (không có, thiếu (tính từ))",
-    "cat": 3
-  },
-  {
-    "w": "administerful",
-    "ipa": "/ədˈmɪnɪstər/",
-    "vi": "quản lý, điều hành (đầy, nhiều (tính từ))",
-    "cat": 4
-  },
-  {
-    "w": "administerness",
-    "ipa": "/ədˈmɪnɪstər/",
-    "vi": "quản lý, điều hành (tính chất, trạng thái)",
-    "cat": 5
-  },
-  {
-    "w": "administerity",
-    "ipa": "/ədˈmɪnɪstər/",
-    "vi": "quản lý, điều hành (tính/trạng thái (danh từ))",
-    "cat": 1
-  },
-  {
-    "w": "admires",
-    "ipa": "/ədˈmaɪər/",
-    "vi": "ngưỡng mộ, khâm phục (số nhiều / dạng số ít)",
-    "cat": 2
-  },
-  {
-    "w": "admired",
-    "ipa": "/ədˈmaɪər/",
-    "vi": "ngưỡng mộ, khâm phục (dạng quá khứ / phân từ)",
-    "cat": 3
-  },
-  {
-    "w": "admiring",
-    "ipa": "/ədˈmaɪər/",
-    "vi": "ngưỡng mộ, khâm phục (dạng tiếp diễn / danh động từ)",
-    "cat": 4
-  },
-  {
-    "w": "admireer",
-    "ipa": "/ədˈmaɪər/",
-    "vi": "ngưỡng mộ, khâm phục (người/vật thực hiện hoặc mức hơn)",
-    "cat": 5
-  },
-  {
-    "w": "admirely",
-    "ipa": "/ədˈmaɪər/",
-    "vi": "ngưỡng mộ, khâm phục (trạng từ chỉ cách thức)",
-    "cat": 1
-  },
-  {
-    "w": "admiretion",
-    "ipa": "/ədˈmaɪər/",
-    "vi": "ngưỡng mộ, khâm phục (sự/quá trình (danh từ))",
-    "cat": 2
-  },
-  {
-    "w": "admirement",
-    "ipa": "/ədˈmaɪər/",
-    "vi": "ngưỡng mộ, khâm phục (sự/kết quả (danh từ))",
-    "cat": 3
-  },
-  {
-    "w": "admirable",
-    "ipa": "/ədˈmaɪər/",
-    "vi": "ngưỡng mộ, khâm phục (có thể (tính từ))",
-    "cat": 4
-  },
-  {
-    "w": "admireal",
-    "ipa": "/ədˈmaɪər/",
-    "vi": "ngưỡng mộ, khâm phục (thuộc về (tính từ))",
-    "cat": 5
-  },
-  {
-    "w": "admirive",
-    "ipa": "/ədˈmaɪər/",
-    "vi": "ngưỡng mộ, khâm phục (có tính chất (tính từ))",
-    "cat": 1
-  },
-  {
-    "w": "admireless",
-    "ipa": "/ədˈmaɪər/",
-    "vi": "ngưỡng mộ, khâm phục (không có, thiếu (tính từ))",
-    "cat": 2
-  },
-  {
-    "w": "admireful",
-    "ipa": "/ədˈmaɪər/",
-    "vi": "ngưỡng mộ, khâm phục (đầy, nhiều (tính từ))",
-    "cat": 3
-  },
-  {
-    "w": "admireness",
-    "ipa": "/ədˈmaɪər/",
-    "vi": "ngưỡng mộ, khâm phục (tính chất, trạng thái)",
-    "cat": 4
-  },
-  {
-    "w": "admireity",
-    "ipa": "/ədˈmaɪər/",
-    "vi": "ngưỡng mộ, khâm phục (tính/trạng thái (danh từ))",
-    "cat": 5
-  },
-  {
-    "w": "admits",
-    "ipa": "/ədˈmɪt/",
-    "vi": "thừa nhận, cho vào (số nhiều / dạng số ít)",
-    "cat": 1
-  },
-  {
-    "w": "admited",
-    "ipa": "/ədˈmɪt/",
-    "vi": "thừa nhận, cho vào (dạng quá khứ / phân từ)",
-    "cat": 2
-  },
-  {
-    "w": "admiting",
-    "ipa": "/ədˈmɪt/",
-    "vi": "thừa nhận, cho vào (dạng tiếp diễn / danh động từ)",
-    "cat": 3
-  },
-  {
-    "w": "admiter",
-    "ipa": "/ədˈmɪt/",
-    "vi": "thừa nhận, cho vào (người/vật thực hiện hoặc mức hơn)",
-    "cat": 4
-  },
-  {
-    "w": "admitly",
-    "ipa": "/ədˈmɪt/",
-    "vi": "thừa nhận, cho vào (trạng từ chỉ cách thức)",
-    "cat": 5
-  },
-  {
-    "w": "admittion",
-    "ipa": "/ədˈmɪt/",
-    "vi": "thừa nhận, cho vào (sự/quá trình (danh từ))",
-    "cat": 1
-  },
-  {
-    "w": "admitment",
-    "ipa": "/ədˈmɪt/",
-    "vi": "thừa nhận, cho vào (sự/kết quả (danh từ))",
-    "cat": 2
-  },
-  {
-    "w": "admitable",
-    "ipa": "/ədˈmɪt/",
-    "vi": "thừa nhận, cho vào (có thể (tính từ))",
-    "cat": 3
-  },
-  {
-    "w": "admital",
-    "ipa": "/ədˈmɪt/",
-    "vi": "thừa nhận, cho vào (thuộc về (tính từ))",
-    "cat": 4
-  },
-  {
-    "w": "admitive",
-    "ipa": "/ədˈmɪt/",
-    "vi": "thừa nhận, cho vào (có tính chất (tính từ))",
-    "cat": 5
-  },
-  {
-    "w": "admitless",
-    "ipa": "/ədˈmɪt/",
-    "vi": "thừa nhận, cho vào (không có, thiếu (tính từ))",
-    "cat": 1
-  },
-  {
-    "w": "admitful",
-    "ipa": "/ədˈmɪt/",
-    "vi": "thừa nhận, cho vào (đầy, nhiều (tính từ))",
-    "cat": 2
-  },
-  {
-    "w": "admitness",
-    "ipa": "/ədˈmɪt/",
-    "vi": "thừa nhận, cho vào (tính chất, trạng thái)",
-    "cat": 3
-  },
-  {
-    "w": "admitity",
-    "ipa": "/ədˈmɪt/",
-    "vi": "thừa nhận, cho vào (tính/trạng thái (danh từ))",
-    "cat": 4
-  },
-  {
-    "w": "adopts",
-    "ipa": "/əˈdɒpt/",
-    "vi": "nhận nuôi, áp dụng (số nhiều / dạng số ít)",
-    "cat": 5
-  },
-  {
-    "w": "adopted",
-    "ipa": "/əˈdɒpt/",
-    "vi": "nhận nuôi, áp dụng (dạng quá khứ / phân từ)",
-    "cat": 1
-  },
-  {
-    "w": "adopting",
-    "ipa": "/əˈdɒpt/",
-    "vi": "nhận nuôi, áp dụng (dạng tiếp diễn / danh động từ)",
-    "cat": 2
-  },
-  {
-    "w": "adopter",
-    "ipa": "/əˈdɒpt/",
-    "vi": "nhận nuôi, áp dụng (người/vật thực hiện hoặc mức hơn)",
-    "cat": 3
-  },
-  {
-    "w": "adoptly",
-    "ipa": "/əˈdɒpt/",
-    "vi": "nhận nuôi, áp dụng (trạng từ chỉ cách thức)",
-    "cat": 4
-  },
-  {
-    "w": "adopttion",
-    "ipa": "/əˈdɒpt/",
-    "vi": "nhận nuôi, áp dụng (sự/quá trình (danh từ))",
-    "cat": 5
-  },
-  {
-    "w": "adoptment",
-    "ipa": "/əˈdɒpt/",
-    "vi": "nhận nuôi, áp dụng (sự/kết quả (danh từ))",
-    "cat": 1
-  },
-  {
-    "w": "adoptable",
-    "ipa": "/əˈdɒpt/",
-    "vi": "nhận nuôi, áp dụng (có thể (tính từ))",
-    "cat": 2
-  },
-  {
-    "w": "adoptal",
-    "ipa": "/əˈdɒpt/",
-    "vi": "nhận nuôi, áp dụng (thuộc về (tính từ))",
-    "cat": 3
-  },
-  {
-    "w": "adoptive",
-    "ipa": "/əˈdɒpt/",
-    "vi": "nhận nuôi, áp dụng (có tính chất (tính từ))",
-    "cat": 4
-  },
-  {
-    "w": "adoptless",
-    "ipa": "/əˈdɒpt/",
-    "vi": "nhận nuôi, áp dụng (không có, thiếu (tính từ))",
-    "cat": 5
-  },
-  {
-    "w": "adoptful",
-    "ipa": "/əˈdɒpt/",
-    "vi": "nhận nuôi, áp dụng (đầy, nhiều (tính từ))",
-    "cat": 1
-  },
-  {
-    "w": "adoptness",
-    "ipa": "/əˈdɒpt/",
-    "vi": "nhận nuôi, áp dụng (tính chất, trạng thái)",
-    "cat": 2
-  },
-  {
-    "w": "adoptity",
-    "ipa": "/əˈdɒpt/",
-    "vi": "nhận nuôi, áp dụng (tính/trạng thái (danh từ))",
-    "cat": 3
-  },
-  {
-    "w": "adults",
-    "ipa": "/ˈædʌlt/",
-    "vi": "người trưởng thành (số nhiều / dạng số ít)",
-    "cat": 4
-  },
-  {
-    "w": "adulted",
-    "ipa": "/ˈædʌlt/",
-    "vi": "người trưởng thành (dạng quá khứ / phân từ)",
-    "cat": 5
-  },
-  {
-    "w": "adulting",
-    "ipa": "/ˈædʌlt/",
-    "vi": "người trưởng thành (dạng tiếp diễn / danh động từ)",
-    "cat": 1
-  },
-  {
-    "w": "adulter",
-    "ipa": "/ˈædʌlt/",
-    "vi": "người trưởng thành (người/vật thực hiện hoặc mức hơn)",
-    "cat": 2
-  },
-  {
-    "w": "adultly",
-    "ipa": "/ˈædʌlt/",
-    "vi": "người trưởng thành (trạng từ chỉ cách thức)",
-    "cat": 3
-  },
-  {
-    "w": "adulttion",
-    "ipa": "/ˈædʌlt/",
-    "vi": "người trưởng thành (sự/quá trình (danh từ))",
-    "cat": 4
-  },
-  {
-    "w": "adultment",
-    "ipa": "/ˈædʌlt/",
-    "vi": "người trưởng thành (sự/kết quả (danh từ))",
-    "cat": 5
-  },
-  {
-    "w": "adultable",
-    "ipa": "/ˈædʌlt/",
-    "vi": "người trưởng thành (có thể (tính từ))",
-    "cat": 1
-  },
-  {
-    "w": "adultal",
-    "ipa": "/ˈædʌlt/",
-    "vi": "người trưởng thành (thuộc về (tính từ))",
-    "cat": 2
-  },
-  {
-    "w": "adultive",
-    "ipa": "/ˈædʌlt/",
-    "vi": "người trưởng thành (có tính chất (tính từ))",
-    "cat": 3
-  },
-  {
-    "w": "adultless",
-    "ipa": "/ˈædʌlt/",
-    "vi": "người trưởng thành (không có, thiếu (tính từ))",
-    "cat": 4
-  },
-  {
-    "w": "adultful",
-    "ipa": "/ˈædʌlt/",
-    "vi": "người trưởng thành (đầy, nhiều (tính từ))",
-    "cat": 5
-  },
-  {
-    "w": "adultness",
-    "ipa": "/ˈædʌlt/",
-    "vi": "người trưởng thành (tính chất, trạng thái)",
-    "cat": 1
-  },
-  {
-    "w": "adultity",
-    "ipa": "/ˈædʌlt/",
-    "vi": "người trưởng thành (tính/trạng thái (danh từ))",
-    "cat": 2
-  },
-  {
-    "w": "advances",
-    "ipa": "/ədˈvɑːns/",
-    "vi": "tiến bộ, ứng trước (số nhiều / dạng số ít)",
-    "cat": 3
-  },
-  {
-    "w": "advanced",
-    "ipa": "/ədˈvɑːns/",
-    "vi": "tiến bộ, ứng trước (dạng quá khứ / phân từ)",
-    "cat": 4
-  },
-  {
-    "w": "advancing",
-    "ipa": "/ədˈvɑːns/",
-    "vi": "tiến bộ, ứng trước (dạng tiếp diễn / danh động từ)",
-    "cat": 5
-  },
-  {
-    "w": "advanceer",
-    "ipa": "/ədˈvɑːns/",
-    "vi": "tiến bộ, ứng trước (người/vật thực hiện hoặc mức hơn)",
-    "cat": 1
-  },
-  {
-    "w": "advancely",
-    "ipa": "/ədˈvɑːns/",
-    "vi": "tiến bộ, ứng trước (trạng từ chỉ cách thức)",
-    "cat": 2
-  },
-  {
-    "w": "advancetion",
-    "ipa": "/ədˈvɑːns/",
-    "vi": "tiến bộ, ứng trước (sự/quá trình (danh từ))",
-    "cat": 3
-  },
-  {
-    "w": "advancement",
-    "ipa": "/ədˈvɑːns/",
-    "vi": "tiến bộ, ứng trước (sự/kết quả (danh từ))",
-    "cat": 4
-  },
-  {
-    "w": "advancable",
-    "ipa": "/ədˈvɑːns/",
-    "vi": "tiến bộ, ứng trước (có thể (tính từ))",
-    "cat": 5
-  },
-  {
-    "w": "advanceal",
-    "ipa": "/ədˈvɑːns/",
-    "vi": "tiến bộ, ứng trước (thuộc về (tính từ))",
-    "cat": 1
-  },
-  {
-    "w": "advancive",
-    "ipa": "/ədˈvɑːns/",
-    "vi": "tiến bộ, ứng trước (có tính chất (tính từ))",
-    "cat": 2
-  },
-  {
-    "w": "advanceless",
-    "ipa": "/ədˈvɑːns/",
-    "vi": "tiến bộ, ứng trước (không có, thiếu (tính từ))",
-    "cat": 3
-  },
-  {
-    "w": "advanceful",
-    "ipa": "/ədˈvɑːns/",
-    "vi": "tiến bộ, ứng trước (đầy, nhiều (tính từ))",
-    "cat": 4
-  },
-  {
-    "w": "advanceness",
-    "ipa": "/ədˈvɑːns/",
-    "vi": "tiến bộ, ứng trước (tính chất, trạng thái)",
-    "cat": 5
-  },
-  {
-    "w": "advanceity",
-    "ipa": "/ədˈvɑːns/",
-    "vi": "tiến bộ, ứng trước (tính/trạng thái (danh từ))",
-    "cat": 1
-  },
-  {
-    "w": "advantages",
-    "ipa": "/ədˈvɑːntɪdʒ/",
-    "vi": "lợi thế, ưu điểm (số nhiều / dạng số ít)",
-    "cat": 2
-  },
-  {
-    "w": "advantaged",
-    "ipa": "/ədˈvɑːntɪdʒ/",
-    "vi": "lợi thế, ưu điểm (dạng quá khứ / phân từ)",
-    "cat": 3
-  },
-  {
-    "w": "advantaging",
-    "ipa": "/ədˈvɑːntɪdʒ/",
-    "vi": "lợi thế, ưu điểm (dạng tiếp diễn / danh động từ)",
-    "cat": 4
-  },
-  {
-    "w": "advantageer",
-    "ipa": "/ədˈvɑːntɪdʒ/",
-    "vi": "lợi thế, ưu điểm (người/vật thực hiện hoặc mức hơn)",
-    "cat": 5
-  },
-  {
-    "w": "advantagely",
-    "ipa": "/ədˈvɑːntɪdʒ/",
-    "vi": "lợi thế, ưu điểm (trạng từ chỉ cách thức)",
-    "cat": 1
-  },
-  {
-    "w": "advantagetion",
-    "ipa": "/ədˈvɑːntɪdʒ/",
-    "vi": "lợi thế, ưu điểm (sự/quá trình (danh từ))",
-    "cat": 2
-  },
-  {
-    "w": "advantagement",
-    "ipa": "/ədˈvɑːntɪdʒ/",
-    "vi": "lợi thế, ưu điểm (sự/kết quả (danh từ))",
-    "cat": 3
-  },
-  {
-    "w": "advantagable",
-    "ipa": "/ədˈvɑːntɪdʒ/",
-    "vi": "lợi thế, ưu điểm (có thể (tính từ))",
-    "cat": 4
-  },
-  {
-    "w": "advantageal",
-    "ipa": "/ədˈvɑːntɪdʒ/",
-    "vi": "lợi thế, ưu điểm (thuộc về (tính từ))",
-    "cat": 5
-  },
-  {
-    "w": "advantagive",
-    "ipa": "/ədˈvɑːntɪdʒ/",
-    "vi": "lợi thế, ưu điểm (có tính chất (tính từ))",
-    "cat": 1
-  },
-  {
-    "w": "advantageless",
-    "ipa": "/ədˈvɑːntɪdʒ/",
-    "vi": "lợi thế, ưu điểm (không có, thiếu (tính từ))",
-    "cat": 2
-  },
-  {
-    "w": "advantageful",
-    "ipa": "/ədˈvɑːntɪdʒ/",
-    "vi": "lợi thế, ưu điểm (đầy, nhiều (tính từ))",
-    "cat": 3
-  },
-  {
-    "w": "advantageness",
-    "ipa": "/ədˈvɑːntɪdʒ/",
-    "vi": "lợi thế, ưu điểm (tính chất, trạng thái)",
-    "cat": 4
-  },
-  {
-    "w": "advantageity",
-    "ipa": "/ədˈvɑːntɪdʒ/",
-    "vi": "lợi thế, ưu điểm (tính/trạng thái (danh từ))",
-    "cat": 5
-  },
-  {
-    "w": "adventures",
-    "ipa": "/ədˈventʃər/",
-    "vi": "cuộc phiêu lưu (số nhiều / dạng số ít)",
-    "cat": 1
-  },
-  {
-    "w": "adventured",
-    "ipa": "/ədˈventʃər/",
-    "vi": "cuộc phiêu lưu (dạng quá khứ / phân từ)",
-    "cat": 2
-  },
-  {
-    "w": "adventuring",
-    "ipa": "/ədˈventʃər/",
-    "vi": "cuộc phiêu lưu (dạng tiếp diễn / danh động từ)",
-    "cat": 3
-  },
-  {
-    "w": "adventureer",
-    "ipa": "/ədˈventʃər/",
-    "vi": "cuộc phiêu lưu (người/vật thực hiện hoặc mức hơn)",
-    "cat": 4
-  },
-  {
-    "w": "adventurely",
-    "ipa": "/ədˈventʃər/",
-    "vi": "cuộc phiêu lưu (trạng từ chỉ cách thức)",
-    "cat": 5
-  },
-  {
-    "w": "adventuretion",
-    "ipa": "/ədˈventʃər/",
-    "vi": "cuộc phiêu lưu (sự/quá trình (danh từ))",
-    "cat": 1
-  },
-  {
-    "w": "adventurement",
-    "ipa": "/ədˈventʃər/",
-    "vi": "cuộc phiêu lưu (sự/kết quả (danh từ))",
-    "cat": 2
-  },
-  {
-    "w": "adventurable",
-    "ipa": "/ədˈventʃər/",
-    "vi": "cuộc phiêu lưu (có thể (tính từ))",
-    "cat": 3
-  },
-  {
-    "w": "adventureal",
-    "ipa": "/ədˈventʃər/",
-    "vi": "cuộc phiêu lưu (thuộc về (tính từ))",
-    "cat": 4
-  },
-  {
-    "w": "adventurive",
-    "ipa": "/ədˈventʃər/",
-    "vi": "cuộc phiêu lưu (có tính chất (tính từ))",
-    "cat": 5
-  },
-  {
-    "w": "adventureless",
-    "ipa": "/ədˈventʃər/",
-    "vi": "cuộc phiêu lưu (không có, thiếu (tính từ))",
-    "cat": 1
-  },
-  {
-    "w": "adventureful",
-    "ipa": "/ədˈventʃər/",
-    "vi": "cuộc phiêu lưu (đầy, nhiều (tính từ))",
-    "cat": 2
-  },
-  {
-    "w": "adventureness",
-    "ipa": "/ədˈventʃər/",
-    "vi": "cuộc phiêu lưu (tính chất, trạng thái)",
-    "cat": 3
-  },
-  {
-    "w": "adventureity",
-    "ipa": "/ədˈventʃər/",
-    "vi": "cuộc phiêu lưu (tính/trạng thái (danh từ))",
-    "cat": 4
-  },
-  {
-    "w": "advertises",
-    "ipa": "/ˈædvətaɪz/",
-    "vi": "quảng cáo (số nhiều / dạng số ít)",
-    "cat": 5
-  },
-  {
-    "w": "advertised",
-    "ipa": "/ˈædvətaɪz/",
-    "vi": "quảng cáo (dạng quá khứ / phân từ)",
-    "cat": 1
-  },
-  {
-    "w": "advertising",
-    "ipa": "/ˈædvətaɪz/",
-    "vi": "quảng cáo (dạng tiếp diễn / danh động từ)",
-    "cat": 2
-  },
-  {
-    "w": "advertiseer",
-    "ipa": "/ˈædvətaɪz/",
-    "vi": "quảng cáo (người/vật thực hiện hoặc mức hơn)",
-    "cat": 3
-  },
-  {
-    "w": "advertisely",
-    "ipa": "/ˈædvətaɪz/",
-    "vi": "quảng cáo (trạng từ chỉ cách thức)",
-    "cat": 4
-  },
-  {
-    "w": "advertisetion",
-    "ipa": "/ˈædvətaɪz/",
-    "vi": "quảng cáo (sự/quá trình (danh từ))",
-    "cat": 5
-  },
-  {
-    "w": "advertisement",
-    "ipa": "/ˈædvətaɪz/",
-    "vi": "quảng cáo (sự/kết quả (danh từ))",
-    "cat": 1
-  },
-  {
-    "w": "advertisable",
-    "ipa": "/ˈædvətaɪz/",
-    "vi": "quảng cáo (có thể (tính từ))",
-    "cat": 2
-  },
-  {
-    "w": "advertiseal",
-    "ipa": "/ˈædvətaɪz/",
-    "vi": "quảng cáo (thuộc về (tính từ))",
-    "cat": 3
-  },
-  {
-    "w": "advertisive",
-    "ipa": "/ˈædvətaɪz/",
-    "vi": "quảng cáo (có tính chất (tính từ))",
-    "cat": 4
-  },
-  {
-    "w": "advertiseless",
-    "ipa": "/ˈædvətaɪz/",
-    "vi": "quảng cáo (không có, thiếu (tính từ))",
-    "cat": 5
-  },
-  {
-    "w": "advertiseful",
-    "ipa": "/ˈædvətaɪz/",
-    "vi": "quảng cáo (đầy, nhiều (tính từ))",
-    "cat": 1
-  },
-  {
-    "w": "advertiseness",
-    "ipa": "/ˈædvətaɪz/",
-    "vi": "quảng cáo (tính chất, trạng thái)",
-    "cat": 2
-  },
-  {
-    "w": "advertiseity",
-    "ipa": "/ˈædvətaɪz/",
-    "vi": "quảng cáo (tính/trạng thái (danh từ))",
-    "cat": 3
-  },
-  {
-    "w": "advices",
-    "ipa": "/ədˈvaɪs/",
-    "vi": "lời khuyên (số nhiều / dạng số ít)",
-    "cat": 4
-  },
-  {
-    "w": "adviced",
-    "ipa": "/ədˈvaɪs/",
-    "vi": "lời khuyên (dạng quá khứ / phân từ)",
-    "cat": 5
-  },
-  {
-    "w": "advicing",
-    "ipa": "/ədˈvaɪs/",
-    "vi": "lời khuyên (dạng tiếp diễn / danh động từ)",
-    "cat": 1
-  },
-  {
-    "w": "adviceer",
-    "ipa": "/ədˈvaɪs/",
-    "vi": "lời khuyên (người/vật thực hiện hoặc mức hơn)",
-    "cat": 2
-  },
-  {
-    "w": "advicely",
-    "ipa": "/ədˈvaɪs/",
-    "vi": "lời khuyên (trạng từ chỉ cách thức)",
-    "cat": 3
-  },
-  {
-    "w": "advicetion",
-    "ipa": "/ədˈvaɪs/",
-    "vi": "lời khuyên (sự/quá trình (danh từ))",
-    "cat": 4
-  },
-  {
-    "w": "advicement",
-    "ipa": "/ədˈvaɪs/",
-    "vi": "lời khuyên (sự/kết quả (danh từ))",
-    "cat": 5
-  },
-  {
-    "w": "advicable",
-    "ipa": "/ədˈvaɪs/",
-    "vi": "lời khuyên (có thể (tính từ))",
-    "cat": 1
-  },
-  {
-    "w": "adviceal",
-    "ipa": "/ədˈvaɪs/",
-    "vi": "lời khuyên (thuộc về (tính từ))",
-    "cat": 2
-  },
-  {
-    "w": "advicive",
-    "ipa": "/ədˈvaɪs/",
-    "vi": "lời khuyên (có tính chất (tính từ))",
-    "cat": 3
-  },
-  {
-    "w": "adviceless",
-    "ipa": "/ədˈvaɪs/",
-    "vi": "lời khuyên (không có, thiếu (tính từ))",
-    "cat": 4
-  },
-  {
-    "w": "adviceful",
-    "ipa": "/ədˈvaɪs/",
-    "vi": "lời khuyên (đầy, nhiều (tính từ))",
-    "cat": 5
-  },
-  {
-    "w": "adviceness",
-    "ipa": "/ədˈvaɪs/",
-    "vi": "lời khuyên (tính chất, trạng thái)",
-    "cat": 1
-  },
-  {
-    "w": "adviceity",
-    "ipa": "/ədˈvaɪs/",
-    "vi": "lời khuyên (tính/trạng thái (danh từ))",
-    "cat": 2
-  },
-  {
-    "w": "advises",
-    "ipa": "/ədˈvaɪz/",
-    "vi": "khuyên bảo, tư vấn (số nhiều / dạng số ít)",
-    "cat": 3
-  },
-  {
-    "w": "advised",
-    "ipa": "/ədˈvaɪz/",
-    "vi": "khuyên bảo, tư vấn (dạng quá khứ / phân từ)",
-    "cat": 4
-  },
-  {
-    "w": "advising",
-    "ipa": "/ədˈvaɪz/",
-    "vi": "khuyên bảo, tư vấn (dạng tiếp diễn / danh động từ)",
-    "cat": 5
-  },
-  {
-    "w": "adviseer",
-    "ipa": "/ədˈvaɪz/",
-    "vi": "khuyên bảo, tư vấn (người/vật thực hiện hoặc mức hơn)",
-    "cat": 1
-  },
-  {
-    "w": "advisely",
-    "ipa": "/ədˈvaɪz/",
-    "vi": "khuyên bảo, tư vấn (trạng từ chỉ cách thức)",
-    "cat": 2
-  },
-  {
-    "w": "advisetion",
-    "ipa": "/ədˈvaɪz/",
-    "vi": "khuyên bảo, tư vấn (sự/quá trình (danh từ))",
-    "cat": 3
-  },
-  {
-    "w": "advisement",
-    "ipa": "/ədˈvaɪz/",
-    "vi": "khuyên bảo, tư vấn (sự/kết quả (danh từ))",
-    "cat": 4
-  },
-  {
-    "w": "advisable",
-    "ipa": "/ədˈvaɪz/",
-    "vi": "khuyên bảo, tư vấn (có thể (tính từ))",
-    "cat": 5
-  },
-  {
-    "w": "adviseal",
-    "ipa": "/ədˈvaɪz/",
-    "vi": "khuyên bảo, tư vấn (thuộc về (tính từ))",
-    "cat": 1
-  },
-  {
-    "w": "advisive",
-    "ipa": "/ədˈvaɪz/",
-    "vi": "khuyên bảo, tư vấn (có tính chất (tính từ))",
-    "cat": 2
-  },
-  {
-    "w": "adviseless",
-    "ipa": "/ədˈvaɪz/",
-    "vi": "khuyên bảo, tư vấn (không có, thiếu (tính từ))",
-    "cat": 3
-  },
-  {
-    "w": "adviseful",
-    "ipa": "/ədˈvaɪz/",
-    "vi": "khuyên bảo, tư vấn (đầy, nhiều (tính từ))",
-    "cat": 4
-  },
-  {
-    "w": "adviseness",
-    "ipa": "/ədˈvaɪz/",
-    "vi": "khuyên bảo, tư vấn (tính chất, trạng thái)",
-    "cat": 5
-  },
-  {
-    "w": "adviseity",
-    "ipa": "/ədˈvaɪz/",
-    "vi": "khuyên bảo, tư vấn (tính/trạng thái (danh từ))",
-    "cat": 1
-  },
-  {
-    "w": "affairs",
-    "ipa": "/əˈfeər/",
-    "vi": "sự việc, công việc (số nhiều / dạng số ít)",
-    "cat": 2
-  },
-  {
-    "w": "affaired",
-    "ipa": "/əˈfeər/",
-    "vi": "sự việc, công việc (dạng quá khứ / phân từ)",
-    "cat": 3
-  },
-  {
-    "w": "affairing",
-    "ipa": "/əˈfeər/",
-    "vi": "sự việc, công việc (dạng tiếp diễn / danh động từ)",
-    "cat": 4
-  },
-  {
-    "w": "affairer",
-    "ipa": "/əˈfeər/",
-    "vi": "sự việc, công việc (người/vật thực hiện hoặc mức hơn)",
-    "cat": 5
-  },
-  {
-    "w": "affairly",
-    "ipa": "/əˈfeər/",
-    "vi": "sự việc, công việc (trạng từ chỉ cách thức)",
-    "cat": 1
-  },
-  {
-    "w": "affairtion",
-    "ipa": "/əˈfeər/",
-    "vi": "sự việc, công việc (sự/quá trình (danh từ))",
-    "cat": 2
-  },
-  {
-    "w": "affairment",
-    "ipa": "/əˈfeər/",
-    "vi": "sự việc, công việc (sự/kết quả (danh từ))",
-    "cat": 3
-  },
-  {
-    "w": "affairable",
-    "ipa": "/əˈfeər/",
-    "vi": "sự việc, công việc (có thể (tính từ))",
-    "cat": 4
-  },
-  {
-    "w": "affairal",
-    "ipa": "/əˈfeər/",
-    "vi": "sự việc, công việc (thuộc về (tính từ))",
-    "cat": 5
-  },
-  {
-    "w": "affairive",
-    "ipa": "/əˈfeər/",
-    "vi": "sự việc, công việc (có tính chất (tính từ))",
-    "cat": 1
-  },
-  {
-    "w": "affairless",
-    "ipa": "/əˈfeər/",
-    "vi": "sự việc, công việc (không có, thiếu (tính từ))",
-    "cat": 2
-  },
-  {
-    "w": "affairful",
-    "ipa": "/əˈfeər/",
-    "vi": "sự việc, công việc (đầy, nhiều (tính từ))",
-    "cat": 3
-  },
-  {
-    "w": "affairness",
-    "ipa": "/əˈfeər/",
-    "vi": "sự việc, công việc (tính chất, trạng thái)",
-    "cat": 4
-  },
-  {
-    "w": "affairity",
-    "ipa": "/əˈfeər/",
-    "vi": "sự việc, công việc (tính/trạng thái (danh từ))",
-    "cat": 5
-  },
-  {
-    "w": "affects",
-    "ipa": "/əˈfekt/",
-    "vi": "ảnh hưởng, tác động (số nhiều / dạng số ít)",
-    "cat": 1
-  },
-  {
-    "w": "affected",
-    "ipa": "/əˈfekt/",
-    "vi": "ảnh hưởng, tác động (dạng quá khứ / phân từ)",
-    "cat": 2
-  },
-  {
-    "w": "affecting",
-    "ipa": "/əˈfekt/",
-    "vi": "ảnh hưởng, tác động (dạng tiếp diễn / danh động từ)",
-    "cat": 3
-  },
-  {
-    "w": "affecter",
-    "ipa": "/əˈfekt/",
-    "vi": "ảnh hưởng, tác động (người/vật thực hiện hoặc mức hơn)",
-    "cat": 4
-  },
-  {
-    "w": "affectly",
-    "ipa": "/əˈfekt/",
-    "vi": "ảnh hưởng, tác động (trạng từ chỉ cách thức)",
-    "cat": 5
-  },
-  {
-    "w": "affecttion",
-    "ipa": "/əˈfekt/",
-    "vi": "ảnh hưởng, tác động (sự/quá trình (danh từ))",
-    "cat": 1
-  },
-  {
-    "w": "affectment",
-    "ipa": "/əˈfekt/",
-    "vi": "ảnh hưởng, tác động (sự/kết quả (danh từ))",
-    "cat": 2
-  },
-  {
-    "w": "affectable",
-    "ipa": "/əˈfekt/",
-    "vi": "ảnh hưởng, tác động (có thể (tính từ))",
-    "cat": 3
-  },
-  {
-    "w": "affectal",
-    "ipa": "/əˈfekt/",
-    "vi": "ảnh hưởng, tác động (thuộc về (tính từ))",
-    "cat": 4
-  },
-  {
-    "w": "affective",
-    "ipa": "/əˈfekt/",
-    "vi": "ảnh hưởng, tác động (có tính chất (tính từ))",
-    "cat": 5
-  },
-  {
-    "w": "affectless",
-    "ipa": "/əˈfekt/",
-    "vi": "ảnh hưởng, tác động (không có, thiếu (tính từ))",
-    "cat": 1
-  },
-  {
-    "w": "affectful",
-    "ipa": "/əˈfekt/",
-    "vi": "ảnh hưởng, tác động (đầy, nhiều (tính từ))",
-    "cat": 2
-  },
-  {
-    "w": "affectness",
-    "ipa": "/əˈfekt/",
-    "vi": "ảnh hưởng, tác động (tính chất, trạng thái)",
-    "cat": 3
-  },
-  {
-    "w": "affectity",
-    "ipa": "/əˈfekt/",
-    "vi": "ảnh hưởng, tác động (tính/trạng thái (danh từ))",
-    "cat": 4
-  },
-  {
-    "w": "affords",
-    "ipa": "/əˈfɔːd/",
-    "vi": "đủ khả năng chi trả (số nhiều / dạng số ít)",
-    "cat": 5
-  },
-  {
-    "w": "afforded",
-    "ipa": "/əˈfɔːd/",
-    "vi": "đủ khả năng chi trả (dạng quá khứ / phân từ)",
-    "cat": 1
-  },
-  {
-    "w": "affording",
-    "ipa": "/əˈfɔːd/",
-    "vi": "đủ khả năng chi trả (dạng tiếp diễn / danh động từ)",
-    "cat": 2
-  },
-  {
-    "w": "afforder",
-    "ipa": "/əˈfɔːd/",
-    "vi": "đủ khả năng chi trả (người/vật thực hiện hoặc mức hơn)",
-    "cat": 3
-  },
-  {
-    "w": "affordly",
-    "ipa": "/əˈfɔːd/",
-    "vi": "đủ khả năng chi trả (trạng từ chỉ cách thức)",
-    "cat": 4
-  },
-  {
-    "w": "affordtion",
-    "ipa": "/əˈfɔːd/",
-    "vi": "đủ khả năng chi trả (sự/quá trình (danh từ))",
-    "cat": 5
-  },
-  {
-    "w": "affordment",
-    "ipa": "/əˈfɔːd/",
-    "vi": "đủ khả năng chi trả (sự/kết quả (danh từ))",
-    "cat": 1
-  },
-  {
-    "w": "affordable",
-    "ipa": "/əˈfɔːd/",
-    "vi": "đủ khả năng chi trả (có thể (tính từ))",
-    "cat": 2
-  },
-  {
-    "w": "affordal",
-    "ipa": "/əˈfɔːd/",
-    "vi": "đủ khả năng chi trả (thuộc về (tính từ))",
-    "cat": 3
-  },
-  {
-    "w": "affordive",
-    "ipa": "/əˈfɔːd/",
-    "vi": "đủ khả năng chi trả (có tính chất (tính từ))",
-    "cat": 4
-  },
-  {
-    "w": "affordless",
-    "ipa": "/əˈfɔːd/",
-    "vi": "đủ khả năng chi trả (không có, thiếu (tính từ))",
-    "cat": 5
-  },
-  {
-    "w": "affordful",
-    "ipa": "/əˈfɔːd/",
-    "vi": "đủ khả năng chi trả (đầy, nhiều (tính từ))",
-    "cat": 1
-  },
-  {
-    "w": "affordness",
-    "ipa": "/əˈfɔːd/",
-    "vi": "đủ khả năng chi trả (tính chất, trạng thái)",
-    "cat": 2
-  },
-  {
-    "w": "affordity",
-    "ipa": "/əˈfɔːd/",
-    "vi": "đủ khả năng chi trả (tính/trạng thái (danh từ))",
-    "cat": 3
-  },
-  {
-    "w": "afraids",
-    "ipa": "/əˈfreɪd/",
-    "vi": "sợ hãi, e rằng (số nhiều / dạng số ít)",
-    "cat": 4
-  },
-  {
-    "w": "afraided",
-    "ipa": "/əˈfreɪd/",
-    "vi": "sợ hãi, e rằng (dạng quá khứ / phân từ)",
-    "cat": 5
-  },
-  {
-    "w": "afraiding",
-    "ipa": "/əˈfreɪd/",
-    "vi": "sợ hãi, e rằng (dạng tiếp diễn / danh động từ)",
-    "cat": 1
-  },
-  {
-    "w": "afraider",
-    "ipa": "/əˈfreɪd/",
-    "vi": "sợ hãi, e rằng (người/vật thực hiện hoặc mức hơn)",
-    "cat": 2
-  },
-  {
-    "w": "afraidly",
-    "ipa": "/əˈfreɪd/",
-    "vi": "sợ hãi, e rằng (trạng từ chỉ cách thức)",
-    "cat": 3
-  },
-  {
-    "w": "afraidtion",
-    "ipa": "/əˈfreɪd/",
-    "vi": "sợ hãi, e rằng (sự/quá trình (danh từ))",
-    "cat": 4
-  },
-  {
-    "w": "afraidment",
-    "ipa": "/əˈfreɪd/",
-    "vi": "sợ hãi, e rằng (sự/kết quả (danh từ))",
-    "cat": 5
-  },
-  {
-    "w": "afraidable",
-    "ipa": "/əˈfreɪd/",
-    "vi": "sợ hãi, e rằng (có thể (tính từ))",
-    "cat": 1
-  },
-  {
-    "w": "afraidal",
-    "ipa": "/əˈfreɪd/",
-    "vi": "sợ hãi, e rằng (thuộc về (tính từ))",
-    "cat": 2
-  },
-  {
-    "w": "afraidive",
-    "ipa": "/əˈfreɪd/",
-    "vi": "sợ hãi, e rằng (có tính chất (tính từ))",
-    "cat": 3
-  },
-  {
-    "w": "afraidless",
-    "ipa": "/əˈfreɪd/",
-    "vi": "sợ hãi, e rằng (không có, thiếu (tính từ))",
-    "cat": 4
-  },
-  {
-    "w": "afraidful",
-    "ipa": "/əˈfreɪd/",
-    "vi": "sợ hãi, e rằng (đầy, nhiều (tính từ))",
-    "cat": 5
-  },
-  {
-    "w": "afraidness",
-    "ipa": "/əˈfreɪd/",
-    "vi": "sợ hãi, e rằng (tính chất, trạng thái)",
-    "cat": 1
-  },
-  {
-    "w": "afraidity",
-    "ipa": "/əˈfreɪd/",
-    "vi": "sợ hãi, e rằng (tính/trạng thái (danh từ))",
-    "cat": 2
-  },
-  {
-    "w": "afters",
-    "ipa": "/ˈɑːftər/",
-    "vi": "sau, sau khi (số nhiều / dạng số ít)",
-    "cat": 3
-  },
-  {
-    "w": "aftered",
-    "ipa": "/ˈɑːftər/",
-    "vi": "sau, sau khi (dạng quá khứ / phân từ)",
-    "cat": 4
-  },
-  {
-    "w": "aftering",
-    "ipa": "/ˈɑːftər/",
-    "vi": "sau, sau khi (dạng tiếp diễn / danh động từ)",
-    "cat": 5
-  },
-  {
-    "w": "afterer",
-    "ipa": "/ˈɑːftər/",
-    "vi": "sau, sau khi (người/vật thực hiện hoặc mức hơn)",
-    "cat": 1
-  },
-  {
-    "w": "afterly",
-    "ipa": "/ˈɑːftər/",
-    "vi": "sau, sau khi (trạng từ chỉ cách thức)",
-    "cat": 2
-  },
-  {
-    "w": "aftertion",
-    "ipa": "/ˈɑːftər/",
-    "vi": "sau, sau khi (sự/quá trình (danh từ))",
-    "cat": 3
-  },
-  {
-    "w": "afterment",
-    "ipa": "/ˈɑːftər/",
-    "vi": "sau, sau khi (sự/kết quả (danh từ))",
-    "cat": 4
-  },
-  {
-    "w": "afterable",
-    "ipa": "/ˈɑːftər/",
-    "vi": "sau, sau khi (có thể (tính từ))",
-    "cat": 5
-  },
-  {
-    "w": "afteral",
-    "ipa": "/ˈɑːftər/",
-    "vi": "sau, sau khi (thuộc về (tính từ))",
-    "cat": 1
-  },
-  {
-    "w": "afterive",
-    "ipa": "/ˈɑːftər/",
-    "vi": "sau, sau khi (có tính chất (tính từ))",
-    "cat": 2
-  },
-  {
-    "w": "afterless",
-    "ipa": "/ˈɑːftər/",
-    "vi": "sau, sau khi (không có, thiếu (tính từ))",
-    "cat": 3
-  },
-  {
-    "w": "afterful",
-    "ipa": "/ˈɑːftər/",
-    "vi": "sau, sau khi (đầy, nhiều (tính từ))",
-    "cat": 4
-  },
-  {
-    "w": "afterness",
-    "ipa": "/ˈɑːftər/",
-    "vi": "sau, sau khi (tính chất, trạng thái)",
-    "cat": 5
-  },
-  {
-    "w": "afterity",
-    "ipa": "/ˈɑːftər/",
-    "vi": "sau, sau khi (tính/trạng thái (danh từ))",
-    "cat": 1
-  },
-  {
-    "w": "afternoons",
-    "ipa": "/ˌɑːftəˈnuːn/",
-    "vi": "buổi chiều (số nhiều / dạng số ít)",
-    "cat": 2
-  },
-  {
-    "w": "afternooned",
-    "ipa": "/ˌɑːftəˈnuːn/",
-    "vi": "buổi chiều (dạng quá khứ / phân từ)",
-    "cat": 3
-  },
-  {
-    "w": "afternooning",
-    "ipa": "/ˌɑːftəˈnuːn/",
-    "vi": "buổi chiều (dạng tiếp diễn / danh động từ)",
-    "cat": 4
-  },
-  {
-    "w": "afternooner",
-    "ipa": "/ˌɑːftəˈnuːn/",
-    "vi": "buổi chiều (người/vật thực hiện hoặc mức hơn)",
-    "cat": 5
-  },
-  {
-    "w": "afternoonly",
-    "ipa": "/ˌɑːftəˈnuːn/",
-    "vi": "buổi chiều (trạng từ chỉ cách thức)",
-    "cat": 1
-  },
-  {
-    "w": "afternoontion",
-    "ipa": "/ˌɑːftəˈnuːn/",
-    "vi": "buổi chiều (sự/quá trình (danh từ))",
-    "cat": 2
-  },
-  {
-    "w": "afternoonment",
-    "ipa": "/ˌɑːftəˈnuːn/",
-    "vi": "buổi chiều (sự/kết quả (danh từ))",
-    "cat": 3
-  },
-  {
-    "w": "afternoonable",
-    "ipa": "/ˌɑːftəˈnuːn/",
-    "vi": "buổi chiều (có thể (tính từ))",
-    "cat": 4
-  },
-  {
-    "w": "afternoonal",
-    "ipa": "/ˌɑːftəˈnuːn/",
-    "vi": "buổi chiều (thuộc về (tính từ))",
-    "cat": 5
-  },
-  {
-    "w": "afternoonive",
-    "ipa": "/ˌɑːftəˈnuːn/",
-    "vi": "buổi chiều (có tính chất (tính từ))",
-    "cat": 1
-  },
-  {
-    "w": "afternoonless",
-    "ipa": "/ˌɑːftəˈnuːn/",
-    "vi": "buổi chiều (không có, thiếu (tính từ))",
-    "cat": 2
-  },
-  {
-    "w": "afternoonful",
-    "ipa": "/ˌɑːftəˈnuːn/",
-    "vi": "buổi chiều (đầy, nhiều (tính từ))",
-    "cat": 3
-  },
-  {
-    "w": "afternoonness",
-    "ipa": "/ˌɑːftəˈnuːn/",
-    "vi": "buổi chiều (tính chất, trạng thái)",
-    "cat": 4
-  },
-  {
-    "w": "afternoonity",
-    "ipa": "/ˌɑːftəˈnuːn/",
-    "vi": "buổi chiều (tính/trạng thái (danh từ))",
-    "cat": 5
-  },
-  {
-    "w": "agains",
-    "ipa": "/əˈɡen/",
-    "vi": "lại, một lần nữa (số nhiều / dạng số ít)",
-    "cat": 1
-  },
-  {
-    "w": "agained",
-    "ipa": "/əˈɡen/",
-    "vi": "lại, một lần nữa (dạng quá khứ / phân từ)",
-    "cat": 2
-  },
-  {
-    "w": "againing",
-    "ipa": "/əˈɡen/",
-    "vi": "lại, một lần nữa (dạng tiếp diễn / danh động từ)",
-    "cat": 3
-  },
-  {
-    "w": "againer",
-    "ipa": "/əˈɡen/",
-    "vi": "lại, một lần nữa (người/vật thực hiện hoặc mức hơn)",
-    "cat": 4
-  },
-  {
-    "w": "againly",
-    "ipa": "/əˈɡen/",
-    "vi": "lại, một lần nữa (trạng từ chỉ cách thức)",
-    "cat": 5
-  },
-  {
-    "w": "againtion",
-    "ipa": "/əˈɡen/",
-    "vi": "lại, một lần nữa (sự/quá trình (danh từ))",
-    "cat": 1
-  },
-  {
-    "w": "againment",
-    "ipa": "/əˈɡen/",
-    "vi": "lại, một lần nữa (sự/kết quả (danh từ))",
-    "cat": 2
-  },
-  {
-    "w": "againable",
-    "ipa": "/əˈɡen/",
-    "vi": "lại, một lần nữa (có thể (tính từ))",
-    "cat": 3
-  },
-  {
-    "w": "againal",
-    "ipa": "/əˈɡen/",
-    "vi": "lại, một lần nữa (thuộc về (tính từ))",
-    "cat": 4
-  },
-  {
-    "w": "againive",
-    "ipa": "/əˈɡen/",
-    "vi": "lại, một lần nữa (có tính chất (tính từ))",
-    "cat": 5
-  },
-  {
-    "w": "againless",
-    "ipa": "/əˈɡen/",
-    "vi": "lại, một lần nữa (không có, thiếu (tính từ))",
-    "cat": 1
-  },
-  {
-    "w": "againful",
-    "ipa": "/əˈɡen/",
-    "vi": "lại, một lần nữa (đầy, nhiều (tính từ))",
-    "cat": 2
-  },
-  {
-    "w": "againness",
-    "ipa": "/əˈɡen/",
-    "vi": "lại, một lần nữa (tính chất, trạng thái)",
-    "cat": 3
-  },
-  {
-    "w": "againity",
-    "ipa": "/əˈɡen/",
-    "vi": "lại, một lần nữa (tính/trạng thái (danh từ))",
-    "cat": 4
-  },
-  {
-    "w": "againsts",
-    "ipa": "/əˈɡenst/",
-    "vi": "chống lại, trái với (số nhiều / dạng số ít)",
-    "cat": 5
-  },
-  {
-    "w": "againsted",
-    "ipa": "/əˈɡenst/",
-    "vi": "chống lại, trái với (dạng quá khứ / phân từ)",
-    "cat": 1
-  },
-  {
-    "w": "againsting",
-    "ipa": "/əˈɡenst/",
-    "vi": "chống lại, trái với (dạng tiếp diễn / danh động từ)",
-    "cat": 2
-  },
-  {
-    "w": "againster",
-    "ipa": "/əˈɡenst/",
-    "vi": "chống lại, trái với (người/vật thực hiện hoặc mức hơn)",
-    "cat": 3
-  },
-  {
-    "w": "againstly",
-    "ipa": "/əˈɡenst/",
-    "vi": "chống lại, trái với (trạng từ chỉ cách thức)",
-    "cat": 4
-  },
-  {
-    "w": "againsttion",
-    "ipa": "/əˈɡenst/",
-    "vi": "chống lại, trái với (sự/quá trình (danh từ))",
-    "cat": 5
-  },
-  {
-    "w": "againstment",
-    "ipa": "/əˈɡenst/",
-    "vi": "chống lại, trái với (sự/kết quả (danh từ))",
-    "cat": 1
-  },
-  {
-    "w": "againstable",
-    "ipa": "/əˈɡenst/",
-    "vi": "chống lại, trái với (có thể (tính từ))",
-    "cat": 2
-  },
-  {
-    "w": "againstal",
-    "ipa": "/əˈɡenst/",
-    "vi": "chống lại, trái với (thuộc về (tính từ))",
-    "cat": 3
-  },
-  {
-    "w": "againstive",
-    "ipa": "/əˈɡenst/",
-    "vi": "chống lại, trái với (có tính chất (tính từ))",
-    "cat": 4
-  },
-  {
-    "w": "againstless",
-    "ipa": "/əˈɡenst/",
-    "vi": "chống lại, trái với (không có, thiếu (tính từ))",
-    "cat": 5
-  },
-  {
-    "w": "againstful",
-    "ipa": "/əˈɡenst/",
-    "vi": "chống lại, trái với (đầy, nhiều (tính từ))",
-    "cat": 1
-  },
-  {
-    "w": "againstness",
-    "ipa": "/əˈɡenst/",
-    "vi": "chống lại, trái với (tính chất, trạng thái)",
-    "cat": 2
-  },
-  {
-    "w": "againstity",
-    "ipa": "/əˈɡenst/",
-    "vi": "chống lại, trái với (tính/trạng thái (danh từ))",
-    "cat": 3
-  },
-  {
-    "w": "ages",
-    "ipa": "/eɪdʒ/",
-    "vi": "tuổi, thời đại (số nhiều / dạng số ít)",
-    "cat": 4
-  },
-  {
-    "w": "aged",
-    "ipa": "/eɪdʒ/",
-    "vi": "tuổi, thời đại (dạng quá khứ / phân từ)",
-    "cat": 5
-  },
-  {
-    "w": "aging",
-    "ipa": "/eɪdʒ/",
-    "vi": "tuổi, thời đại (dạng tiếp diễn / danh động từ)",
-    "cat": 1
-  },
-  {
-    "w": "ageer",
-    "ipa": "/eɪdʒ/",
-    "vi": "tuổi, thời đại (người/vật thực hiện hoặc mức hơn)",
-    "cat": 2
-  },
-  {
-    "w": "agely",
-    "ipa": "/eɪdʒ/",
-    "vi": "tuổi, thời đại (trạng từ chỉ cách thức)",
-    "cat": 3
-  },
-  {
-    "w": "agetion",
-    "ipa": "/eɪdʒ/",
-    "vi": "tuổi, thời đại (sự/quá trình (danh từ))",
-    "cat": 4
-  },
-  {
-    "w": "agement",
-    "ipa": "/eɪdʒ/",
-    "vi": "tuổi, thời đại (sự/kết quả (danh từ))",
-    "cat": 5
-  },
-  {
-    "w": "agable",
-    "ipa": "/eɪdʒ/",
-    "vi": "tuổi, thời đại (có thể (tính từ))",
-    "cat": 1
-  },
-  {
-    "w": "ageal",
-    "ipa": "/eɪdʒ/",
-    "vi": "tuổi, thời đại (thuộc về (tính từ))",
-    "cat": 2
-  },
-  {
-    "w": "agive",
-    "ipa": "/eɪdʒ/",
-    "vi": "tuổi, thời đại (có tính chất (tính từ))",
-    "cat": 3
-  },
-  {
-    "w": "ageless",
-    "ipa": "/eɪdʒ/",
-    "vi": "tuổi, thời đại (không có, thiếu (tính từ))",
-    "cat": 4
-  },
-  {
-    "w": "ageful",
-    "ipa": "/eɪdʒ/",
-    "vi": "tuổi, thời đại (đầy, nhiều (tính từ))",
-    "cat": 5
-  },
-  {
-    "w": "ageness",
-    "ipa": "/eɪdʒ/",
-    "vi": "tuổi, thời đại (tính chất, trạng thái)",
-    "cat": 1
-  },
-  {
-    "w": "ageity",
-    "ipa": "/eɪdʒ/",
-    "vi": "tuổi, thời đại (tính/trạng thái (danh từ))",
-    "cat": 2
-  },
-  {
-    "w": "agencis",
-    "ipa": "/ˈeɪdʒənsi/",
-    "vi": "cơ quan, đại lý (số nhiều / dạng số ít)",
-    "cat": 3
-  },
-  {
-    "w": "agencied",
-    "ipa": "/ˈeɪdʒənsi/",
-    "vi": "cơ quan, đại lý (dạng quá khứ / phân từ)",
-    "cat": 4
-  },
-  {
-    "w": "agencying",
-    "ipa": "/ˈeɪdʒənsi/",
-    "vi": "cơ quan, đại lý (dạng tiếp diễn / danh động từ)",
-    "cat": 5
-  },
-  {
-    "w": "agencier",
-    "ipa": "/ˈeɪdʒənsi/",
-    "vi": "cơ quan, đại lý (người/vật thực hiện hoặc mức hơn)",
-    "cat": 1
-  },
-  {
-    "w": "agencily",
-    "ipa": "/ˈeɪdʒənsi/",
-    "vi": "cơ quan, đại lý (trạng từ chỉ cách thức)",
-    "cat": 2
-  },
-  {
-    "w": "agencytion",
-    "ipa": "/ˈeɪdʒənsi/",
-    "vi": "cơ quan, đại lý (sự/quá trình (danh từ))",
-    "cat": 3
-  },
-  {
-    "w": "agencyment",
-    "ipa": "/ˈeɪdʒənsi/",
-    "vi": "cơ quan, đại lý (sự/kết quả (danh từ))",
-    "cat": 4
-  },
-  {
-    "w": "agencyable",
-    "ipa": "/ˈeɪdʒənsi/",
-    "vi": "cơ quan, đại lý (có thể (tính từ))",
-    "cat": 5
-  },
-  {
-    "w": "agencyal",
-    "ipa": "/ˈeɪdʒənsi/",
-    "vi": "cơ quan, đại lý (thuộc về (tính từ))",
-    "cat": 1
-  },
-  {
-    "w": "agencyive",
-    "ipa": "/ˈeɪdʒənsi/",
-    "vi": "cơ quan, đại lý (có tính chất (tính từ))",
-    "cat": 2
-  },
-  {
-    "w": "agencyless",
-    "ipa": "/ˈeɪdʒənsi/",
-    "vi": "cơ quan, đại lý (không có, thiếu (tính từ))",
-    "cat": 3
-  },
-  {
-    "w": "agencyful",
-    "ipa": "/ˈeɪdʒənsi/",
-    "vi": "cơ quan, đại lý (đầy, nhiều (tính từ))",
-    "cat": 4
-  },
-  {
-    "w": "agenciness",
-    "ipa": "/ˈeɪdʒənsi/",
-    "vi": "cơ quan, đại lý (tính chất, trạng thái)",
-    "cat": 5
-  },
-  {
-    "w": "agencyity",
-    "ipa": "/ˈeɪdʒənsi/",
-    "vi": "cơ quan, đại lý (tính/trạng thái (danh từ))",
-    "cat": 1
-  },
-  {
-    "w": "agendas",
-    "ipa": "/əˈdʒendə/",
-    "vi": "chương trình nghị sự (số nhiều / dạng số ít)",
-    "cat": 2
-  },
-  {
-    "w": "agendaed",
-    "ipa": "/əˈdʒendə/",
-    "vi": "chương trình nghị sự (dạng quá khứ / phân từ)",
-    "cat": 3
-  },
-  {
-    "w": "agendaing",
-    "ipa": "/əˈdʒendə/",
-    "vi": "chương trình nghị sự (dạng tiếp diễn / danh động từ)",
-    "cat": 4
-  },
-  {
-    "w": "agendaer",
-    "ipa": "/əˈdʒendə/",
-    "vi": "chương trình nghị sự (người/vật thực hiện hoặc mức hơn)",
-    "cat": 5
-  },
-  {
-    "w": "agendaly",
-    "ipa": "/əˈdʒendə/",
-    "vi": "chương trình nghị sự (trạng từ chỉ cách thức)",
-    "cat": 1
-  },
-  {
-    "w": "agendation",
-    "ipa": "/əˈdʒendə/",
-    "vi": "chương trình nghị sự (sự/quá trình (danh từ))",
-    "cat": 2
-  },
-  {
-    "w": "agendament",
-    "ipa": "/əˈdʒendə/",
-    "vi": "chương trình nghị sự (sự/kết quả (danh từ))",
-    "cat": 3
-  },
-  {
-    "w": "agendaable",
-    "ipa": "/əˈdʒendə/",
-    "vi": "chương trình nghị sự (có thể (tính từ))",
-    "cat": 4
-  },
-  {
-    "w": "agendaal",
-    "ipa": "/əˈdʒendə/",
-    "vi": "chương trình nghị sự (thuộc về (tính từ))",
-    "cat": 5
-  },
-  {
-    "w": "agendaive",
-    "ipa": "/əˈdʒendə/",
-    "vi": "chương trình nghị sự (có tính chất (tính từ))",
-    "cat": 1
-  },
-  {
-    "w": "agendaless",
-    "ipa": "/əˈdʒendə/",
-    "vi": "chương trình nghị sự (không có, thiếu (tính từ))",
-    "cat": 2
-  },
-  {
-    "w": "agendaful",
-    "ipa": "/əˈdʒendə/",
-    "vi": "chương trình nghị sự (đầy, nhiều (tính từ))",
-    "cat": 3
-  },
-  {
-    "w": "agendaness",
-    "ipa": "/əˈdʒendə/",
-    "vi": "chương trình nghị sự (tính chất, trạng thái)",
-    "cat": 4
-  },
-  {
-    "w": "agendaity",
-    "ipa": "/əˈdʒendə/",
-    "vi": "chương trình nghị sự (tính/trạng thái (danh từ))",
-    "cat": 5
-  },
-  {
-    "w": "agents",
-    "ipa": "/ˈeɪdʒənt/",
-    "vi": "đại lý, tác nhân (số nhiều / dạng số ít)",
-    "cat": 1
-  },
-  {
-    "w": "agented",
-    "ipa": "/ˈeɪdʒənt/",
-    "vi": "đại lý, tác nhân (dạng quá khứ / phân từ)",
-    "cat": 2
-  },
-  {
-    "w": "agenting",
-    "ipa": "/ˈeɪdʒənt/",
-    "vi": "đại lý, tác nhân (dạng tiếp diễn / danh động từ)",
-    "cat": 3
-  },
-  {
-    "w": "agenter",
-    "ipa": "/ˈeɪdʒənt/",
-    "vi": "đại lý, tác nhân (người/vật thực hiện hoặc mức hơn)",
-    "cat": 4
-  },
-  {
-    "w": "agently",
-    "ipa": "/ˈeɪdʒənt/",
-    "vi": "đại lý, tác nhân (trạng từ chỉ cách thức)",
-    "cat": 5
-  },
-  {
-    "w": "agenttion",
-    "ipa": "/ˈeɪdʒənt/",
-    "vi": "đại lý, tác nhân (sự/quá trình (danh từ))",
-    "cat": 1
-  },
-  {
-    "w": "agentment",
-    "ipa": "/ˈeɪdʒənt/",
-    "vi": "đại lý, tác nhân (sự/kết quả (danh từ))",
-    "cat": 2
-  },
-  {
-    "w": "agentable",
-    "ipa": "/ˈeɪdʒənt/",
-    "vi": "đại lý, tác nhân (có thể (tính từ))",
-    "cat": 3
-  },
-  {
-    "w": "agental",
-    "ipa": "/ˈeɪdʒənt/",
-    "vi": "đại lý, tác nhân (thuộc về (tính từ))",
-    "cat": 4
-  },
-  {
-    "w": "agentive",
-    "ipa": "/ˈeɪdʒənt/",
-    "vi": "đại lý, tác nhân (có tính chất (tính từ))",
-    "cat": 5
-  },
-  {
-    "w": "agentless",
-    "ipa": "/ˈeɪdʒənt/",
-    "vi": "đại lý, tác nhân (không có, thiếu (tính từ))",
-    "cat": 1
-  },
-  {
-    "w": "agentful",
-    "ipa": "/ˈeɪdʒənt/",
-    "vi": "đại lý, tác nhân (đầy, nhiều (tính từ))",
-    "cat": 2
-  },
-  {
-    "w": "agentness",
-    "ipa": "/ˈeɪdʒənt/",
-    "vi": "đại lý, tác nhân (tính chất, trạng thái)",
-    "cat": 3
-  },
-  {
-    "w": "agentity",
-    "ipa": "/ˈeɪdʒənt/",
-    "vi": "đại lý, tác nhân (tính/trạng thái (danh từ))",
-    "cat": 4
-  },
-  {
-    "w": "agrees",
-    "ipa": "/əˈɡriː/",
-    "vi": "đồng ý, tán thành (số nhiều / dạng số ít)",
-    "cat": 5
-  },
-  {
-    "w": "agreed",
-    "ipa": "/əˈɡriː/",
-    "vi": "đồng ý, tán thành (dạng quá khứ / phân từ)",
-    "cat": 1
-  },
-  {
-    "w": "agreing",
-    "ipa": "/əˈɡriː/",
-    "vi": "đồng ý, tán thành (dạng tiếp diễn / danh động từ)",
-    "cat": 2
-  },
-  {
-    "w": "agreeer",
-    "ipa": "/əˈɡriː/",
-    "vi": "đồng ý, tán thành (người/vật thực hiện hoặc mức hơn)",
-    "cat": 3
-  },
-  {
-    "w": "agreely",
-    "ipa": "/əˈɡriː/",
-    "vi": "đồng ý, tán thành (trạng từ chỉ cách thức)",
-    "cat": 4
-  },
-  {
-    "w": "agreetion",
-    "ipa": "/əˈɡriː/",
-    "vi": "đồng ý, tán thành (sự/quá trình (danh từ))",
-    "cat": 5
-  },
-  {
-    "w": "agreable",
-    "ipa": "/əˈɡriː/",
-    "vi": "đồng ý, tán thành (có thể (tính từ))",
-    "cat": 1
-  },
-  {
-    "w": "agreeal",
-    "ipa": "/əˈɡriː/",
-    "vi": "đồng ý, tán thành (thuộc về (tính từ))",
-    "cat": 2
-  },
-  {
-    "w": "agreive",
-    "ipa": "/əˈɡriː/",
-    "vi": "đồng ý, tán thành (có tính chất (tính từ))",
-    "cat": 3
-  },
-  {
-    "w": "agreeless",
-    "ipa": "/əˈɡriː/",
-    "vi": "đồng ý, tán thành (không có, thiếu (tính từ))",
-    "cat": 4
-  },
-  {
-    "w": "agreeful",
-    "ipa": "/əˈɡriː/",
-    "vi": "đồng ý, tán thành (đầy, nhiều (tính từ))",
-    "cat": 5
-  },
-  {
-    "w": "agreeness",
-    "ipa": "/əˈɡriː/",
-    "vi": "đồng ý, tán thành (tính chất, trạng thái)",
-    "cat": 1
-  },
-  {
-    "w": "agreeity",
-    "ipa": "/əˈɡriː/",
-    "vi": "đồng ý, tán thành (tính/trạng thái (danh từ))",
-    "cat": 2
-  },
-  {
-    "w": "agreements",
-    "ipa": "/əˈɡriːmənt/",
-    "vi": "thỏa thuận, hợp đồng (số nhiều / dạng số ít)",
-    "cat": 3
-  },
-  {
-    "w": "agreemented",
-    "ipa": "/əˈɡriːmənt/",
-    "vi": "thỏa thuận, hợp đồng (dạng quá khứ / phân từ)",
-    "cat": 4
-  },
-  {
-    "w": "agreementing",
-    "ipa": "/əˈɡriːmənt/",
-    "vi": "thỏa thuận, hợp đồng (dạng tiếp diễn / danh động từ)",
-    "cat": 5
-  },
-  {
-    "w": "agreementer",
-    "ipa": "/əˈɡriːmənt/",
-    "vi": "thỏa thuận, hợp đồng (người/vật thực hiện hoặc mức hơn)",
-    "cat": 1
-  },
-  {
-    "w": "agreemently",
-    "ipa": "/əˈɡriːmənt/",
-    "vi": "thỏa thuận, hợp đồng (trạng từ chỉ cách thức)",
-    "cat": 2
-  },
-  {
-    "w": "agreementtion",
-    "ipa": "/əˈɡriːmənt/",
-    "vi": "thỏa thuận, hợp đồng (sự/quá trình (danh từ))",
-    "cat": 3
-  },
-  {
-    "w": "agreementment",
-    "ipa": "/əˈɡriːmənt/",
-    "vi": "thỏa thuận, hợp đồng (sự/kết quả (danh từ))",
-    "cat": 4
-  },
-  {
-    "w": "agreementable",
-    "ipa": "/əˈɡriːmənt/",
-    "vi": "thỏa thuận, hợp đồng (có thể (tính từ))",
-    "cat": 5
-  },
-  {
-    "w": "agreemental",
-    "ipa": "/əˈɡriːmənt/",
-    "vi": "thỏa thuận, hợp đồng (thuộc về (tính từ))",
-    "cat": 1
-  },
-  {
-    "w": "agreementive",
-    "ipa": "/əˈɡriːmənt/",
-    "vi": "thỏa thuận, hợp đồng (có tính chất (tính từ))",
-    "cat": 2
-  },
-  {
-    "w": "agreementless",
-    "ipa": "/əˈɡriːmənt/",
-    "vi": "thỏa thuận, hợp đồng (không có, thiếu (tính từ))",
-    "cat": 3
-  },
-  {
-    "w": "agreementful",
-    "ipa": "/əˈɡriːmənt/",
-    "vi": "thỏa thuận, hợp đồng (đầy, nhiều (tính từ))",
-    "cat": 4
-  },
-  {
-    "w": "agreementness",
-    "ipa": "/əˈɡriːmənt/",
-    "vi": "thỏa thuận, hợp đồng (tính chất, trạng thái)",
-    "cat": 5
-  },
-  {
-    "w": "agreementity",
-    "ipa": "/əˈɡriːmənt/",
-    "vi": "thỏa thuận, hợp đồng (tính/trạng thái (danh từ))",
-    "cat": 1
-  },
-  {
-    "w": "aheads",
-    "ipa": "/əˈhed/",
-    "vi": "phía trước, dẫn đầu (số nhiều / dạng số ít)",
-    "cat": 2
-  },
-  {
-    "w": "aheaded",
-    "ipa": "/əˈhed/",
-    "vi": "phía trước, dẫn đầu (dạng quá khứ / phân từ)",
-    "cat": 3
-  },
-  {
-    "w": "aheading",
-    "ipa": "/əˈhed/",
-    "vi": "phía trước, dẫn đầu (dạng tiếp diễn / danh động từ)",
-    "cat": 4
-  },
-  {
-    "w": "aheader",
-    "ipa": "/əˈhed/",
-    "vi": "phía trước, dẫn đầu (người/vật thực hiện hoặc mức hơn)",
-    "cat": 5
-  },
-  {
-    "w": "aheadly",
-    "ipa": "/əˈhed/",
-    "vi": "phía trước, dẫn đầu (trạng từ chỉ cách thức)",
-    "cat": 1
-  },
-  {
-    "w": "aheadtion",
-    "ipa": "/əˈhed/",
-    "vi": "phía trước, dẫn đầu (sự/quá trình (danh từ))",
-    "cat": 2
-  },
-  {
-    "w": "aheadment",
-    "ipa": "/əˈhed/",
-    "vi": "phía trước, dẫn đầu (sự/kết quả (danh từ))",
-    "cat": 3
-  },
-  {
-    "w": "aheadable",
-    "ipa": "/əˈhed/",
-    "vi": "phía trước, dẫn đầu (có thể (tính từ))",
-    "cat": 4
-  },
-  {
-    "w": "aheadal",
-    "ipa": "/əˈhed/",
-    "vi": "phía trước, dẫn đầu (thuộc về (tính từ))",
-    "cat": 5
-  },
-  {
-    "w": "aheadive",
-    "ipa": "/əˈhed/",
-    "vi": "phía trước, dẫn đầu (có tính chất (tính từ))",
-    "cat": 1
-  },
-  {
-    "w": "aheadless",
-    "ipa": "/əˈhed/",
-    "vi": "phía trước, dẫn đầu (không có, thiếu (tính từ))",
-    "cat": 2
-  },
-  {
-    "w": "aheadful",
-    "ipa": "/əˈhed/",
-    "vi": "phía trước, dẫn đầu (đầy, nhiều (tính từ))",
-    "cat": 3
-  },
-  {
-    "w": "aheadness",
-    "ipa": "/əˈhed/",
-    "vi": "phía trước, dẫn đầu (tính chất, trạng thái)",
-    "cat": 4
-  },
-  {
-    "w": "aheadity",
-    "ipa": "/əˈhed/",
-    "vi": "phía trước, dẫn đầu (tính/trạng thái (danh từ))",
-    "cat": 5
-  },
-  {
-    "w": "aims",
-    "ipa": "/eɪm/",
-    "vi": "mục tiêu, nhắm tới (số nhiều / dạng số ít)",
-    "cat": 1
-  },
-  {
-    "w": "aimed",
-    "ipa": "/eɪm/",
-    "vi": "mục tiêu, nhắm tới (dạng quá khứ / phân từ)",
-    "cat": 2
-  },
-  {
-    "w": "aiming",
-    "ipa": "/eɪm/",
-    "vi": "mục tiêu, nhắm tới (dạng tiếp diễn / danh động từ)",
-    "cat": 3
-  },
-  {
-    "w": "aimer",
-    "ipa": "/eɪm/",
-    "vi": "mục tiêu, nhắm tới (người/vật thực hiện hoặc mức hơn)",
-    "cat": 4
-  },
-  {
-    "w": "aimly",
-    "ipa": "/eɪm/",
-    "vi": "mục tiêu, nhắm tới (trạng từ chỉ cách thức)",
-    "cat": 5
-  },
-  {
-    "w": "aimtion",
-    "ipa": "/eɪm/",
-    "vi": "mục tiêu, nhắm tới (sự/quá trình (danh từ))",
-    "cat": 1
-  },
-  {
-    "w": "aimment",
-    "ipa": "/eɪm/",
-    "vi": "mục tiêu, nhắm tới (sự/kết quả (danh từ))",
-    "cat": 2
-  },
-  {
-    "w": "aimable",
-    "ipa": "/eɪm/",
-    "vi": "mục tiêu, nhắm tới (có thể (tính từ))",
-    "cat": 3
-  },
-  {
-    "w": "aimal",
-    "ipa": "/eɪm/",
-    "vi": "mục tiêu, nhắm tới (thuộc về (tính từ))",
-    "cat": 4
-  },
-  {
-    "w": "aimive",
-    "ipa": "/eɪm/",
-    "vi": "mục tiêu, nhắm tới (có tính chất (tính từ))",
-    "cat": 5
-  },
-  {
-    "w": "aimless",
-    "ipa": "/eɪm/",
-    "vi": "mục tiêu, nhắm tới (không có, thiếu (tính từ))",
-    "cat": 1
-  },
-  {
-    "w": "aimful",
-    "ipa": "/eɪm/",
-    "vi": "mục tiêu, nhắm tới (đầy, nhiều (tính từ))",
-    "cat": 2
-  },
-  {
-    "w": "aimness",
-    "ipa": "/eɪm/",
-    "vi": "mục tiêu, nhắm tới (tính chất, trạng thái)",
-    "cat": 3
-  },
-  {
-    "w": "aimity",
-    "ipa": "/eɪm/",
-    "vi": "mục tiêu, nhắm tới (tính/trạng thái (danh từ))",
-    "cat": 4
-  },
-  {
-    "w": "airs",
-    "ipa": "/eər/",
-    "vi": "không khí, đường hàng không (số nhiều / dạng số ít)",
-    "cat": 5
-  },
-  {
-    "w": "aired",
-    "ipa": "/eər/",
-    "vi": "không khí, đường hàng không (dạng quá khứ / phân từ)",
-    "cat": 1
-  },
-  {
-    "w": "airing",
-    "ipa": "/eər/",
-    "vi": "không khí, đường hàng không (dạng tiếp diễn / danh động từ)",
-    "cat": 2
-  },
-  {
-    "w": "airer",
-    "ipa": "/eər/",
-    "vi": "không khí, đường hàng không (người/vật thực hiện hoặc mức hơn)",
-    "cat": 3
-  },
-  {
-    "w": "airly",
-    "ipa": "/eər/",
-    "vi": "không khí, đường hàng không (trạng từ chỉ cách thức)",
-    "cat": 4
-  },
-  {
-    "w": "airtion",
-    "ipa": "/eər/",
-    "vi": "không khí, đường hàng không (sự/quá trình (danh từ))",
-    "cat": 5
-  },
-  {
-    "w": "airment",
-    "ipa": "/eər/",
-    "vi": "không khí, đường hàng không (sự/kết quả (danh từ))",
-    "cat": 1
-  },
-  {
-    "w": "airable",
-    "ipa": "/eər/",
-    "vi": "không khí, đường hàng không (có thể (tính từ))",
-    "cat": 2
-  },
-  {
-    "w": "airal",
-    "ipa": "/eər/",
-    "vi": "không khí, đường hàng không (thuộc về (tính từ))",
-    "cat": 3
-  },
-  {
-    "w": "airive",
-    "ipa": "/eər/",
-    "vi": "không khí, đường hàng không (có tính chất (tính từ))",
-    "cat": 4
-  },
-  {
-    "w": "airless",
-    "ipa": "/eər/",
-    "vi": "không khí, đường hàng không (không có, thiếu (tính từ))",
-    "cat": 5
-  },
-  {
-    "w": "airful",
-    "ipa": "/eər/",
-    "vi": "không khí, đường hàng không (đầy, nhiều (tính từ))",
-    "cat": 1
-  },
-  {
-    "w": "airness",
-    "ipa": "/eər/",
-    "vi": "không khí, đường hàng không (tính chất, trạng thái)",
-    "cat": 2
-  },
-  {
-    "w": "airity",
-    "ipa": "/eər/",
-    "vi": "không khí, đường hàng không (tính/trạng thái (danh từ))",
-    "cat": 3
-  },
-  {
-    "w": "airports",
-    "ipa": "/ˈeəpɔːrt/",
-    "vi": "sân bay (số nhiều / dạng số ít)",
-    "cat": 4
-  },
-  {
-    "w": "airported",
-    "ipa": "/ˈeəpɔːrt/",
-    "vi": "sân bay (dạng quá khứ / phân từ)",
-    "cat": 5
-  },
-  {
-    "w": "airporting",
-    "ipa": "/ˈeəpɔːrt/",
-    "vi": "sân bay (dạng tiếp diễn / danh động từ)",
-    "cat": 1
-  },
-  {
-    "w": "airporter",
-    "ipa": "/ˈeəpɔːrt/",
-    "vi": "sân bay (người/vật thực hiện hoặc mức hơn)",
-    "cat": 2
-  },
-  {
-    "w": "airportly",
-    "ipa": "/ˈeəpɔːrt/",
-    "vi": "sân bay (trạng từ chỉ cách thức)",
-    "cat": 3
-  },
-  {
-    "w": "airporttion",
-    "ipa": "/ˈeəpɔːrt/",
-    "vi": "sân bay (sự/quá trình (danh từ))",
-    "cat": 4
-  },
-  {
-    "w": "airportment",
-    "ipa": "/ˈeəpɔːrt/",
-    "vi": "sân bay (sự/kết quả (danh từ))",
-    "cat": 5
-  },
-  {
-    "w": "airportable",
-    "ipa": "/ˈeəpɔːrt/",
-    "vi": "sân bay (có thể (tính từ))",
-    "cat": 1
-  },
-  {
-    "w": "airportal",
-    "ipa": "/ˈeəpɔːrt/",
-    "vi": "sân bay (thuộc về (tính từ))",
-    "cat": 2
-  },
-  {
-    "w": "airportive",
-    "ipa": "/ˈeəpɔːrt/",
-    "vi": "sân bay (có tính chất (tính từ))",
-    "cat": 3
-  },
-  {
-    "w": "airportless",
-    "ipa": "/ˈeəpɔːrt/",
-    "vi": "sân bay (không có, thiếu (tính từ))",
-    "cat": 4
-  },
-  {
-    "w": "airportful",
-    "ipa": "/ˈeəpɔːrt/",
-    "vi": "sân bay (đầy, nhiều (tính từ))",
-    "cat": 5
-  },
-  {
-    "w": "airportness",
-    "ipa": "/ˈeəpɔːrt/",
-    "vi": "sân bay (tính chất, trạng thái)",
-    "cat": 1
-  },
-  {
-    "w": "airportity",
-    "ipa": "/ˈeəpɔːrt/",
-    "vi": "sân bay (tính/trạng thái (danh từ))",
-    "cat": 2
-  },
-  {
-    "w": "alarms",
-    "ipa": "/əˈlɑːm/",
-    "vi": "báo động, báo thức (số nhiều / dạng số ít)",
-    "cat": 3
-  },
-  {
-    "w": "alarmed",
-    "ipa": "/əˈlɑːm/",
-    "vi": "báo động, báo thức (dạng quá khứ / phân từ)",
-    "cat": 4
-  },
-  {
-    "w": "alarming",
-    "ipa": "/əˈlɑːm/",
-    "vi": "báo động, báo thức (dạng tiếp diễn / danh động từ)",
-    "cat": 5
-  },
-  {
-    "w": "alarmer",
-    "ipa": "/əˈlɑːm/",
-    "vi": "báo động, báo thức (người/vật thực hiện hoặc mức hơn)",
-    "cat": 1
-  },
-  {
-    "w": "alarmly",
-    "ipa": "/əˈlɑːm/",
-    "vi": "báo động, báo thức (trạng từ chỉ cách thức)",
-    "cat": 2
-  },
-  {
-    "w": "alarmtion",
-    "ipa": "/əˈlɑːm/",
-    "vi": "báo động, báo thức (sự/quá trình (danh từ))",
-    "cat": 3
-  },
-  {
-    "w": "alarmment",
-    "ipa": "/əˈlɑːm/",
-    "vi": "báo động, báo thức (sự/kết quả (danh từ))",
-    "cat": 4
-  },
-  {
-    "w": "alarmable",
-    "ipa": "/əˈlɑːm/",
-    "vi": "báo động, báo thức (có thể (tính từ))",
-    "cat": 5
-  },
-  {
-    "w": "alarmal",
-    "ipa": "/əˈlɑːm/",
-    "vi": "báo động, báo thức (thuộc về (tính từ))",
-    "cat": 1
-  },
-  {
-    "w": "alarmive",
-    "ipa": "/əˈlɑːm/",
-    "vi": "báo động, báo thức (có tính chất (tính từ))",
-    "cat": 2
-  },
-  {
-    "w": "alarmless",
-    "ipa": "/əˈlɑːm/",
-    "vi": "báo động, báo thức (không có, thiếu (tính từ))",
-    "cat": 3
-  },
-  {
-    "w": "alarmful",
-    "ipa": "/əˈlɑːm/",
-    "vi": "báo động, báo thức (đầy, nhiều (tính từ))",
-    "cat": 4
-  },
-  {
-    "w": "alarmness",
-    "ipa": "/əˈlɑːm/",
-    "vi": "báo động, báo thức (tính chất, trạng thái)",
-    "cat": 5
-  },
-  {
-    "w": "alarmity",
-    "ipa": "/əˈlɑːm/",
-    "vi": "báo động, báo thức (tính/trạng thái (danh từ))",
-    "cat": 1
-  },
-  {
-    "w": "albums",
-    "ipa": "/ˈælbəm/",
-    "vi": "album ảnh/nhạc (số nhiều / dạng số ít)",
-    "cat": 2
-  },
-  {
-    "w": "albumed",
-    "ipa": "/ˈælbəm/",
-    "vi": "album ảnh/nhạc (dạng quá khứ / phân từ)",
-    "cat": 3
-  },
-  {
-    "w": "albuming",
-    "ipa": "/ˈælbəm/",
-    "vi": "album ảnh/nhạc (dạng tiếp diễn / danh động từ)",
-    "cat": 4
-  },
-  {
-    "w": "albumer",
-    "ipa": "/ˈælbəm/",
-    "vi": "album ảnh/nhạc (người/vật thực hiện hoặc mức hơn)",
-    "cat": 5
-  },
-  {
-    "w": "albumly",
-    "ipa": "/ˈælbəm/",
-    "vi": "album ảnh/nhạc (trạng từ chỉ cách thức)",
-    "cat": 1
-  },
-  {
-    "w": "albumtion",
-    "ipa": "/ˈælbəm/",
-    "vi": "album ảnh/nhạc (sự/quá trình (danh từ))",
-    "cat": 2
-  },
-  {
-    "w": "albumment",
-    "ipa": "/ˈælbəm/",
-    "vi": "album ảnh/nhạc (sự/kết quả (danh từ))",
-    "cat": 3
-  },
-  {
-    "w": "albumable",
-    "ipa": "/ˈælbəm/",
-    "vi": "album ảnh/nhạc (có thể (tính từ))",
-    "cat": 4
-  },
-  {
-    "w": "albumal",
-    "ipa": "/ˈælbəm/",
-    "vi": "album ảnh/nhạc (thuộc về (tính từ))",
-    "cat": 5
-  },
-  {
-    "w": "albumive",
-    "ipa": "/ˈælbəm/",
-    "vi": "album ảnh/nhạc (có tính chất (tính từ))",
-    "cat": 1
-  },
-  {
-    "w": "albumless",
-    "ipa": "/ˈælbəm/",
-    "vi": "album ảnh/nhạc (không có, thiếu (tính từ))",
-    "cat": 2
-  },
-  {
-    "w": "albumful",
-    "ipa": "/ˈælbəm/",
-    "vi": "album ảnh/nhạc (đầy, nhiều (tính từ))",
-    "cat": 3
-  },
-  {
-    "w": "albumness",
-    "ipa": "/ˈælbəm/",
-    "vi": "album ảnh/nhạc (tính chất, trạng thái)",
-    "cat": 4
-  },
-  {
-    "w": "albumity",
-    "ipa": "/ˈælbəm/",
-    "vi": "album ảnh/nhạc (tính/trạng thái (danh từ))",
-    "cat": 5
-  },
-  {
-    "w": "alcohols",
-    "ipa": "/ˈælkəhɒl/",
-    "vi": "đồ uống có cồn (số nhiều / dạng số ít)",
-    "cat": 1
-  },
-  {
-    "w": "alcoholed",
-    "ipa": "/ˈælkəhɒl/",
-    "vi": "đồ uống có cồn (dạng quá khứ / phân từ)",
-    "cat": 2
-  },
-  {
-    "w": "alcoholing",
-    "ipa": "/ˈælkəhɒl/",
-    "vi": "đồ uống có cồn (dạng tiếp diễn / danh động từ)",
-    "cat": 3
-  },
-  {
-    "w": "alcoholer",
-    "ipa": "/ˈælkəhɒl/",
-    "vi": "đồ uống có cồn (người/vật thực hiện hoặc mức hơn)",
-    "cat": 4
-  },
-  {
-    "w": "alcoholly",
-    "ipa": "/ˈælkəhɒl/",
-    "vi": "đồ uống có cồn (trạng từ chỉ cách thức)",
-    "cat": 5
-  },
-  {
-    "w": "alcoholtion",
-    "ipa": "/ˈælkəhɒl/",
-    "vi": "đồ uống có cồn (sự/quá trình (danh từ))",
-    "cat": 1
-  },
-  {
-    "w": "alcoholment",
-    "ipa": "/ˈælkəhɒl/",
-    "vi": "đồ uống có cồn (sự/kết quả (danh từ))",
-    "cat": 2
-  },
-  {
-    "w": "alcoholable",
-    "ipa": "/ˈælkəhɒl/",
-    "vi": "đồ uống có cồn (có thể (tính từ))",
-    "cat": 3
-  },
-  {
-    "w": "alcoholal",
-    "ipa": "/ˈælkəhɒl/",
-    "vi": "đồ uống có cồn (thuộc về (tính từ))",
-    "cat": 4
-  },
-  {
-    "w": "alcoholive",
-    "ipa": "/ˈælkəhɒl/",
-    "vi": "đồ uống có cồn (có tính chất (tính từ))",
-    "cat": 5
-  },
-  {
-    "w": "alcoholless",
-    "ipa": "/ˈælkəhɒl/",
-    "vi": "đồ uống có cồn (không có, thiếu (tính từ))",
-    "cat": 1
-  },
-  {
-    "w": "alcoholful",
-    "ipa": "/ˈælkəhɒl/",
-    "vi": "đồ uống có cồn (đầy, nhiều (tính từ))",
-    "cat": 2
-  },
-  {
-    "w": "alcoholness",
-    "ipa": "/ˈælkəhɒl/",
-    "vi": "đồ uống có cồn (tính chất, trạng thái)",
-    "cat": 3
-  },
-  {
-    "w": "alcoholity",
-    "ipa": "/ˈælkəhɒl/",
-    "vi": "đồ uống có cồn (tính/trạng thái (danh từ))",
-    "cat": 4
-  },
-  {
-    "w": "alerts",
-    "ipa": "/əˈlɜːt/",
-    "vi": "cảnh giác, cảnh báo (số nhiều / dạng số ít)",
-    "cat": 5
-  },
-  {
-    "w": "alerted",
-    "ipa": "/əˈlɜːt/",
-    "vi": "cảnh giác, cảnh báo (dạng quá khứ / phân từ)",
-    "cat": 1
-  },
-  {
-    "w": "alerting",
-    "ipa": "/əˈlɜːt/",
-    "vi": "cảnh giác, cảnh báo (dạng tiếp diễn / danh động từ)",
-    "cat": 2
-  },
-  {
-    "w": "alerter",
-    "ipa": "/əˈlɜːt/",
-    "vi": "cảnh giác, cảnh báo (người/vật thực hiện hoặc mức hơn)",
-    "cat": 3
-  },
-  {
-    "w": "alertly",
-    "ipa": "/əˈlɜːt/",
-    "vi": "cảnh giác, cảnh báo (trạng từ chỉ cách thức)",
-    "cat": 4
-  },
-  {
-    "w": "alerttion",
-    "ipa": "/əˈlɜːt/",
-    "vi": "cảnh giác, cảnh báo (sự/quá trình (danh từ))",
-    "cat": 5
-  },
-  {
-    "w": "alertment",
-    "ipa": "/əˈlɜːt/",
-    "vi": "cảnh giác, cảnh báo (sự/kết quả (danh từ))",
-    "cat": 1
-  },
-  {
-    "w": "alertable",
-    "ipa": "/əˈlɜːt/",
-    "vi": "cảnh giác, cảnh báo (có thể (tính từ))",
-    "cat": 2
-  },
-  {
-    "w": "alertal",
-    "ipa": "/əˈlɜːt/",
-    "vi": "cảnh giác, cảnh báo (thuộc về (tính từ))",
-    "cat": 3
-  },
-  {
-    "w": "alertive",
-    "ipa": "/əˈlɜːt/",
-    "vi": "cảnh giác, cảnh báo (có tính chất (tính từ))",
-    "cat": 4
-  },
-  {
-    "w": "alertless",
-    "ipa": "/əˈlɜːt/",
-    "vi": "cảnh giác, cảnh báo (không có, thiếu (tính từ))",
-    "cat": 5
-  },
-  {
-    "w": "alertful",
-    "ipa": "/əˈlɜːt/",
-    "vi": "cảnh giác, cảnh báo (đầy, nhiều (tính từ))",
-    "cat": 1
-  },
-  {
-    "w": "alertness",
-    "ipa": "/əˈlɜːt/",
-    "vi": "cảnh giác, cảnh báo (tính chất, trạng thái)",
-    "cat": 2
-  },
-  {
-    "w": "alertity",
-    "ipa": "/əˈlɜːt/",
-    "vi": "cảnh giác, cảnh báo (tính/trạng thái (danh từ))",
-    "cat": 3
-  },
-  {
-    "w": "algorithms",
-    "ipa": "/ˈælɡərɪðəm/",
-    "vi": "thuật toán (số nhiều / dạng số ít)",
-    "cat": 4
-  },
-  {
-    "w": "algorithmed",
-    "ipa": "/ˈælɡərɪðəm/",
-    "vi": "thuật toán (dạng quá khứ / phân từ)",
-    "cat": 5
-  },
-  {
-    "w": "algorithming",
-    "ipa": "/ˈælɡərɪðəm/",
-    "vi": "thuật toán (dạng tiếp diễn / danh động từ)",
-    "cat": 1
-  },
-  {
-    "w": "algorithmer",
-    "ipa": "/ˈælɡərɪðəm/",
-    "vi": "thuật toán (người/vật thực hiện hoặc mức hơn)",
-    "cat": 2
-  },
-  {
-    "w": "algorithmly",
-    "ipa": "/ˈælɡərɪðəm/",
-    "vi": "thuật toán (trạng từ chỉ cách thức)",
-    "cat": 3
-  },
-  {
-    "w": "algorithmtion",
-    "ipa": "/ˈælɡərɪðəm/",
-    "vi": "thuật toán (sự/quá trình (danh từ))",
-    "cat": 4
-  },
-  {
-    "w": "algorithmment",
-    "ipa": "/ˈælɡərɪðəm/",
-    "vi": "thuật toán (sự/kết quả (danh từ))",
-    "cat": 5
-  },
-  {
-    "w": "algorithmable",
-    "ipa": "/ˈælɡərɪðəm/",
-    "vi": "thuật toán (có thể (tính từ))",
-    "cat": 1
-  },
-  {
-    "w": "algorithmal",
-    "ipa": "/ˈælɡərɪðəm/",
-    "vi": "thuật toán (thuộc về (tính từ))",
-    "cat": 2
-  },
-  {
-    "w": "algorithmive",
-    "ipa": "/ˈælɡərɪðəm/",
-    "vi": "thuật toán (có tính chất (tính từ))",
-    "cat": 3
-  },
-  {
-    "w": "algorithmless",
-    "ipa": "/ˈælɡərɪðəm/",
-    "vi": "thuật toán (không có, thiếu (tính từ))",
-    "cat": 4
-  },
-  {
-    "w": "algorithmful",
-    "ipa": "/ˈælɡərɪðəm/",
-    "vi": "thuật toán (đầy, nhiều (tính từ))",
-    "cat": 5
-  },
-  {
-    "w": "algorithmness",
-    "ipa": "/ˈælɡərɪðəm/",
-    "vi": "thuật toán (tính chất, trạng thái)",
-    "cat": 1
-  },
-  {
-    "w": "algorithmity",
-    "ipa": "/ˈælɡərɪðəm/",
-    "vi": "thuật toán (tính/trạng thái (danh từ))",
-    "cat": 2
-  },
-  {
-    "w": "aligns",
-    "ipa": "/əˈlaɪn/",
-    "vi": "căn chỉnh, liên kết (số nhiều / dạng số ít)",
-    "cat": 3
-  },
-  {
-    "w": "aligned",
-    "ipa": "/əˈlaɪn/",
-    "vi": "căn chỉnh, liên kết (dạng quá khứ / phân từ)",
-    "cat": 4
-  },
-  {
-    "w": "aligning",
-    "ipa": "/əˈlaɪn/",
-    "vi": "căn chỉnh, liên kết (dạng tiếp diễn / danh động từ)",
-    "cat": 5
-  },
-  {
-    "w": "aligner",
-    "ipa": "/əˈlaɪn/",
-    "vi": "căn chỉnh, liên kết (người/vật thực hiện hoặc mức hơn)",
-    "cat": 1
-  },
-  {
-    "w": "alignly",
-    "ipa": "/əˈlaɪn/",
-    "vi": "căn chỉnh, liên kết (trạng từ chỉ cách thức)",
-    "cat": 2
-  },
-  {
-    "w": "aligntion",
-    "ipa": "/əˈlaɪn/",
-    "vi": "căn chỉnh, liên kết (sự/quá trình (danh từ))",
-    "cat": 3
-  },
-  {
-    "w": "alignment",
-    "ipa": "/əˈlaɪn/",
-    "vi": "căn chỉnh, liên kết (sự/kết quả (danh từ))",
-    "cat": 4
-  },
-  {
-    "w": "alignable",
-    "ipa": "/əˈlaɪn/",
-    "vi": "căn chỉnh, liên kết (có thể (tính từ))",
-    "cat": 5
-  },
-  {
-    "w": "alignal",
-    "ipa": "/əˈlaɪn/",
-    "vi": "căn chỉnh, liên kết (thuộc về (tính từ))",
-    "cat": 1
-  },
-  {
-    "w": "alignive",
-    "ipa": "/əˈlaɪn/",
-    "vi": "căn chỉnh, liên kết (có tính chất (tính từ))",
-    "cat": 2
-  },
-  {
-    "w": "alignless",
-    "ipa": "/əˈlaɪn/",
-    "vi": "căn chỉnh, liên kết (không có, thiếu (tính từ))",
-    "cat": 3
-  },
-  {
-    "w": "alignful",
-    "ipa": "/əˈlaɪn/",
-    "vi": "căn chỉnh, liên kết (đầy, nhiều (tính từ))",
-    "cat": 4
-  },
-  {
-    "w": "alignness",
-    "ipa": "/əˈlaɪn/",
-    "vi": "căn chỉnh, liên kết (tính chất, trạng thái)",
-    "cat": 5
-  },
-  {
-    "w": "alignity",
-    "ipa": "/əˈlaɪn/",
-    "vi": "căn chỉnh, liên kết (tính/trạng thái (danh từ))",
-    "cat": 1
-  },
-  {
-    "w": "alives",
-    "ipa": "/əˈlaɪv/",
-    "vi": "còn sống, sinh động (số nhiều / dạng số ít)",
-    "cat": 2
-  },
-  {
-    "w": "alived",
-    "ipa": "/əˈlaɪv/",
-    "vi": "còn sống, sinh động (dạng quá khứ / phân từ)",
-    "cat": 3
-  },
-  {
-    "w": "aliving",
-    "ipa": "/əˈlaɪv/",
-    "vi": "còn sống, sinh động (dạng tiếp diễn / danh động từ)",
-    "cat": 4
-  },
-  {
-    "w": "aliveer",
-    "ipa": "/əˈlaɪv/",
-    "vi": "còn sống, sinh động (người/vật thực hiện hoặc mức hơn)",
-    "cat": 5
-  },
-  {
-    "w": "alively",
-    "ipa": "/əˈlaɪv/",
-    "vi": "còn sống, sinh động (trạng từ chỉ cách thức)",
-    "cat": 1
-  },
-  {
-    "w": "alivetion",
-    "ipa": "/əˈlaɪv/",
-    "vi": "còn sống, sinh động (sự/quá trình (danh từ))",
-    "cat": 2
-  },
-  {
-    "w": "alivement",
-    "ipa": "/əˈlaɪv/",
-    "vi": "còn sống, sinh động (sự/kết quả (danh từ))",
-    "cat": 3
-  },
-  {
-    "w": "alivable",
-    "ipa": "/əˈlaɪv/",
-    "vi": "còn sống, sinh động (có thể (tính từ))",
-    "cat": 4
-  },
-  {
-    "w": "aliveal",
-    "ipa": "/əˈlaɪv/",
-    "vi": "còn sống, sinh động (thuộc về (tính từ))",
-    "cat": 5
-  },
-  {
-    "w": "alivive",
-    "ipa": "/əˈlaɪv/",
-    "vi": "còn sống, sinh động (có tính chất (tính từ))",
-    "cat": 1
-  },
-  {
-    "w": "aliveless",
-    "ipa": "/əˈlaɪv/",
-    "vi": "còn sống, sinh động (không có, thiếu (tính từ))",
-    "cat": 2
-  },
-  {
-    "w": "aliveful",
-    "ipa": "/əˈlaɪv/",
-    "vi": "còn sống, sinh động (đầy, nhiều (tính từ))",
-    "cat": 3
-  },
-  {
-    "w": "aliveness",
-    "ipa": "/əˈlaɪv/",
-    "vi": "còn sống, sinh động (tính chất, trạng thái)",
-    "cat": 4
-  },
-  {
-    "w": "aliveity",
-    "ipa": "/əˈlaɪv/",
-    "vi": "còn sống, sinh động (tính/trạng thái (danh từ))",
-    "cat": 5
-  },
-  {
-    "w": "alls",
-    "ipa": "/ɔːl/",
-    "vi": "tất cả, toàn bộ (số nhiều / dạng số ít)",
-    "cat": 1
-  },
-  {
-    "w": "alled",
-    "ipa": "/ɔːl/",
-    "vi": "tất cả, toàn bộ (dạng quá khứ / phân từ)",
-    "cat": 2
-  },
-  {
-    "w": "alling",
-    "ipa": "/ɔːl/",
-    "vi": "tất cả, toàn bộ (dạng tiếp diễn / danh động từ)",
-    "cat": 3
-  },
-  {
-    "w": "aller",
-    "ipa": "/ɔːl/",
-    "vi": "tất cả, toàn bộ (người/vật thực hiện hoặc mức hơn)",
-    "cat": 4
-  },
-  {
-    "w": "allly",
-    "ipa": "/ɔːl/",
-    "vi": "tất cả, toàn bộ (trạng từ chỉ cách thức)",
-    "cat": 5
-  },
-  {
-    "w": "alltion",
-    "ipa": "/ɔːl/",
-    "vi": "tất cả, toàn bộ (sự/quá trình (danh từ))",
-    "cat": 1
-  },
-  {
-    "w": "allment",
-    "ipa": "/ɔːl/",
-    "vi": "tất cả, toàn bộ (sự/kết quả (danh từ))",
-    "cat": 2
-  },
-  {
-    "w": "allable",
-    "ipa": "/ɔːl/",
-    "vi": "tất cả, toàn bộ (có thể (tính từ))",
-    "cat": 3
-  },
-  {
-    "w": "allal",
-    "ipa": "/ɔːl/",
-    "vi": "tất cả, toàn bộ (thuộc về (tính từ))",
-    "cat": 4
-  },
-  {
-    "w": "allive",
-    "ipa": "/ɔːl/",
-    "vi": "tất cả, toàn bộ (có tính chất (tính từ))",
-    "cat": 5
-  },
-  {
-    "w": "allless",
-    "ipa": "/ɔːl/",
-    "vi": "tất cả, toàn bộ (không có, thiếu (tính từ))",
-    "cat": 1
-  },
-  {
-    "w": "allful",
-    "ipa": "/ɔːl/",
-    "vi": "tất cả, toàn bộ (đầy, nhiều (tính từ))",
-    "cat": 2
-  },
-  {
-    "w": "allness",
-    "ipa": "/ɔːl/",
-    "vi": "tất cả, toàn bộ (tính chất, trạng thái)",
-    "cat": 3
-  },
-  {
-    "w": "allity",
-    "ipa": "/ɔːl/",
-    "vi": "tất cả, toàn bộ (tính/trạng thái (danh từ))",
-    "cat": 4
-  },
-  {
-    "w": "allows",
-    "ipa": "/əˈlaʊ/",
-    "vi": "cho phép (số nhiều / dạng số ít)",
-    "cat": 5
-  },
-  {
-    "w": "allowed",
-    "ipa": "/əˈlaʊ/",
-    "vi": "cho phép (dạng quá khứ / phân từ)",
-    "cat": 1
-  },
-  {
-    "w": "allowing",
-    "ipa": "/əˈlaʊ/",
-    "vi": "cho phép (dạng tiếp diễn / danh động từ)",
-    "cat": 2
-  },
-  {
-    "w": "allower",
-    "ipa": "/əˈlaʊ/",
-    "vi": "cho phép (người/vật thực hiện hoặc mức hơn)",
-    "cat": 3
-  },
-  {
-    "w": "allowly",
-    "ipa": "/əˈlaʊ/",
-    "vi": "cho phép (trạng từ chỉ cách thức)",
-    "cat": 4
-  },
-  {
-    "w": "allowtion",
-    "ipa": "/əˈlaʊ/",
-    "vi": "cho phép (sự/quá trình (danh từ))",
-    "cat": 5
-  },
-  {
-    "w": "allowment",
-    "ipa": "/əˈlaʊ/",
-    "vi": "cho phép (sự/kết quả (danh từ))",
-    "cat": 1
-  },
-  {
-    "w": "allowable",
-    "ipa": "/əˈlaʊ/",
-    "vi": "cho phép (có thể (tính từ))",
-    "cat": 2
-  },
-  {
-    "w": "allowal",
-    "ipa": "/əˈlaʊ/",
-    "vi": "cho phép (thuộc về (tính từ))",
-    "cat": 3
-  },
-  {
-    "w": "allowive",
-    "ipa": "/əˈlaʊ/",
-    "vi": "cho phép (có tính chất (tính từ))",
-    "cat": 4
-  },
-  {
-    "w": "allowless",
-    "ipa": "/əˈlaʊ/",
-    "vi": "cho phép (không có, thiếu (tính từ))",
-    "cat": 5
-  },
-  {
-    "w": "allowful",
-    "ipa": "/əˈlaʊ/",
-    "vi": "cho phép (đầy, nhiều (tính từ))",
-    "cat": 1
-  },
-  {
-    "w": "allowness",
-    "ipa": "/əˈlaʊ/",
-    "vi": "cho phép (tính chất, trạng thái)",
-    "cat": 2
-  },
-  {
-    "w": "allowity",
-    "ipa": "/əˈlaʊ/",
-    "vi": "cho phép (tính/trạng thái (danh từ))",
-    "cat": 3
-  },
-  {
-    "w": "almosts",
-    "ipa": "/ˈɔːlməʊst/",
-    "vi": "hầu như, gần như (số nhiều / dạng số ít)",
-    "cat": 4
-  },
-  {
-    "w": "almosted",
-    "ipa": "/ˈɔːlməʊst/",
-    "vi": "hầu như, gần như (dạng quá khứ / phân từ)",
-    "cat": 5
-  },
-  {
-    "w": "almosting",
-    "ipa": "/ˈɔːlməʊst/",
-    "vi": "hầu như, gần như (dạng tiếp diễn / danh động từ)",
-    "cat": 1
-  },
-  {
-    "w": "almoster",
-    "ipa": "/ˈɔːlməʊst/",
-    "vi": "hầu như, gần như (người/vật thực hiện hoặc mức hơn)",
-    "cat": 2
-  },
-  {
-    "w": "almostly",
-    "ipa": "/ˈɔːlməʊst/",
-    "vi": "hầu như, gần như (trạng từ chỉ cách thức)",
-    "cat": 3
-  },
-  {
-    "w": "almosttion",
-    "ipa": "/ˈɔːlməʊst/",
-    "vi": "hầu như, gần như (sự/quá trình (danh từ))",
-    "cat": 4
-  },
-  {
-    "w": "almostment",
-    "ipa": "/ˈɔːlməʊst/",
-    "vi": "hầu như, gần như (sự/kết quả (danh từ))",
-    "cat": 5
-  },
-  {
-    "w": "almostable",
-    "ipa": "/ˈɔːlməʊst/",
-    "vi": "hầu như, gần như (có thể (tính từ))",
-    "cat": 1
-  },
-  {
-    "w": "almostal",
-    "ipa": "/ˈɔːlməʊst/",
-    "vi": "hầu như, gần như (thuộc về (tính từ))",
-    "cat": 2
-  },
-  {
-    "w": "almostive",
-    "ipa": "/ˈɔːlməʊst/",
-    "vi": "hầu như, gần như (có tính chất (tính từ))",
-    "cat": 3
-  },
-  {
-    "w": "almostless",
-    "ipa": "/ˈɔːlməʊst/",
-    "vi": "hầu như, gần như (không có, thiếu (tính từ))",
-    "cat": 4
-  },
-  {
-    "w": "almostful",
-    "ipa": "/ˈɔːlməʊst/",
-    "vi": "hầu như, gần như (đầy, nhiều (tính từ))",
-    "cat": 5
-  },
-  {
-    "w": "almostness",
-    "ipa": "/ˈɔːlməʊst/",
-    "vi": "hầu như, gần như (tính chất, trạng thái)",
-    "cat": 1
-  },
-  {
-    "w": "almostity",
-    "ipa": "/ˈɔːlməʊst/",
-    "vi": "hầu như, gần như (tính/trạng thái (danh từ))",
-    "cat": 2
-  },
-  {
-    "w": "alones",
-    "ipa": "/əˈləʊn/",
-    "vi": "một mình, cô độc (số nhiều / dạng số ít)",
-    "cat": 3
-  },
-  {
-    "w": "aloned",
-    "ipa": "/əˈləʊn/",
-    "vi": "một mình, cô độc (dạng quá khứ / phân từ)",
-    "cat": 4
-  },
-  {
-    "w": "aloning",
-    "ipa": "/əˈləʊn/",
-    "vi": "một mình, cô độc (dạng tiếp diễn / danh động từ)",
-    "cat": 5
-  },
-  {
-    "w": "aloneer",
-    "ipa": "/əˈləʊn/",
-    "vi": "một mình, cô độc (người/vật thực hiện hoặc mức hơn)",
-    "cat": 1
-  },
-  {
-    "w": "alonely",
-    "ipa": "/əˈləʊn/",
-    "vi": "một mình, cô độc (trạng từ chỉ cách thức)",
-    "cat": 2
-  },
-  {
-    "w": "alonetion",
-    "ipa": "/əˈləʊn/",
-    "vi": "một mình, cô độc (sự/quá trình (danh từ))",
-    "cat": 3
-  },
-  {
-    "w": "alonement",
-    "ipa": "/əˈləʊn/",
-    "vi": "một mình, cô độc (sự/kết quả (danh từ))",
-    "cat": 4
-  },
-  {
-    "w": "alonable",
-    "ipa": "/əˈləʊn/",
-    "vi": "một mình, cô độc (có thể (tính từ))",
-    "cat": 5
-  },
-  {
-    "w": "aloneal",
-    "ipa": "/əˈləʊn/",
-    "vi": "một mình, cô độc (thuộc về (tính từ))",
-    "cat": 1
-  },
-  {
-    "w": "alonive",
-    "ipa": "/əˈləʊn/",
-    "vi": "một mình, cô độc (có tính chất (tính từ))",
-    "cat": 2
-  },
-  {
-    "w": "aloneless",
-    "ipa": "/əˈləʊn/",
-    "vi": "một mình, cô độc (không có, thiếu (tính từ))",
-    "cat": 3
-  },
-  {
-    "w": "aloneful",
-    "ipa": "/əˈləʊn/",
-    "vi": "một mình, cô độc (đầy, nhiều (tính từ))",
-    "cat": 4
-  },
-  {
-    "w": "aloneness",
-    "ipa": "/əˈləʊn/",
-    "vi": "một mình, cô độc (tính chất, trạng thái)",
-    "cat": 5
-  },
-  {
-    "w": "aloneity",
-    "ipa": "/əˈləʊn/",
-    "vi": "một mình, cô độc (tính/trạng thái (danh từ))",
-    "cat": 1
-  },
-  {
-    "w": "alongs",
-    "ipa": "/əˈlɒŋ/",
-    "vi": "dọc theo, cùng với (số nhiều / dạng số ít)",
-    "cat": 2
-  },
-  {
-    "w": "alonged",
-    "ipa": "/əˈlɒŋ/",
-    "vi": "dọc theo, cùng với (dạng quá khứ / phân từ)",
-    "cat": 3
-  },
-  {
-    "w": "alonging",
-    "ipa": "/əˈlɒŋ/",
-    "vi": "dọc theo, cùng với (dạng tiếp diễn / danh động từ)",
-    "cat": 4
-  },
-  {
-    "w": "alonger",
-    "ipa": "/əˈlɒŋ/",
-    "vi": "dọc theo, cùng với (người/vật thực hiện hoặc mức hơn)",
-    "cat": 5
-  },
-  {
-    "w": "alongly",
-    "ipa": "/əˈlɒŋ/",
-    "vi": "dọc theo, cùng với (trạng từ chỉ cách thức)",
-    "cat": 1
-  },
-  {
-    "w": "alongtion",
-    "ipa": "/əˈlɒŋ/",
-    "vi": "dọc theo, cùng với (sự/quá trình (danh từ))",
-    "cat": 2
-  },
-  {
-    "w": "alongment",
-    "ipa": "/əˈlɒŋ/",
-    "vi": "dọc theo, cùng với (sự/kết quả (danh từ))",
-    "cat": 3
-  },
-  {
-    "w": "alongable",
-    "ipa": "/əˈlɒŋ/",
-    "vi": "dọc theo, cùng với (có thể (tính từ))",
-    "cat": 4
-  },
-  {
-    "w": "alongal",
-    "ipa": "/əˈlɒŋ/",
-    "vi": "dọc theo, cùng với (thuộc về (tính từ))",
-    "cat": 5
-  },
-  {
-    "w": "alongive",
-    "ipa": "/əˈlɒŋ/",
-    "vi": "dọc theo, cùng với (có tính chất (tính từ))",
-    "cat": 1
-  },
-  {
-    "w": "alongless",
-    "ipa": "/əˈlɒŋ/",
-    "vi": "dọc theo, cùng với (không có, thiếu (tính từ))",
-    "cat": 2
-  },
-  {
-    "w": "alongful",
-    "ipa": "/əˈlɒŋ/",
-    "vi": "dọc theo, cùng với (đầy, nhiều (tính từ))",
-    "cat": 3
-  },
-  {
-    "w": "alongness",
-    "ipa": "/əˈlɒŋ/",
-    "vi": "dọc theo, cùng với (tính chất, trạng thái)",
-    "cat": 4
-  },
-  {
-    "w": "alongity",
-    "ipa": "/əˈlɒŋ/",
-    "vi": "dọc theo, cùng với (tính/trạng thái (danh từ))",
-    "cat": 5
-  },
-  {
-    "w": "alreadis",
-    "ipa": "/ɔːlˈredi/",
-    "vi": "đã, rồi (số nhiều / dạng số ít)",
-    "cat": 1
-  },
-  {
-    "w": "alreadied",
-    "ipa": "/ɔːlˈredi/",
-    "vi": "đã, rồi (dạng quá khứ / phân từ)",
-    "cat": 2
-  },
-  {
-    "w": "alreadying",
-    "ipa": "/ɔːlˈredi/",
-    "vi": "đã, rồi (dạng tiếp diễn / danh động từ)",
-    "cat": 3
-  },
-  {
-    "w": "alreadier",
-    "ipa": "/ɔːlˈredi/",
-    "vi": "đã, rồi (người/vật thực hiện hoặc mức hơn)",
-    "cat": 4
-  },
-  {
-    "w": "alreadily",
-    "ipa": "/ɔːlˈredi/",
-    "vi": "đã, rồi (trạng từ chỉ cách thức)",
-    "cat": 5
-  },
-  {
-    "w": "alreadytion",
-    "ipa": "/ɔːlˈredi/",
-    "vi": "đã, rồi (sự/quá trình (danh từ))",
-    "cat": 1
-  },
-  {
-    "w": "alreadyment",
-    "ipa": "/ɔːlˈredi/",
-    "vi": "đã, rồi (sự/kết quả (danh từ))",
-    "cat": 2
-  },
-  {
-    "w": "alreadyable",
-    "ipa": "/ɔːlˈredi/",
-    "vi": "đã, rồi (có thể (tính từ))",
-    "cat": 3
-  },
-  {
-    "w": "alreadyal",
-    "ipa": "/ɔːlˈredi/",
-    "vi": "đã, rồi (thuộc về (tính từ))",
-    "cat": 4
-  },
-  {
-    "w": "alreadyive",
-    "ipa": "/ɔːlˈredi/",
-    "vi": "đã, rồi (có tính chất (tính từ))",
-    "cat": 5
-  },
-  {
-    "w": "alreadyless",
-    "ipa": "/ɔːlˈredi/",
-    "vi": "đã, rồi (không có, thiếu (tính từ))",
-    "cat": 1
-  },
-  {
-    "w": "alreadyful",
-    "ipa": "/ɔːlˈredi/",
-    "vi": "đã, rồi (đầy, nhiều (tính từ))",
-    "cat": 2
-  },
-  {
-    "w": "alreadiness",
-    "ipa": "/ɔːlˈredi/",
-    "vi": "đã, rồi (tính chất, trạng thái)",
-    "cat": 3
-  },
-  {
-    "w": "alreadyity",
-    "ipa": "/ɔːlˈredi/",
-    "vi": "đã, rồi (tính/trạng thái (danh từ))",
-    "cat": 4
-  },
-  {
-    "w": "alsos",
-    "ipa": "/ˈɔːlsəʊ/",
-    "vi": "cũng, ngoài ra (số nhiều / dạng số ít)",
-    "cat": 5
-  },
-  {
-    "w": "alsoed",
-    "ipa": "/ˈɔːlsəʊ/",
-    "vi": "cũng, ngoài ra (dạng quá khứ / phân từ)",
-    "cat": 1
-  },
-  {
-    "w": "alsoing",
-    "ipa": "/ˈɔːlsəʊ/",
-    "vi": "cũng, ngoài ra (dạng tiếp diễn / danh động từ)",
-    "cat": 2
-  },
-  {
-    "w": "alsoer",
-    "ipa": "/ˈɔːlsəʊ/",
-    "vi": "cũng, ngoài ra (người/vật thực hiện hoặc mức hơn)",
-    "cat": 3
-  },
-  {
-    "w": "alsoly",
-    "ipa": "/ˈɔːlsəʊ/",
-    "vi": "cũng, ngoài ra (trạng từ chỉ cách thức)",
-    "cat": 4
-  },
-  {
-    "w": "alsotion",
-    "ipa": "/ˈɔːlsəʊ/",
-    "vi": "cũng, ngoài ra (sự/quá trình (danh từ))",
-    "cat": 5
-  },
-  {
-    "w": "alsoment",
-    "ipa": "/ˈɔːlsəʊ/",
-    "vi": "cũng, ngoài ra (sự/kết quả (danh từ))",
-    "cat": 1
-  },
-  {
-    "w": "alsoable",
-    "ipa": "/ˈɔːlsəʊ/",
-    "vi": "cũng, ngoài ra (có thể (tính từ))",
-    "cat": 2
-  },
-  {
-    "w": "alsoal",
-    "ipa": "/ˈɔːlsəʊ/",
-    "vi": "cũng, ngoài ra (thuộc về (tính từ))",
-    "cat": 3
-  },
-  {
-    "w": "alsoive",
-    "ipa": "/ˈɔːlsəʊ/",
-    "vi": "cũng, ngoài ra (có tính chất (tính từ))",
-    "cat": 4
-  },
-  {
-    "w": "alsoless",
-    "ipa": "/ˈɔːlsəʊ/",
-    "vi": "cũng, ngoài ra (không có, thiếu (tính từ))",
-    "cat": 5
-  },
-  {
-    "w": "alsoful",
-    "ipa": "/ˈɔːlsəʊ/",
-    "vi": "cũng, ngoài ra (đầy, nhiều (tính từ))",
-    "cat": 1
-  },
-  {
-    "w": "alsoness",
-    "ipa": "/ˈɔːlsəʊ/",
-    "vi": "cũng, ngoài ra (tính chất, trạng thái)",
-    "cat": 2
-  },
-  {
-    "w": "alsoity",
-    "ipa": "/ˈɔːlsəʊ/",
-    "vi": "cũng, ngoài ra (tính/trạng thái (danh từ))",
-    "cat": 3
-  },
-  {
-    "w": "alters",
-    "ipa": "/ˈɔːltər/",
-    "vi": "thay đổi, biến đổi (số nhiều / dạng số ít)",
-    "cat": 4
-  },
-  {
-    "w": "altered",
-    "ipa": "/ˈɔːltər/",
-    "vi": "thay đổi, biến đổi (dạng quá khứ / phân từ)",
-    "cat": 5
-  },
-  {
-    "w": "altering",
-    "ipa": "/ˈɔːltər/",
-    "vi": "thay đổi, biến đổi (dạng tiếp diễn / danh động từ)",
-    "cat": 1
-  },
-  {
-    "w": "alterer",
-    "ipa": "/ˈɔːltər/",
-    "vi": "thay đổi, biến đổi (người/vật thực hiện hoặc mức hơn)",
-    "cat": 2
-  },
-  {
-    "w": "alterly",
-    "ipa": "/ˈɔːltər/",
-    "vi": "thay đổi, biến đổi (trạng từ chỉ cách thức)",
-    "cat": 3
-  },
-  {
-    "w": "altertion",
-    "ipa": "/ˈɔːltər/",
-    "vi": "thay đổi, biến đổi (sự/quá trình (danh từ))",
-    "cat": 4
-  },
-  {
-    "w": "alterment",
-    "ipa": "/ˈɔːltər/",
-    "vi": "thay đổi, biến đổi (sự/kết quả (danh từ))",
-    "cat": 5
-  },
-  {
-    "w": "alterable",
-    "ipa": "/ˈɔːltər/",
-    "vi": "thay đổi, biến đổi (có thể (tính từ))",
-    "cat": 1
-  },
-  {
-    "w": "alteral",
-    "ipa": "/ˈɔːltər/",
-    "vi": "thay đổi, biến đổi (thuộc về (tính từ))",
-    "cat": 2
-  },
-  {
-    "w": "alterive",
-    "ipa": "/ˈɔːltər/",
-    "vi": "thay đổi, biến đổi (có tính chất (tính từ))",
-    "cat": 3
-  },
-  {
-    "w": "alterless",
-    "ipa": "/ˈɔːltər/",
-    "vi": "thay đổi, biến đổi (không có, thiếu (tính từ))",
-    "cat": 4
-  },
-  {
-    "w": "alterful",
-    "ipa": "/ˈɔːltər/",
-    "vi": "thay đổi, biến đổi (đầy, nhiều (tính từ))",
-    "cat": 5
-  },
-  {
-    "w": "alterness",
-    "ipa": "/ˈɔːltər/",
-    "vi": "thay đổi, biến đổi (tính chất, trạng thái)",
-    "cat": 1
-  },
-  {
-    "w": "alterity",
-    "ipa": "/ˈɔːltər/",
-    "vi": "thay đổi, biến đổi (tính/trạng thái (danh từ))",
-    "cat": 2
-  },
-  {
-    "w": "alternatives",
-    "ipa": "/ɒlˈtɜːnətɪv/",
-    "vi": "thay thế, phương án khác (số nhiều / dạng số ít)",
-    "cat": 3
-  },
-  {
-    "w": "alternatived",
-    "ipa": "/ɒlˈtɜːnətɪv/",
-    "vi": "thay thế, phương án khác (dạng quá khứ / phân từ)",
-    "cat": 4
-  },
-  {
-    "w": "alternativing",
-    "ipa": "/ɒlˈtɜːnətɪv/",
-    "vi": "thay thế, phương án khác (dạng tiếp diễn / danh động từ)",
-    "cat": 5
-  },
-  {
-    "w": "alternativeer",
-    "ipa": "/ɒlˈtɜːnətɪv/",
-    "vi": "thay thế, phương án khác (người/vật thực hiện hoặc mức hơn)",
-    "cat": 1
-  },
-  {
-    "w": "alternatively",
-    "ipa": "/ɒlˈtɜːnətɪv/",
-    "vi": "thay thế, phương án khác (trạng từ chỉ cách thức)",
-    "cat": 2
-  },
-  {
-    "w": "alternativable",
-    "ipa": "/ɒlˈtɜːnətɪv/",
-    "vi": "thay thế, phương án khác (có thể (tính từ))",
-    "cat": 3
-  },
-  {
-    "w": "alternativeal",
-    "ipa": "/ɒlˈtɜːnətɪv/",
-    "vi": "thay thế, phương án khác (thuộc về (tính từ))",
-    "cat": 4
-  },
-  {
-    "w": "alternativive",
-    "ipa": "/ɒlˈtɜːnətɪv/",
-    "vi": "thay thế, phương án khác (có tính chất (tính từ))",
-    "cat": 5
-  },
-  {
-    "w": "alternativeful",
-    "ipa": "/ɒlˈtɜːnətɪv/",
-    "vi": "thay thế, phương án khác (đầy, nhiều (tính từ))",
-    "cat": 1
-  },
-  {
-    "w": "alternativeity",
-    "ipa": "/ɒlˈtɜːnətɪv/",
-    "vi": "thay thế, phương án khác (tính/trạng thái (danh từ))",
-    "cat": 2
-  },
-  {
-    "w": "althoughs",
-    "ipa": "/ɔːlˈðəʊ/",
-    "vi": "mặc dù, dù rằng (số nhiều / dạng số ít)",
-    "cat": 3
-  },
-  {
-    "w": "althoughed",
-    "ipa": "/ɔːlˈðəʊ/",
-    "vi": "mặc dù, dù rằng (dạng quá khứ / phân từ)",
-    "cat": 4
-  },
-  {
-    "w": "althoughing",
-    "ipa": "/ɔːlˈðəʊ/",
-    "vi": "mặc dù, dù rằng (dạng tiếp diễn / danh động từ)",
-    "cat": 5
-  },
-  {
-    "w": "althougher",
-    "ipa": "/ɔːlˈðəʊ/",
-    "vi": "mặc dù, dù rằng (người/vật thực hiện hoặc mức hơn)",
-    "cat": 1
-  },
-  {
-    "w": "althoughly",
-    "ipa": "/ɔːlˈðəʊ/",
-    "vi": "mặc dù, dù rằng (trạng từ chỉ cách thức)",
-    "cat": 2
-  },
-  {
-    "w": "althoughtion",
-    "ipa": "/ɔːlˈðəʊ/",
-    "vi": "mặc dù, dù rằng (sự/quá trình (danh từ))",
-    "cat": 3
-  },
-  {
-    "w": "althoughment",
-    "ipa": "/ɔːlˈðəʊ/",
-    "vi": "mặc dù, dù rằng (sự/kết quả (danh từ))",
-    "cat": 4
-  },
-  {
-    "w": "althoughable",
-    "ipa": "/ɔːlˈðəʊ/",
-    "vi": "mặc dù, dù rằng (có thể (tính từ))",
-    "cat": 5
-  },
-  {
-    "w": "althoughal",
-    "ipa": "/ɔːlˈðəʊ/",
-    "vi": "mặc dù, dù rằng (thuộc về (tính từ))",
-    "cat": 1
-  },
-  {
-    "w": "althoughive",
-    "ipa": "/ɔːlˈðəʊ/",
-    "vi": "mặc dù, dù rằng (có tính chất (tính từ))",
-    "cat": 2
-  },
-  {
-    "w": "althoughless",
-    "ipa": "/ɔːlˈðəʊ/",
-    "vi": "mặc dù, dù rằng (không có, thiếu (tính từ))",
-    "cat": 3
-  },
-  {
-    "w": "althoughful",
-    "ipa": "/ɔːlˈðəʊ/",
-    "vi": "mặc dù, dù rằng (đầy, nhiều (tính từ))",
-    "cat": 4
-  },
-  {
-    "w": "althoughness",
-    "ipa": "/ɔːlˈðəʊ/",
-    "vi": "mặc dù, dù rằng (tính chất, trạng thái)",
-    "cat": 5
-  },
-  {
-    "w": "althoughity",
-    "ipa": "/ɔːlˈðəʊ/",
-    "vi": "mặc dù, dù rằng (tính/trạng thái (danh từ))",
-    "cat": 1
-  },
-  {
-    "w": "alwayss",
-    "ipa": "/ˈɔːlweɪz/",
-    "vi": "luôn luôn (số nhiều / dạng số ít)",
-    "cat": 2
-  },
-  {
-    "w": "alwaysed",
-    "ipa": "/ˈɔːlweɪz/",
-    "vi": "luôn luôn (dạng quá khứ / phân từ)",
-    "cat": 3
-  },
-  {
-    "w": "alwaysing",
-    "ipa": "/ˈɔːlweɪz/",
-    "vi": "luôn luôn (dạng tiếp diễn / danh động từ)",
-    "cat": 4
-  },
-  {
-    "w": "alwayser",
-    "ipa": "/ˈɔːlweɪz/",
-    "vi": "luôn luôn (người/vật thực hiện hoặc mức hơn)",
-    "cat": 5
-  },
-  {
-    "w": "alwaysly",
-    "ipa": "/ˈɔːlweɪz/",
-    "vi": "luôn luôn (trạng từ chỉ cách thức)",
-    "cat": 1
-  },
-  {
-    "w": "alwaystion",
-    "ipa": "/ˈɔːlweɪz/",
-    "vi": "luôn luôn (sự/quá trình (danh từ))",
-    "cat": 2
-  },
-  {
-    "w": "alwaysment",
-    "ipa": "/ˈɔːlweɪz/",
-    "vi": "luôn luôn (sự/kết quả (danh từ))",
-    "cat": 3
-  },
-  {
-    "w": "alwaysable",
-    "ipa": "/ˈɔːlweɪz/",
-    "vi": "luôn luôn (có thể (tính từ))",
-    "cat": 4
-  },
-  {
-    "w": "alwaysal",
-    "ipa": "/ˈɔːlweɪz/",
-    "vi": "luôn luôn (thuộc về (tính từ))",
-    "cat": 5
-  },
-  {
-    "w": "alwaysive",
-    "ipa": "/ˈɔːlweɪz/",
-    "vi": "luôn luôn (có tính chất (tính từ))",
-    "cat": 1
-  },
-  {
-    "w": "alwaysless",
-    "ipa": "/ˈɔːlweɪz/",
-    "vi": "luôn luôn (không có, thiếu (tính từ))",
-    "cat": 2
-  },
-  {
-    "w": "alwaysful",
-    "ipa": "/ˈɔːlweɪz/",
-    "vi": "luôn luôn (đầy, nhiều (tính từ))",
-    "cat": 3
-  },
-  {
-    "w": "alwaysness",
-    "ipa": "/ˈɔːlweɪz/",
-    "vi": "luôn luôn (tính chất, trạng thái)",
-    "cat": 4
-  },
-  {
-    "w": "alwaysity",
-    "ipa": "/ˈɔːlweɪz/",
-    "vi": "luôn luôn (tính/trạng thái (danh từ))",
-    "cat": 5
-  },
-  {
-    "w": "amazes",
-    "ipa": "/əˈmeɪz/",
-    "vi": "làm kinh ngạc (số nhiều / dạng số ít)",
-    "cat": 1
-  },
-  {
-    "w": "amazed",
-    "ipa": "/əˈmeɪz/",
-    "vi": "làm kinh ngạc (dạng quá khứ / phân từ)",
-    "cat": 2
-  },
-  {
-    "w": "amazing",
-    "ipa": "/əˈmeɪz/",
-    "vi": "làm kinh ngạc (dạng tiếp diễn / danh động từ)",
-    "cat": 3
-  },
-  {
-    "w": "amazeer",
-    "ipa": "/əˈmeɪz/",
-    "vi": "làm kinh ngạc (người/vật thực hiện hoặc mức hơn)",
-    "cat": 4
-  },
-  {
-    "w": "amazely",
-    "ipa": "/əˈmeɪz/",
-    "vi": "làm kinh ngạc (trạng từ chỉ cách thức)",
-    "cat": 5
-  },
-  {
-    "w": "amazetion",
-    "ipa": "/əˈmeɪz/",
-    "vi": "làm kinh ngạc (sự/quá trình (danh từ))",
-    "cat": 1
-  },
-  {
-    "w": "amazement",
-    "ipa": "/əˈmeɪz/",
-    "vi": "làm kinh ngạc (sự/kết quả (danh từ))",
-    "cat": 2
-  },
-  {
-    "w": "amazable",
-    "ipa": "/əˈmeɪz/",
-    "vi": "làm kinh ngạc (có thể (tính từ))",
-    "cat": 3
-  },
-  {
-    "w": "amazeal",
-    "ipa": "/əˈmeɪz/",
-    "vi": "làm kinh ngạc (thuộc về (tính từ))",
-    "cat": 4
-  },
-  {
-    "w": "amazive",
-    "ipa": "/əˈmeɪz/",
-    "vi": "làm kinh ngạc (có tính chất (tính từ))",
-    "cat": 5
-  },
-  {
-    "w": "amazeless",
-    "ipa": "/əˈmeɪz/",
-    "vi": "làm kinh ngạc (không có, thiếu (tính từ))",
-    "cat": 1
-  },
-  {
-    "w": "amazeful",
-    "ipa": "/əˈmeɪz/",
-    "vi": "làm kinh ngạc (đầy, nhiều (tính từ))",
-    "cat": 2
-  },
-  {
-    "w": "amazeness",
-    "ipa": "/əˈmeɪz/",
-    "vi": "làm kinh ngạc (tính chất, trạng thái)",
-    "cat": 3
-  },
-  {
-    "w": "amazeity",
-    "ipa": "/əˈmeɪz/",
-    "vi": "làm kinh ngạc (tính/trạng thái (danh từ))",
-    "cat": 4
-  },
-  {
-    "w": "ambitions",
-    "ipa": "/æmˈbɪʃən/",
-    "vi": "hoài bão, tham vọng (số nhiều / dạng số ít)",
-    "cat": 5
-  },
-  {
-    "w": "ambitioned",
-    "ipa": "/æmˈbɪʃən/",
-    "vi": "hoài bão, tham vọng (dạng quá khứ / phân từ)",
-    "cat": 1
-  },
-  {
-    "w": "ambitioning",
-    "ipa": "/æmˈbɪʃən/",
-    "vi": "hoài bão, tham vọng (dạng tiếp diễn / danh động từ)",
-    "cat": 2
-  },
-  {
-    "w": "ambitioner",
-    "ipa": "/æmˈbɪʃən/",
-    "vi": "hoài bão, tham vọng (người/vật thực hiện hoặc mức hơn)",
-    "cat": 3
-  },
-  {
-    "w": "ambitionly",
-    "ipa": "/æmˈbɪʃən/",
-    "vi": "hoài bão, tham vọng (trạng từ chỉ cách thức)",
-    "cat": 4
-  },
-  {
-    "w": "ambitiontion",
-    "ipa": "/æmˈbɪʃən/",
-    "vi": "hoài bão, tham vọng (sự/quá trình (danh từ))",
-    "cat": 5
-  },
-  {
-    "w": "ambitionment",
-    "ipa": "/æmˈbɪʃən/",
-    "vi": "hoài bão, tham vọng (sự/kết quả (danh từ))",
-    "cat": 1
-  },
-  {
-    "w": "ambitionable",
-    "ipa": "/æmˈbɪʃən/",
-    "vi": "hoài bão, tham vọng (có thể (tính từ))",
-    "cat": 2
-  },
-  {
-    "w": "ambitional",
-    "ipa": "/æmˈbɪʃən/",
-    "vi": "hoài bão, tham vọng (thuộc về (tính từ))",
-    "cat": 3
-  },
-  {
-    "w": "ambitionive",
-    "ipa": "/æmˈbɪʃən/",
-    "vi": "hoài bão, tham vọng (có tính chất (tính từ))",
-    "cat": 4
-  },
-  {
-    "w": "ambitionless",
-    "ipa": "/æmˈbɪʃən/",
-    "vi": "hoài bão, tham vọng (không có, thiếu (tính từ))",
-    "cat": 5
-  },
-  {
-    "w": "ambitionful",
-    "ipa": "/æmˈbɪʃən/",
-    "vi": "hoài bão, tham vọng (đầy, nhiều (tính từ))",
-    "cat": 1
-  },
-  {
-    "w": "ambitionness",
-    "ipa": "/æmˈbɪʃən/",
-    "vi": "hoài bão, tham vọng (tính chất, trạng thái)",
-    "cat": 2
-  },
-  {
-    "w": "ambitionity",
-    "ipa": "/æmˈbɪʃən/",
-    "vi": "hoài bão, tham vọng (tính/trạng thái (danh từ))",
-    "cat": 3
-  },
-  {
-    "w": "amongs",
-    "ipa": "/əˈmʌŋ/",
-    "vi": "ở giữa, trong số (số nhiều / dạng số ít)",
-    "cat": 4
-  },
-  {
-    "w": "amonged",
-    "ipa": "/əˈmʌŋ/",
-    "vi": "ở giữa, trong số (dạng quá khứ / phân từ)",
-    "cat": 5
-  },
-  {
-    "w": "amonging",
-    "ipa": "/əˈmʌŋ/",
-    "vi": "ở giữa, trong số (dạng tiếp diễn / danh động từ)",
-    "cat": 1
-  },
-  {
-    "w": "amonger",
-    "ipa": "/əˈmʌŋ/",
-    "vi": "ở giữa, trong số (người/vật thực hiện hoặc mức hơn)",
-    "cat": 2
-  },
-  {
-    "w": "amongly",
-    "ipa": "/əˈmʌŋ/",
-    "vi": "ở giữa, trong số (trạng từ chỉ cách thức)",
-    "cat": 3
-  },
-  {
-    "w": "amongtion",
-    "ipa": "/əˈmʌŋ/",
-    "vi": "ở giữa, trong số (sự/quá trình (danh từ))",
-    "cat": 4
-  },
-  {
-    "w": "amongment",
-    "ipa": "/əˈmʌŋ/",
-    "vi": "ở giữa, trong số (sự/kết quả (danh từ))",
-    "cat": 5
-  },
-  {
-    "w": "amongable",
-    "ipa": "/əˈmʌŋ/",
-    "vi": "ở giữa, trong số (có thể (tính từ))",
-    "cat": 1
-  },
-  {
-    "w": "amongal",
-    "ipa": "/əˈmʌŋ/",
-    "vi": "ở giữa, trong số (thuộc về (tính từ))",
-    "cat": 2
-  },
-  {
-    "w": "amongive",
-    "ipa": "/əˈmʌŋ/",
-    "vi": "ở giữa, trong số (có tính chất (tính từ))",
-    "cat": 3
-  },
-  {
-    "w": "amongless",
-    "ipa": "/əˈmʌŋ/",
-    "vi": "ở giữa, trong số (không có, thiếu (tính từ))",
-    "cat": 4
-  },
-  {
-    "w": "amongful",
-    "ipa": "/əˈmʌŋ/",
-    "vi": "ở giữa, trong số (đầy, nhiều (tính từ))",
-    "cat": 5
-  },
-  {
-    "w": "amongness",
-    "ipa": "/əˈmʌŋ/",
-    "vi": "ở giữa, trong số (tính chất, trạng thái)",
-    "cat": 1
-  },
-  {
-    "w": "amongity",
-    "ipa": "/əˈmʌŋ/",
-    "vi": "ở giữa, trong số (tính/trạng thái (danh từ))",
-    "cat": 2
-  },
-  {
-    "w": "amounts",
-    "ipa": "/əˈmaʊnt/",
-    "vi": "số lượng, tổng số (số nhiều / dạng số ít)",
-    "cat": 3
-  },
-  {
-    "w": "amounted",
-    "ipa": "/əˈmaʊnt/",
-    "vi": "số lượng, tổng số (dạng quá khứ / phân từ)",
-    "cat": 4
-  },
-  {
-    "w": "amounting",
-    "ipa": "/əˈmaʊnt/",
-    "vi": "số lượng, tổng số (dạng tiếp diễn / danh động từ)",
-    "cat": 5
-  },
-  {
-    "w": "amounter",
-    "ipa": "/əˈmaʊnt/",
-    "vi": "số lượng, tổng số (người/vật thực hiện hoặc mức hơn)",
-    "cat": 1
-  },
-  {
-    "w": "amountly",
-    "ipa": "/əˈmaʊnt/",
-    "vi": "số lượng, tổng số (trạng từ chỉ cách thức)",
-    "cat": 2
-  },
-  {
-    "w": "amounttion",
-    "ipa": "/əˈmaʊnt/",
-    "vi": "số lượng, tổng số (sự/quá trình (danh từ))",
-    "cat": 3
-  },
-  {
-    "w": "amountment",
-    "ipa": "/əˈmaʊnt/",
-    "vi": "số lượng, tổng số (sự/kết quả (danh từ))",
-    "cat": 4
-  },
-  {
-    "w": "amountable",
-    "ipa": "/əˈmaʊnt/",
-    "vi": "số lượng, tổng số (có thể (tính từ))",
-    "cat": 5
-  },
-  {
-    "w": "amountal",
-    "ipa": "/əˈmaʊnt/",
-    "vi": "số lượng, tổng số (thuộc về (tính từ))",
-    "cat": 1
-  },
-  {
-    "w": "amountive",
-    "ipa": "/əˈmaʊnt/",
-    "vi": "số lượng, tổng số (có tính chất (tính từ))",
-    "cat": 2
-  },
-  {
-    "w": "amountless",
-    "ipa": "/əˈmaʊnt/",
-    "vi": "số lượng, tổng số (không có, thiếu (tính từ))",
-    "cat": 3
-  },
-  {
-    "w": "amountful",
-    "ipa": "/əˈmaʊnt/",
-    "vi": "số lượng, tổng số (đầy, nhiều (tính từ))",
-    "cat": 4
-  },
-  {
-    "w": "amountness",
-    "ipa": "/əˈmaʊnt/",
-    "vi": "số lượng, tổng số (tính chất, trạng thái)",
-    "cat": 5
-  },
-  {
-    "w": "amountity",
-    "ipa": "/əˈmaʊnt/",
-    "vi": "số lượng, tổng số (tính/trạng thái (danh từ))",
-    "cat": 1
-  },
-  {
-    "w": "analyses",
-    "ipa": "/ˈænəlaɪz/",
-    "vi": "phân tích (số nhiều / dạng số ít)",
-    "cat": 2
-  },
-  {
-    "w": "analysed",
-    "ipa": "/ˈænəlaɪz/",
-    "vi": "phân tích (dạng quá khứ / phân từ)",
-    "cat": 3
-  },
-  {
-    "w": "analysing",
-    "ipa": "/ˈænəlaɪz/",
-    "vi": "phân tích (dạng tiếp diễn / danh động từ)",
-    "cat": 4
-  },
-  {
-    "w": "analyseer",
-    "ipa": "/ˈænəlaɪz/",
-    "vi": "phân tích (người/vật thực hiện hoặc mức hơn)",
-    "cat": 5
-  },
-  {
-    "w": "analysely",
-    "ipa": "/ˈænəlaɪz/",
-    "vi": "phân tích (trạng từ chỉ cách thức)",
-    "cat": 1
-  },
-  {
-    "w": "analysetion",
-    "ipa": "/ˈænəlaɪz/",
-    "vi": "phân tích (sự/quá trình (danh từ))",
-    "cat": 2
-  },
-  {
-    "w": "analysement",
-    "ipa": "/ˈænəlaɪz/",
-    "vi": "phân tích (sự/kết quả (danh từ))",
-    "cat": 3
-  },
-  {
-    "w": "analysable",
-    "ipa": "/ˈænəlaɪz/",
-    "vi": "phân tích (có thể (tính từ))",
-    "cat": 4
-  },
-  {
-    "w": "analyseal",
-    "ipa": "/ˈænəlaɪz/",
-    "vi": "phân tích (thuộc về (tính từ))",
-    "cat": 5
-  },
-  {
-    "w": "analysive",
-    "ipa": "/ˈænəlaɪz/",
-    "vi": "phân tích (có tính chất (tính từ))",
-    "cat": 1
-  },
-  {
-    "w": "analyseless",
-    "ipa": "/ˈænəlaɪz/",
-    "vi": "phân tích (không có, thiếu (tính từ))",
-    "cat": 2
-  },
-  {
-    "w": "analyseful",
-    "ipa": "/ˈænəlaɪz/",
-    "vi": "phân tích (đầy, nhiều (tính từ))",
-    "cat": 3
-  },
-  {
-    "w": "analyseness",
-    "ipa": "/ˈænəlaɪz/",
-    "vi": "phân tích (tính chất, trạng thái)",
-    "cat": 4
-  },
-  {
-    "w": "analyseity",
-    "ipa": "/ˈænəlaɪz/",
-    "vi": "phân tích (tính/trạng thái (danh từ))",
-    "cat": 5
-  },
-  {
-    "w": "analysiss",
-    "ipa": "/əˈnæləsɪs/",
-    "vi": "sự phân tích (số nhiều / dạng số ít)",
-    "cat": 1
-  },
-  {
-    "w": "analysised",
-    "ipa": "/əˈnæləsɪs/",
-    "vi": "sự phân tích (dạng quá khứ / phân từ)",
-    "cat": 2
-  },
-  {
-    "w": "analysising",
-    "ipa": "/əˈnæləsɪs/",
-    "vi": "sự phân tích (dạng tiếp diễn / danh động từ)",
-    "cat": 3
-  },
-  {
-    "w": "analysiser",
-    "ipa": "/əˈnæləsɪs/",
-    "vi": "sự phân tích (người/vật thực hiện hoặc mức hơn)",
-    "cat": 4
-  },
-  {
-    "w": "analysisly",
-    "ipa": "/əˈnæləsɪs/",
-    "vi": "sự phân tích (trạng từ chỉ cách thức)",
-    "cat": 5
-  },
-  {
-    "w": "analysistion",
-    "ipa": "/əˈnæləsɪs/",
-    "vi": "sự phân tích (sự/quá trình (danh từ))",
-    "cat": 1
-  },
-  {
-    "w": "analysisment",
-    "ipa": "/əˈnæləsɪs/",
-    "vi": "sự phân tích (sự/kết quả (danh từ))",
-    "cat": 2
-  },
-  {
-    "w": "analysisable",
-    "ipa": "/əˈnæləsɪs/",
-    "vi": "sự phân tích (có thể (tính từ))",
-    "cat": 3
-  },
-  {
-    "w": "analysisal",
-    "ipa": "/əˈnæləsɪs/",
-    "vi": "sự phân tích (thuộc về (tính từ))",
-    "cat": 4
-  },
-  {
-    "w": "analysisive",
-    "ipa": "/əˈnæləsɪs/",
-    "vi": "sự phân tích (có tính chất (tính từ))",
-    "cat": 5
-  },
-  {
-    "w": "analysisless",
-    "ipa": "/əˈnæləsɪs/",
-    "vi": "sự phân tích (không có, thiếu (tính từ))",
-    "cat": 1
-  },
-  {
-    "w": "analysisful",
-    "ipa": "/əˈnæləsɪs/",
-    "vi": "sự phân tích (đầy, nhiều (tính từ))",
-    "cat": 2
-  },
-  {
-    "w": "analysisness",
-    "ipa": "/əˈnæləsɪs/",
-    "vi": "sự phân tích (tính chất, trạng thái)",
-    "cat": 3
-  },
-  {
-    "w": "analysisity",
-    "ipa": "/əˈnæləsɪs/",
-    "vi": "sự phân tích (tính/trạng thái (danh từ))",
-    "cat": 4
-  },
-  {
-    "w": "ancients",
-    "ipa": "/ˈeɪnʃənt/",
-    "vi": "cổ xưa, cổ đại (số nhiều / dạng số ít)",
-    "cat": 5
-  },
-  {
-    "w": "anciented",
-    "ipa": "/ˈeɪnʃənt/",
-    "vi": "cổ xưa, cổ đại (dạng quá khứ / phân từ)",
-    "cat": 1
-  },
-  {
-    "w": "ancienting",
-    "ipa": "/ˈeɪnʃənt/",
-    "vi": "cổ xưa, cổ đại (dạng tiếp diễn / danh động từ)",
-    "cat": 2
-  },
-  {
-    "w": "ancienter",
-    "ipa": "/ˈeɪnʃənt/",
-    "vi": "cổ xưa, cổ đại (người/vật thực hiện hoặc mức hơn)",
-    "cat": 3
-  },
-  {
-    "w": "anciently",
-    "ipa": "/ˈeɪnʃənt/",
-    "vi": "cổ xưa, cổ đại (trạng từ chỉ cách thức)",
-    "cat": 4
-  },
-  {
-    "w": "ancienttion",
-    "ipa": "/ˈeɪnʃənt/",
-    "vi": "cổ xưa, cổ đại (sự/quá trình (danh từ))",
-    "cat": 5
-  },
-  {
-    "w": "ancientment",
-    "ipa": "/ˈeɪnʃənt/",
-    "vi": "cổ xưa, cổ đại (sự/kết quả (danh từ))",
-    "cat": 1
-  },
-  {
-    "w": "ancientable",
-    "ipa": "/ˈeɪnʃənt/",
-    "vi": "cổ xưa, cổ đại (có thể (tính từ))",
-    "cat": 2
-  },
-  {
-    "w": "anciental",
-    "ipa": "/ˈeɪnʃənt/",
-    "vi": "cổ xưa, cổ đại (thuộc về (tính từ))",
-    "cat": 3
-  },
-  {
-    "w": "ancientive",
-    "ipa": "/ˈeɪnʃənt/",
-    "vi": "cổ xưa, cổ đại (có tính chất (tính từ))",
-    "cat": 4
-  },
-  {
-    "w": "ancientless",
-    "ipa": "/ˈeɪnʃənt/",
-    "vi": "cổ xưa, cổ đại (không có, thiếu (tính từ))",
-    "cat": 5
-  },
-  {
-    "w": "ancientful",
-    "ipa": "/ˈeɪnʃənt/",
-    "vi": "cổ xưa, cổ đại (đầy, nhiều (tính từ))",
-    "cat": 1
-  },
-  {
-    "w": "ancientness",
-    "ipa": "/ˈeɪnʃənt/",
-    "vi": "cổ xưa, cổ đại (tính chất, trạng thái)",
-    "cat": 2
-  },
-  {
-    "w": "ancientity",
-    "ipa": "/ˈeɪnʃənt/",
-    "vi": "cổ xưa, cổ đại (tính/trạng thái (danh từ))",
-    "cat": 3
-  },
-  {
-    "w": "angers",
-    "ipa": "/ˈæŋɡər/",
-    "vi": "sự tức giận (số nhiều / dạng số ít)",
-    "cat": 4
-  },
-  {
-    "w": "angered",
-    "ipa": "/ˈæŋɡər/",
-    "vi": "sự tức giận (dạng quá khứ / phân từ)",
-    "cat": 5
-  },
-  {
-    "w": "angering",
-    "ipa": "/ˈæŋɡər/",
-    "vi": "sự tức giận (dạng tiếp diễn / danh động từ)",
-    "cat": 1
-  },
-  {
-    "w": "angerer",
-    "ipa": "/ˈæŋɡər/",
-    "vi": "sự tức giận (người/vật thực hiện hoặc mức hơn)",
-    "cat": 2
-  },
-  {
-    "w": "angerly",
-    "ipa": "/ˈæŋɡər/",
-    "vi": "sự tức giận (trạng từ chỉ cách thức)",
-    "cat": 3
-  },
-  {
-    "w": "angertion",
-    "ipa": "/ˈæŋɡər/",
-    "vi": "sự tức giận (sự/quá trình (danh từ))",
-    "cat": 4
-  },
-  {
-    "w": "angerment",
-    "ipa": "/ˈæŋɡər/",
-    "vi": "sự tức giận (sự/kết quả (danh từ))",
-    "cat": 5
-  },
-  {
-    "w": "angerable",
-    "ipa": "/ˈæŋɡər/",
-    "vi": "sự tức giận (có thể (tính từ))",
-    "cat": 1
-  },
-  {
-    "w": "angeral",
-    "ipa": "/ˈæŋɡər/",
-    "vi": "sự tức giận (thuộc về (tính từ))",
-    "cat": 2
-  },
-  {
-    "w": "angerive",
-    "ipa": "/ˈæŋɡər/",
-    "vi": "sự tức giận (có tính chất (tính từ))",
-    "cat": 3
-  },
-  {
-    "w": "angerless",
-    "ipa": "/ˈæŋɡər/",
-    "vi": "sự tức giận (không có, thiếu (tính từ))",
-    "cat": 4
-  },
-  {
-    "w": "angerful",
-    "ipa": "/ˈæŋɡər/",
-    "vi": "sự tức giận (đầy, nhiều (tính từ))",
-    "cat": 5
-  },
-  {
-    "w": "angerness",
-    "ipa": "/ˈæŋɡər/",
-    "vi": "sự tức giận (tính chất, trạng thái)",
-    "cat": 1
-  },
-  {
-    "w": "angerity",
-    "ipa": "/ˈæŋɡər/",
-    "vi": "sự tức giận (tính/trạng thái (danh từ))",
-    "cat": 2
-  },
-  {
-    "w": "angles",
-    "ipa": "/ˈæŋɡəl/",
-    "vi": "góc, góc nhìn (số nhiều / dạng số ít)",
-    "cat": 3
-  },
-  {
-    "w": "angled",
-    "ipa": "/ˈæŋɡəl/",
-    "vi": "góc, góc nhìn (dạng quá khứ / phân từ)",
-    "cat": 4
-  },
-  {
-    "w": "angling",
-    "ipa": "/ˈæŋɡəl/",
-    "vi": "góc, góc nhìn (dạng tiếp diễn / danh động từ)",
-    "cat": 5
-  },
-  {
-    "w": "angleer",
-    "ipa": "/ˈæŋɡəl/",
-    "vi": "góc, góc nhìn (người/vật thực hiện hoặc mức hơn)",
-    "cat": 1
-  },
-  {
-    "w": "anglely",
-    "ipa": "/ˈæŋɡəl/",
-    "vi": "góc, góc nhìn (trạng từ chỉ cách thức)",
-    "cat": 2
-  },
-  {
-    "w": "angletion",
-    "ipa": "/ˈæŋɡəl/",
-    "vi": "góc, góc nhìn (sự/quá trình (danh từ))",
-    "cat": 3
-  },
-  {
-    "w": "anglement",
-    "ipa": "/ˈæŋɡəl/",
-    "vi": "góc, góc nhìn (sự/kết quả (danh từ))",
-    "cat": 4
-  },
-  {
-    "w": "anglable",
-    "ipa": "/ˈæŋɡəl/",
-    "vi": "góc, góc nhìn (có thể (tính từ))",
-    "cat": 5
-  },
-  {
-    "w": "angleal",
-    "ipa": "/ˈæŋɡəl/",
-    "vi": "góc, góc nhìn (thuộc về (tính từ))",
-    "cat": 1
-  },
-  {
-    "w": "anglive",
-    "ipa": "/ˈæŋɡəl/",
-    "vi": "góc, góc nhìn (có tính chất (tính từ))",
-    "cat": 2
-  },
-  {
-    "w": "angleless",
-    "ipa": "/ˈæŋɡəl/",
-    "vi": "góc, góc nhìn (không có, thiếu (tính từ))",
-    "cat": 3
-  },
-  {
-    "w": "angleful",
-    "ipa": "/ˈæŋɡəl/",
-    "vi": "góc, góc nhìn (đầy, nhiều (tính từ))",
-    "cat": 4
-  },
-  {
-    "w": "angleness",
-    "ipa": "/ˈæŋɡəl/",
-    "vi": "góc, góc nhìn (tính chất, trạng thái)",
-    "cat": 5
-  },
-  {
-    "w": "angleity",
-    "ipa": "/ˈæŋɡəl/",
-    "vi": "góc, góc nhìn (tính/trạng thái (danh từ))",
-    "cat": 1
-  },
-  {
-    "w": "angris",
-    "ipa": "/ˈæŋɡri/",
-    "vi": "tức giận, giận dữ (số nhiều / dạng số ít)",
-    "cat": 2
-  },
-  {
-    "w": "angried",
-    "ipa": "/ˈæŋɡri/",
-    "vi": "tức giận, giận dữ (dạng quá khứ / phân từ)",
-    "cat": 3
-  },
-  {
-    "w": "angrying",
-    "ipa": "/ˈæŋɡri/",
-    "vi": "tức giận, giận dữ (dạng tiếp diễn / danh động từ)",
-    "cat": 4
-  },
-  {
-    "w": "angrier",
-    "ipa": "/ˈæŋɡri/",
-    "vi": "tức giận, giận dữ (người/vật thực hiện hoặc mức hơn)",
-    "cat": 5
-  },
-  {
-    "w": "angrily",
-    "ipa": "/ˈæŋɡri/",
-    "vi": "tức giận, giận dữ (trạng từ chỉ cách thức)",
-    "cat": 1
-  },
-  {
-    "w": "angrytion",
-    "ipa": "/ˈæŋɡri/",
-    "vi": "tức giận, giận dữ (sự/quá trình (danh từ))",
-    "cat": 2
-  },
-  {
-    "w": "angryment",
-    "ipa": "/ˈæŋɡri/",
-    "vi": "tức giận, giận dữ (sự/kết quả (danh từ))",
-    "cat": 3
-  },
-  {
-    "w": "angryable",
-    "ipa": "/ˈæŋɡri/",
-    "vi": "tức giận, giận dữ (có thể (tính từ))",
-    "cat": 4
-  },
-  {
-    "w": "angryal",
-    "ipa": "/ˈæŋɡri/",
-    "vi": "tức giận, giận dữ (thuộc về (tính từ))",
-    "cat": 5
-  },
-  {
-    "w": "angryive",
-    "ipa": "/ˈæŋɡri/",
-    "vi": "tức giận, giận dữ (có tính chất (tính từ))",
-    "cat": 1
-  },
-  {
-    "w": "angryless",
-    "ipa": "/ˈæŋɡri/",
-    "vi": "tức giận, giận dữ (không có, thiếu (tính từ))",
-    "cat": 2
-  },
-  {
-    "w": "angryful",
-    "ipa": "/ˈæŋɡri/",
-    "vi": "tức giận, giận dữ (đầy, nhiều (tính từ))",
-    "cat": 3
-  },
-  {
-    "w": "angriness",
-    "ipa": "/ˈæŋɡri/",
-    "vi": "tức giận, giận dữ (tính chất, trạng thái)",
-    "cat": 4
-  },
-  {
-    "w": "angryity",
-    "ipa": "/ˈæŋɡri/",
-    "vi": "tức giận, giận dữ (tính/trạng thái (danh từ))",
-    "cat": 5
-  },
-  {
-    "w": "animals",
-    "ipa": "/ˈænɪməl/",
-    "vi": "động vật, con vật (số nhiều / dạng số ít)",
-    "cat": 1
-  },
-  {
-    "w": "animaled",
-    "ipa": "/ˈænɪməl/",
-    "vi": "động vật, con vật (dạng quá khứ / phân từ)",
-    "cat": 2
-  },
-  {
-    "w": "animaling",
-    "ipa": "/ˈænɪməl/",
-    "vi": "động vật, con vật (dạng tiếp diễn / danh động từ)",
-    "cat": 3
-  },
-  {
-    "w": "animaler",
-    "ipa": "/ˈænɪməl/",
-    "vi": "động vật, con vật (người/vật thực hiện hoặc mức hơn)",
-    "cat": 4
-  },
-  {
-    "w": "animally",
-    "ipa": "/ˈænɪməl/",
-    "vi": "động vật, con vật (trạng từ chỉ cách thức)",
-    "cat": 5
-  },
-  {
-    "w": "animaltion",
-    "ipa": "/ˈænɪməl/",
-    "vi": "động vật, con vật (sự/quá trình (danh từ))",
-    "cat": 1
-  },
-  {
-    "w": "animalment",
-    "ipa": "/ˈænɪməl/",
-    "vi": "động vật, con vật (sự/kết quả (danh từ))",
-    "cat": 2
-  },
-  {
-    "w": "animalable",
-    "ipa": "/ˈænɪməl/",
-    "vi": "động vật, con vật (có thể (tính từ))",
-    "cat": 3
-  },
-  {
-    "w": "animalal",
-    "ipa": "/ˈænɪməl/",
-    "vi": "động vật, con vật (thuộc về (tính từ))",
-    "cat": 4
-  },
-  {
-    "w": "animalive",
-    "ipa": "/ˈænɪməl/",
-    "vi": "động vật, con vật (có tính chất (tính từ))",
-    "cat": 5
-  },
-  {
-    "w": "animalless",
-    "ipa": "/ˈænɪməl/",
-    "vi": "động vật, con vật (không có, thiếu (tính từ))",
-    "cat": 1
-  },
-  {
-    "w": "animalful",
-    "ipa": "/ˈænɪməl/",
-    "vi": "động vật, con vật (đầy, nhiều (tính từ))",
-    "cat": 2
-  },
-  {
-    "w": "animalness",
-    "ipa": "/ˈænɪməl/",
-    "vi": "động vật, con vật (tính chất, trạng thái)",
-    "cat": 3
-  },
-  {
-    "w": "animality",
-    "ipa": "/ˈænɪməl/",
-    "vi": "động vật, con vật (tính/trạng thái (danh từ))",
-    "cat": 4
-  },
-  {
-    "w": "announces",
-    "ipa": "/əˈnaʊns/",
-    "vi": "thông báo, công bố (số nhiều / dạng số ít)",
-    "cat": 5
-  },
-  {
-    "w": "announced",
-    "ipa": "/əˈnaʊns/",
-    "vi": "thông báo, công bố (dạng quá khứ / phân từ)",
-    "cat": 1
-  },
-  {
-    "w": "announcing",
-    "ipa": "/əˈnaʊns/",
-    "vi": "thông báo, công bố (dạng tiếp diễn / danh động từ)",
-    "cat": 2
-  },
-  {
-    "w": "announceer",
-    "ipa": "/əˈnaʊns/",
-    "vi": "thông báo, công bố (người/vật thực hiện hoặc mức hơn)",
-    "cat": 3
-  },
-  {
-    "w": "announcely",
-    "ipa": "/əˈnaʊns/",
-    "vi": "thông báo, công bố (trạng từ chỉ cách thức)",
-    "cat": 4
-  },
-  {
-    "w": "announcetion",
-    "ipa": "/əˈnaʊns/",
-    "vi": "thông báo, công bố (sự/quá trình (danh từ))",
-    "cat": 5
-  },
-  {
-    "w": "announcement",
-    "ipa": "/əˈnaʊns/",
-    "vi": "thông báo, công bố (sự/kết quả (danh từ))",
-    "cat": 1
-  },
-  {
-    "w": "announcable",
-    "ipa": "/əˈnaʊns/",
-    "vi": "thông báo, công bố (có thể (tính từ))",
-    "cat": 2
-  },
-  {
-    "w": "announceal",
-    "ipa": "/əˈnaʊns/",
-    "vi": "thông báo, công bố (thuộc về (tính từ))",
-    "cat": 3
-  },
-  {
-    "w": "announcive",
-    "ipa": "/əˈnaʊns/",
-    "vi": "thông báo, công bố (có tính chất (tính từ))",
-    "cat": 4
-  },
-  {
-    "w": "announceless",
-    "ipa": "/əˈnaʊns/",
-    "vi": "thông báo, công bố (không có, thiếu (tính từ))",
-    "cat": 5
-  },
-  {
-    "w": "announceful",
-    "ipa": "/əˈnaʊns/",
-    "vi": "thông báo, công bố (đầy, nhiều (tính từ))",
-    "cat": 1
-  },
-  {
-    "w": "announceness",
-    "ipa": "/əˈnaʊns/",
-    "vi": "thông báo, công bố (tính chất, trạng thái)",
-    "cat": 2
-  },
-  {
-    "w": "announceity",
-    "ipa": "/əˈnaʊns/",
-    "vi": "thông báo, công bố (tính/trạng thái (danh từ))",
-    "cat": 3
-  },
-  {
-    "w": "annoys",
-    "ipa": "/əˈnɔɪ/",
-    "vi": "làm phiền, chọc tức (số nhiều / dạng số ít)",
-    "cat": 4
-  },
-  {
-    "w": "annoyed",
-    "ipa": "/əˈnɔɪ/",
-    "vi": "làm phiền, chọc tức (dạng quá khứ / phân từ)",
-    "cat": 5
-  },
-  {
-    "w": "annoying",
-    "ipa": "/əˈnɔɪ/",
-    "vi": "làm phiền, chọc tức (dạng tiếp diễn / danh động từ)",
-    "cat": 1
-  },
-  {
-    "w": "annoyer",
-    "ipa": "/əˈnɔɪ/",
-    "vi": "làm phiền, chọc tức (người/vật thực hiện hoặc mức hơn)",
-    "cat": 2
-  },
-  {
-    "w": "annoyly",
-    "ipa": "/əˈnɔɪ/",
-    "vi": "làm phiền, chọc tức (trạng từ chỉ cách thức)",
-    "cat": 3
-  },
-  {
-    "w": "annoytion",
-    "ipa": "/əˈnɔɪ/",
-    "vi": "làm phiền, chọc tức (sự/quá trình (danh từ))",
-    "cat": 4
-  },
-  {
-    "w": "annoyment",
-    "ipa": "/əˈnɔɪ/",
-    "vi": "làm phiền, chọc tức (sự/kết quả (danh từ))",
-    "cat": 5
-  },
-  {
-    "w": "annoyable",
-    "ipa": "/əˈnɔɪ/",
-    "vi": "làm phiền, chọc tức (có thể (tính từ))",
-    "cat": 1
-  },
-  {
-    "w": "annoyal",
-    "ipa": "/əˈnɔɪ/",
-    "vi": "làm phiền, chọc tức (thuộc về (tính từ))",
-    "cat": 2
-  },
-  {
-    "w": "annoyive",
-    "ipa": "/əˈnɔɪ/",
-    "vi": "làm phiền, chọc tức (có tính chất (tính từ))",
-    "cat": 3
-  },
-  {
-    "w": "annoyless",
-    "ipa": "/əˈnɔɪ/",
-    "vi": "làm phiền, chọc tức (không có, thiếu (tính từ))",
-    "cat": 4
-  },
-  {
-    "w": "annoyful",
-    "ipa": "/əˈnɔɪ/",
-    "vi": "làm phiền, chọc tức (đầy, nhiều (tính từ))",
-    "cat": 5
-  },
-  {
-    "w": "annoyness",
-    "ipa": "/əˈnɔɪ/",
-    "vi": "làm phiền, chọc tức (tính chất, trạng thái)",
-    "cat": 1
-  },
-  {
-    "w": "annoyity",
-    "ipa": "/əˈnɔɪ/",
-    "vi": "làm phiền, chọc tức (tính/trạng thái (danh từ))",
-    "cat": 2
-  },
-  {
-    "w": "annuals",
-    "ipa": "/ˈænjuəl/",
-    "vi": "hàng năm (số nhiều / dạng số ít)",
-    "cat": 3
-  },
-  {
-    "w": "annualed",
-    "ipa": "/ˈænjuəl/",
-    "vi": "hàng năm (dạng quá khứ / phân từ)",
-    "cat": 4
-  },
-  {
-    "w": "annualing",
-    "ipa": "/ˈænjuəl/",
-    "vi": "hàng năm (dạng tiếp diễn / danh động từ)",
-    "cat": 5
-  },
-  {
-    "w": "annualer",
-    "ipa": "/ˈænjuəl/",
-    "vi": "hàng năm (người/vật thực hiện hoặc mức hơn)",
-    "cat": 1
-  },
-  {
-    "w": "annually",
-    "ipa": "/ˈænjuəl/",
-    "vi": "hàng năm (trạng từ chỉ cách thức)",
-    "cat": 2
-  },
-  {
-    "w": "annualtion",
-    "ipa": "/ˈænjuəl/",
-    "vi": "hàng năm (sự/quá trình (danh từ))",
-    "cat": 3
-  },
-  {
-    "w": "annualment",
-    "ipa": "/ˈænjuəl/",
-    "vi": "hàng năm (sự/kết quả (danh từ))",
-    "cat": 4
-  },
-  {
-    "w": "annualable",
-    "ipa": "/ˈænjuəl/",
-    "vi": "hàng năm (có thể (tính từ))",
-    "cat": 5
-  },
-  {
-    "w": "annualal",
-    "ipa": "/ˈænjuəl/",
-    "vi": "hàng năm (thuộc về (tính từ))",
-    "cat": 1
-  },
-  {
-    "w": "annualive",
-    "ipa": "/ˈænjuəl/",
-    "vi": "hàng năm (có tính chất (tính từ))",
-    "cat": 2
-  },
-  {
-    "w": "annualless",
-    "ipa": "/ˈænjuəl/",
-    "vi": "hàng năm (không có, thiếu (tính từ))",
-    "cat": 3
-  },
-  {
-    "w": "annualful",
-    "ipa": "/ˈænjuəl/",
-    "vi": "hàng năm (đầy, nhiều (tính từ))",
-    "cat": 4
-  },
-  {
-    "w": "annualness",
-    "ipa": "/ˈænjuəl/",
-    "vi": "hàng năm (tính chất, trạng thái)",
-    "cat": 5
-  },
-  {
-    "w": "annuality",
-    "ipa": "/ˈænjuəl/",
-    "vi": "hàng năm (tính/trạng thái (danh từ))",
-    "cat": 1
-  },
-  {
-    "w": "anothers",
-    "ipa": "/əˈnʌðər/",
-    "vi": "một cái khác, người khác (số nhiều / dạng số ít)",
-    "cat": 2
-  },
-  {
-    "w": "anothered",
-    "ipa": "/əˈnʌðər/",
-    "vi": "một cái khác, người khác (dạng quá khứ / phân từ)",
-    "cat": 3
-  },
-  {
-    "w": "anothering",
-    "ipa": "/əˈnʌðər/",
-    "vi": "một cái khác, người khác (dạng tiếp diễn / danh động từ)",
-    "cat": 4
-  },
-  {
-    "w": "anotherer",
-    "ipa": "/əˈnʌðər/",
-    "vi": "một cái khác, người khác (người/vật thực hiện hoặc mức hơn)",
-    "cat": 5
-  },
-  {
-    "w": "anotherly",
-    "ipa": "/əˈnʌðər/",
-    "vi": "một cái khác, người khác (trạng từ chỉ cách thức)",
-    "cat": 1
-  },
-  {
-    "w": "anothertion",
-    "ipa": "/əˈnʌðər/",
-    "vi": "một cái khác, người khác (sự/quá trình (danh từ))",
-    "cat": 2
-  },
-  {
-    "w": "anotherment",
-    "ipa": "/əˈnʌðər/",
-    "vi": "một cái khác, người khác (sự/kết quả (danh từ))",
-    "cat": 3
-  },
-  {
-    "w": "anotherable",
-    "ipa": "/əˈnʌðər/",
-    "vi": "một cái khác, người khác (có thể (tính từ))",
-    "cat": 4
-  },
-  {
-    "w": "anotheral",
-    "ipa": "/əˈnʌðər/",
-    "vi": "một cái khác, người khác (thuộc về (tính từ))",
-    "cat": 5
-  },
-  {
-    "w": "anotherive",
-    "ipa": "/əˈnʌðər/",
-    "vi": "một cái khác, người khác (có tính chất (tính từ))",
-    "cat": 1
-  },
-  {
-    "w": "anotherless",
-    "ipa": "/əˈnʌðər/",
-    "vi": "một cái khác, người khác (không có, thiếu (tính từ))",
-    "cat": 2
-  },
-  {
-    "w": "anotherful",
-    "ipa": "/əˈnʌðər/",
-    "vi": "một cái khác, người khác (đầy, nhiều (tính từ))",
-    "cat": 3
-  },
-  {
-    "w": "anotherness",
-    "ipa": "/əˈnʌðər/",
-    "vi": "một cái khác, người khác (tính chất, trạng thái)",
-    "cat": 4
-  },
-  {
-    "w": "anotherity",
-    "ipa": "/əˈnʌðər/",
-    "vi": "một cái khác, người khác (tính/trạng thái (danh từ))",
-    "cat": 5
-  },
-  {
-    "w": "answers",
-    "ipa": "/ˈɑːnsər/",
-    "vi": "câu trả lời, trả lời (số nhiều / dạng số ít)",
-    "cat": 1
-  },
-  {
-    "w": "answered",
-    "ipa": "/ˈɑːnsər/",
-    "vi": "câu trả lời, trả lời (dạng quá khứ / phân từ)",
-    "cat": 2
-  },
-  {
-    "w": "answering",
-    "ipa": "/ˈɑːnsər/",
-    "vi": "câu trả lời, trả lời (dạng tiếp diễn / danh động từ)",
-    "cat": 3
-  },
-  {
-    "w": "answerer",
-    "ipa": "/ˈɑːnsər/",
-    "vi": "câu trả lời, trả lời (người/vật thực hiện hoặc mức hơn)",
-    "cat": 4
-  },
-  {
-    "w": "answerly",
-    "ipa": "/ˈɑːnsər/",
-    "vi": "câu trả lời, trả lời (trạng từ chỉ cách thức)",
-    "cat": 5
-  },
-  {
-    "w": "answertion",
-    "ipa": "/ˈɑːnsər/",
-    "vi": "câu trả lời, trả lời (sự/quá trình (danh từ))",
-    "cat": 1
-  },
-  {
-    "w": "answerment",
-    "ipa": "/ˈɑːnsər/",
-    "vi": "câu trả lời, trả lời (sự/kết quả (danh từ))",
-    "cat": 2
-  },
-  {
-    "w": "answerable",
-    "ipa": "/ˈɑːnsər/",
-    "vi": "câu trả lời, trả lời (có thể (tính từ))",
-    "cat": 3
-  },
-  {
-    "w": "answeral",
-    "ipa": "/ˈɑːnsər/",
-    "vi": "câu trả lời, trả lời (thuộc về (tính từ))",
-    "cat": 4
-  },
-  {
-    "w": "answerive",
-    "ipa": "/ˈɑːnsər/",
-    "vi": "câu trả lời, trả lời (có tính chất (tính từ))",
-    "cat": 5
-  },
-  {
-    "w": "answerless",
-    "ipa": "/ˈɑːnsər/",
-    "vi": "câu trả lời, trả lời (không có, thiếu (tính từ))",
-    "cat": 1
-  },
-  {
-    "w": "answerful",
-    "ipa": "/ˈɑːnsər/",
-    "vi": "câu trả lời, trả lời (đầy, nhiều (tính từ))",
-    "cat": 2
-  },
-  {
-    "w": "answerness",
-    "ipa": "/ˈɑːnsər/",
-    "vi": "câu trả lời, trả lời (tính chất, trạng thái)",
-    "cat": 3
-  },
-  {
-    "w": "answerity",
-    "ipa": "/ˈɑːnsər/",
-    "vi": "câu trả lời, trả lời (tính/trạng thái (danh từ))",
-    "cat": 4
-  },
-  {
-    "w": "anxiouss",
-    "ipa": "/ˈæŋkʃəs/",
-    "vi": "lo lắng, bồn chồn (số nhiều / dạng số ít)",
-    "cat": 5
-  },
-  {
-    "w": "anxioused",
-    "ipa": "/ˈæŋkʃəs/",
-    "vi": "lo lắng, bồn chồn (dạng quá khứ / phân từ)",
-    "cat": 1
-  },
-  {
-    "w": "anxiousing",
-    "ipa": "/ˈæŋkʃəs/",
-    "vi": "lo lắng, bồn chồn (dạng tiếp diễn / danh động từ)",
-    "cat": 2
-  },
-  {
-    "w": "anxiouser",
-    "ipa": "/ˈæŋkʃəs/",
-    "vi": "lo lắng, bồn chồn (người/vật thực hiện hoặc mức hơn)",
-    "cat": 3
-  },
-  {
-    "w": "anxiously",
-    "ipa": "/ˈæŋkʃəs/",
-    "vi": "lo lắng, bồn chồn (trạng từ chỉ cách thức)",
-    "cat": 4
-  },
-  {
-    "w": "anxioustion",
-    "ipa": "/ˈæŋkʃəs/",
-    "vi": "lo lắng, bồn chồn (sự/quá trình (danh từ))",
-    "cat": 5
-  },
-  {
-    "w": "anxiousment",
-    "ipa": "/ˈæŋkʃəs/",
-    "vi": "lo lắng, bồn chồn (sự/kết quả (danh từ))",
-    "cat": 1
-  },
-  {
-    "w": "anxiousable",
-    "ipa": "/ˈæŋkʃəs/",
-    "vi": "lo lắng, bồn chồn (có thể (tính từ))",
-    "cat": 2
-  },
-  {
-    "w": "anxiousal",
-    "ipa": "/ˈæŋkʃəs/",
-    "vi": "lo lắng, bồn chồn (thuộc về (tính từ))",
-    "cat": 3
-  },
-  {
-    "w": "anxiousive",
-    "ipa": "/ˈæŋkʃəs/",
-    "vi": "lo lắng, bồn chồn (có tính chất (tính từ))",
-    "cat": 4
-  },
-  {
-    "w": "anxiousless",
-    "ipa": "/ˈæŋkʃəs/",
-    "vi": "lo lắng, bồn chồn (không có, thiếu (tính từ))",
-    "cat": 5
-  },
-  {
-    "w": "anxiousful",
-    "ipa": "/ˈæŋkʃəs/",
-    "vi": "lo lắng, bồn chồn (đầy, nhiều (tính từ))",
-    "cat": 1
-  },
-  {
-    "w": "anxiousness",
-    "ipa": "/ˈæŋkʃəs/",
-    "vi": "lo lắng, bồn chồn (tính chất, trạng thái)",
-    "cat": 2
-  },
-  {
-    "w": "anxiousity",
-    "ipa": "/ˈæŋkʃəs/",
-    "vi": "lo lắng, bồn chồn (tính/trạng thái (danh từ))",
-    "cat": 3
-  },
-  {
-    "w": "anis",
-    "ipa": "/ˈeni/",
-    "vi": "bất kỳ, nào (số nhiều / dạng số ít)",
-    "cat": 4
-  },
-  {
-    "w": "anied",
-    "ipa": "/ˈeni/",
-    "vi": "bất kỳ, nào (dạng quá khứ / phân từ)",
-    "cat": 5
-  },
-  {
-    "w": "anying",
-    "ipa": "/ˈeni/",
-    "vi": "bất kỳ, nào (dạng tiếp diễn / danh động từ)",
-    "cat": 1
-  },
-  {
-    "w": "anier",
-    "ipa": "/ˈeni/",
-    "vi": "bất kỳ, nào (người/vật thực hiện hoặc mức hơn)",
-    "cat": 2
-  },
-  {
-    "w": "anily",
-    "ipa": "/ˈeni/",
-    "vi": "bất kỳ, nào (trạng từ chỉ cách thức)",
-    "cat": 3
-  },
-  {
-    "w": "anytion",
-    "ipa": "/ˈeni/",
-    "vi": "bất kỳ, nào (sự/quá trình (danh từ))",
-    "cat": 4
-  },
-  {
-    "w": "anyment",
-    "ipa": "/ˈeni/",
-    "vi": "bất kỳ, nào (sự/kết quả (danh từ))",
-    "cat": 5
-  },
-  {
-    "w": "anyable",
-    "ipa": "/ˈeni/",
-    "vi": "bất kỳ, nào (có thể (tính từ))",
-    "cat": 1
-  },
-  {
-    "w": "anyal",
-    "ipa": "/ˈeni/",
-    "vi": "bất kỳ, nào (thuộc về (tính từ))",
-    "cat": 2
-  },
-  {
-    "w": "anyive",
-    "ipa": "/ˈeni/",
-    "vi": "bất kỳ, nào (có tính chất (tính từ))",
-    "cat": 3
-  },
-  {
-    "w": "anyless",
-    "ipa": "/ˈeni/",
-    "vi": "bất kỳ, nào (không có, thiếu (tính từ))",
-    "cat": 4
-  },
-  {
-    "w": "anyful",
-    "ipa": "/ˈeni/",
-    "vi": "bất kỳ, nào (đầy, nhiều (tính từ))",
-    "cat": 5
-  },
-  {
-    "w": "aniness",
-    "ipa": "/ˈeni/",
-    "vi": "bất kỳ, nào (tính chất, trạng thái)",
-    "cat": 1
-  },
-  {
-    "w": "anyity",
-    "ipa": "/ˈeni/",
-    "vi": "bất kỳ, nào (tính/trạng thái (danh từ))",
-    "cat": 2
-  },
-  {
-    "w": "anybodis",
-    "ipa": "/ˈenibɒdi/",
-    "vi": "bất kỳ ai (số nhiều / dạng số ít)",
-    "cat": 3
-  },
-  {
-    "w": "anybodied",
-    "ipa": "/ˈenibɒdi/",
-    "vi": "bất kỳ ai (dạng quá khứ / phân từ)",
-    "cat": 4
-  },
-  {
-    "w": "anybodying",
-    "ipa": "/ˈenibɒdi/",
-    "vi": "bất kỳ ai (dạng tiếp diễn / danh động từ)",
-    "cat": 5
-  },
-  {
-    "w": "anybodier",
-    "ipa": "/ˈenibɒdi/",
-    "vi": "bất kỳ ai (người/vật thực hiện hoặc mức hơn)",
-    "cat": 1
-  },
-  {
-    "w": "anybodily",
-    "ipa": "/ˈenibɒdi/",
-    "vi": "bất kỳ ai (trạng từ chỉ cách thức)",
-    "cat": 2
-  },
-  {
-    "w": "anybodytion",
-    "ipa": "/ˈenibɒdi/",
-    "vi": "bất kỳ ai (sự/quá trình (danh từ))",
-    "cat": 3
-  },
-  {
-    "w": "anybodyment",
-    "ipa": "/ˈenibɒdi/",
-    "vi": "bất kỳ ai (sự/kết quả (danh từ))",
-    "cat": 4
-  },
-  {
-    "w": "anybodyable",
-    "ipa": "/ˈenibɒdi/",
-    "vi": "bất kỳ ai (có thể (tính từ))",
-    "cat": 5
-  },
-  {
-    "w": "anybodyal",
-    "ipa": "/ˈenibɒdi/",
-    "vi": "bất kỳ ai (thuộc về (tính từ))",
-    "cat": 1
-  },
-  {
-    "w": "anybodyive",
-    "ipa": "/ˈenibɒdi/",
-    "vi": "bất kỳ ai (có tính chất (tính từ))",
-    "cat": 2
-  },
-  {
-    "w": "anybodyless",
-    "ipa": "/ˈenibɒdi/",
-    "vi": "bất kỳ ai (không có, thiếu (tính từ))",
-    "cat": 3
-  },
-  {
-    "w": "anybodyful",
-    "ipa": "/ˈenibɒdi/",
-    "vi": "bất kỳ ai (đầy, nhiều (tính từ))",
-    "cat": 4
-  },
-  {
-    "w": "anybodiness",
-    "ipa": "/ˈenibɒdi/",
-    "vi": "bất kỳ ai (tính chất, trạng thái)",
-    "cat": 5
-  },
-  {
-    "w": "anybodyity",
-    "ipa": "/ˈenibɒdi/",
-    "vi": "bất kỳ ai (tính/trạng thái (danh từ))",
-    "cat": 1
-  },
-  {
-    "w": "anymores",
-    "ipa": "/ˌeniˈmɔːr/",
-    "vi": "không còn nữa (số nhiều / dạng số ít)",
-    "cat": 2
-  },
-  {
-    "w": "anymored",
-    "ipa": "/ˌeniˈmɔːr/",
-    "vi": "không còn nữa (dạng quá khứ / phân từ)",
-    "cat": 3
-  },
-  {
-    "w": "anymoring",
-    "ipa": "/ˌeniˈmɔːr/",
-    "vi": "không còn nữa (dạng tiếp diễn / danh động từ)",
-    "cat": 4
-  },
-  {
-    "w": "anymoreer",
-    "ipa": "/ˌeniˈmɔːr/",
-    "vi": "không còn nữa (người/vật thực hiện hoặc mức hơn)",
-    "cat": 5
-  },
-  {
-    "w": "anymorely",
-    "ipa": "/ˌeniˈmɔːr/",
-    "vi": "không còn nữa (trạng từ chỉ cách thức)",
-    "cat": 1
-  },
-  {
-    "w": "anymoretion",
-    "ipa": "/ˌeniˈmɔːr/",
-    "vi": "không còn nữa (sự/quá trình (danh từ))",
-    "cat": 2
-  },
-  {
-    "w": "anymorement",
-    "ipa": "/ˌeniˈmɔːr/",
-    "vi": "không còn nữa (sự/kết quả (danh từ))",
-    "cat": 3
-  },
-  {
-    "w": "anymorable",
-    "ipa": "/ˌeniˈmɔːr/",
-    "vi": "không còn nữa (có thể (tính từ))",
-    "cat": 4
-  },
-  {
-    "w": "anymoreal",
-    "ipa": "/ˌeniˈmɔːr/",
-    "vi": "không còn nữa (thuộc về (tính từ))",
-    "cat": 5
-  },
-  {
-    "w": "anymorive",
-    "ipa": "/ˌeniˈmɔːr/",
-    "vi": "không còn nữa (có tính chất (tính từ))",
-    "cat": 1
-  },
-  {
-    "w": "anymoreless",
-    "ipa": "/ˌeniˈmɔːr/",
-    "vi": "không còn nữa (không có, thiếu (tính từ))",
-    "cat": 2
-  },
-  {
-    "w": "anymoreful",
-    "ipa": "/ˌeniˈmɔːr/",
-    "vi": "không còn nữa (đầy, nhiều (tính từ))",
-    "cat": 3
-  },
-  {
-    "w": "anymoreness",
-    "ipa": "/ˌeniˈmɔːr/",
-    "vi": "không còn nữa (tính chất, trạng thái)",
-    "cat": 4
-  },
-  {
-    "w": "anymoreity",
-    "ipa": "/ˌeniˈmɔːr/",
-    "vi": "không còn nữa (tính/trạng thái (danh từ))",
-    "cat": 5
-  },
-  {
-    "w": "anyones",
-    "ipa": "/ˈeniwʌn/",
-    "vi": "bất kỳ ai (số nhiều / dạng số ít)",
-    "cat": 1
-  },
-  {
-    "w": "anyoned",
-    "ipa": "/ˈeniwʌn/",
-    "vi": "bất kỳ ai (dạng quá khứ / phân từ)",
-    "cat": 2
-  },
-  {
-    "w": "anyoning",
-    "ipa": "/ˈeniwʌn/",
-    "vi": "bất kỳ ai (dạng tiếp diễn / danh động từ)",
-    "cat": 3
-  },
-  {
-    "w": "anyoneer",
-    "ipa": "/ˈeniwʌn/",
-    "vi": "bất kỳ ai (người/vật thực hiện hoặc mức hơn)",
-    "cat": 4
-  },
-  {
-    "w": "anyonely",
-    "ipa": "/ˈeniwʌn/",
-    "vi": "bất kỳ ai (trạng từ chỉ cách thức)",
-    "cat": 5
-  },
-  {
-    "w": "anyonetion",
-    "ipa": "/ˈeniwʌn/",
-    "vi": "bất kỳ ai (sự/quá trình (danh từ))",
-    "cat": 1
-  },
-  {
-    "w": "anyonement",
-    "ipa": "/ˈeniwʌn/",
-    "vi": "bất kỳ ai (sự/kết quả (danh từ))",
-    "cat": 2
-  },
-  {
-    "w": "anyonable",
-    "ipa": "/ˈeniwʌn/",
-    "vi": "bất kỳ ai (có thể (tính từ))",
-    "cat": 3
-  },
-  {
-    "w": "anyoneal",
-    "ipa": "/ˈeniwʌn/",
-    "vi": "bất kỳ ai (thuộc về (tính từ))",
-    "cat": 4
-  },
-  {
-    "w": "anyonive",
-    "ipa": "/ˈeniwʌn/",
-    "vi": "bất kỳ ai (có tính chất (tính từ))",
-    "cat": 5
-  },
-  {
-    "w": "anyoneless",
-    "ipa": "/ˈeniwʌn/",
-    "vi": "bất kỳ ai (không có, thiếu (tính từ))",
-    "cat": 1
-  },
-  {
-    "w": "anyoneful",
-    "ipa": "/ˈeniwʌn/",
-    "vi": "bất kỳ ai (đầy, nhiều (tính từ))",
-    "cat": 2
-  },
-  {
-    "w": "anyoneness",
-    "ipa": "/ˈeniwʌn/",
-    "vi": "bất kỳ ai (tính chất, trạng thái)",
-    "cat": 3
-  },
-  {
-    "w": "anyoneity",
-    "ipa": "/ˈeniwʌn/",
-    "vi": "bất kỳ ai (tính/trạng thái (danh từ))",
-    "cat": 4
-  },
-  {
-    "w": "anythings",
-    "ipa": "/ˈeniθɪŋ/",
-    "vi": "bất kỳ điều gì (số nhiều / dạng số ít)",
-    "cat": 5
-  },
-  {
-    "w": "anythinged",
-    "ipa": "/ˈeniθɪŋ/",
-    "vi": "bất kỳ điều gì (dạng quá khứ / phân từ)",
-    "cat": 1
-  },
-  {
-    "w": "anythinging",
-    "ipa": "/ˈeniθɪŋ/",
-    "vi": "bất kỳ điều gì (dạng tiếp diễn / danh động từ)",
-    "cat": 2
-  },
-  {
-    "w": "anythinger",
-    "ipa": "/ˈeniθɪŋ/",
-    "vi": "bất kỳ điều gì (người/vật thực hiện hoặc mức hơn)",
-    "cat": 3
-  },
-  {
-    "w": "anythingly",
-    "ipa": "/ˈeniθɪŋ/",
-    "vi": "bất kỳ điều gì (trạng từ chỉ cách thức)",
-    "cat": 4
-  },
-  {
-    "w": "anythingtion",
-    "ipa": "/ˈeniθɪŋ/",
-    "vi": "bất kỳ điều gì (sự/quá trình (danh từ))",
-    "cat": 5
-  },
-  {
-    "w": "anythingment",
-    "ipa": "/ˈeniθɪŋ/",
-    "vi": "bất kỳ điều gì (sự/kết quả (danh từ))",
-    "cat": 1
-  },
-  {
-    "w": "anythingable",
-    "ipa": "/ˈeniθɪŋ/",
-    "vi": "bất kỳ điều gì (có thể (tính từ))",
-    "cat": 2
-  },
-  {
-    "w": "anythingal",
-    "ipa": "/ˈeniθɪŋ/",
-    "vi": "bất kỳ điều gì (thuộc về (tính từ))",
-    "cat": 3
-  },
-  {
-    "w": "anythingive",
-    "ipa": "/ˈeniθɪŋ/",
-    "vi": "bất kỳ điều gì (có tính chất (tính từ))",
-    "cat": 4
-  },
-  {
-    "w": "anythingless",
-    "ipa": "/ˈeniθɪŋ/",
-    "vi": "bất kỳ điều gì (không có, thiếu (tính từ))",
-    "cat": 5
-  },
-  {
-    "w": "anythingful",
-    "ipa": "/ˈeniθɪŋ/",
-    "vi": "bất kỳ điều gì (đầy, nhiều (tính từ))",
-    "cat": 1
-  },
-  {
-    "w": "anythingness",
-    "ipa": "/ˈeniθɪŋ/",
-    "vi": "bất kỳ điều gì (tính chất, trạng thái)",
-    "cat": 2
-  },
-  {
-    "w": "anythingity",
-    "ipa": "/ˈeniθɪŋ/",
-    "vi": "bất kỳ điều gì (tính/trạng thái (danh từ))",
-    "cat": 3
-  },
-  {
-    "w": "anyways",
-    "ipa": "/ˈeniweɪ/",
-    "vi": "dù sao đi nữa (số nhiều / dạng số ít)",
-    "cat": 4
-  },
-  {
-    "w": "anywayed",
-    "ipa": "/ˈeniweɪ/",
-    "vi": "dù sao đi nữa (dạng quá khứ / phân từ)",
-    "cat": 5
-  },
-  {
-    "w": "anywaying",
-    "ipa": "/ˈeniweɪ/",
-    "vi": "dù sao đi nữa (dạng tiếp diễn / danh động từ)",
-    "cat": 1
-  },
-  {
-    "w": "anywayer",
-    "ipa": "/ˈeniweɪ/",
-    "vi": "dù sao đi nữa (người/vật thực hiện hoặc mức hơn)",
-    "cat": 2
-  },
-  {
-    "w": "anywayly",
-    "ipa": "/ˈeniweɪ/",
-    "vi": "dù sao đi nữa (trạng từ chỉ cách thức)",
-    "cat": 3
-  },
-  {
-    "w": "anywaytion",
-    "ipa": "/ˈeniweɪ/",
-    "vi": "dù sao đi nữa (sự/quá trình (danh từ))",
-    "cat": 4
-  },
-  {
-    "w": "anywayment",
-    "ipa": "/ˈeniweɪ/",
-    "vi": "dù sao đi nữa (sự/kết quả (danh từ))",
-    "cat": 5
-  },
-  {
-    "w": "anywayable",
-    "ipa": "/ˈeniweɪ/",
-    "vi": "dù sao đi nữa (có thể (tính từ))",
-    "cat": 1
-  },
-  {
-    "w": "anywayal",
-    "ipa": "/ˈeniweɪ/",
-    "vi": "dù sao đi nữa (thuộc về (tính từ))",
-    "cat": 2
-  },
-  {
-    "w": "anywayive",
-    "ipa": "/ˈeniweɪ/",
-    "vi": "dù sao đi nữa (có tính chất (tính từ))",
-    "cat": 3
-  },
-  {
-    "w": "anywayless",
-    "ipa": "/ˈeniweɪ/",
-    "vi": "dù sao đi nữa (không có, thiếu (tính từ))",
-    "cat": 4
-  },
-  {
-    "w": "anywayful",
-    "ipa": "/ˈeniweɪ/",
-    "vi": "dù sao đi nữa (đầy, nhiều (tính từ))",
-    "cat": 5
-  },
-  {
-    "w": "anywayness",
-    "ipa": "/ˈeniweɪ/",
-    "vi": "dù sao đi nữa (tính chất, trạng thái)",
-    "cat": 1
-  },
-  {
-    "w": "anywayity",
-    "ipa": "/ˈeniweɪ/",
-    "vi": "dù sao đi nữa (tính/trạng thái (danh từ))",
-    "cat": 2
-  },
-  {
-    "w": "anywheres",
-    "ipa": "/ˈeniweər/",
-    "vi": "bất cứ đâu (số nhiều / dạng số ít)",
-    "cat": 3
-  },
-  {
-    "w": "anywhered",
-    "ipa": "/ˈeniweər/",
-    "vi": "bất cứ đâu (dạng quá khứ / phân từ)",
-    "cat": 4
-  },
-  {
-    "w": "anywhering",
-    "ipa": "/ˈeniweər/",
-    "vi": "bất cứ đâu (dạng tiếp diễn / danh động từ)",
-    "cat": 5
-  },
-  {
-    "w": "anywhereer",
-    "ipa": "/ˈeniweər/",
-    "vi": "bất cứ đâu (người/vật thực hiện hoặc mức hơn)",
-    "cat": 1
-  },
-  {
-    "w": "anywherely",
-    "ipa": "/ˈeniweər/",
-    "vi": "bất cứ đâu (trạng từ chỉ cách thức)",
-    "cat": 2
-  },
-  {
-    "w": "anywheretion",
-    "ipa": "/ˈeniweər/",
-    "vi": "bất cứ đâu (sự/quá trình (danh từ))",
-    "cat": 3
-  },
-  {
-    "w": "anywherement",
-    "ipa": "/ˈeniweər/",
-    "vi": "bất cứ đâu (sự/kết quả (danh từ))",
-    "cat": 4
-  },
-  {
-    "w": "anywherable",
-    "ipa": "/ˈeniweər/",
-    "vi": "bất cứ đâu (có thể (tính từ))",
-    "cat": 5
-  },
-  {
-    "w": "anywhereal",
-    "ipa": "/ˈeniweər/",
-    "vi": "bất cứ đâu (thuộc về (tính từ))",
-    "cat": 1
-  },
-  {
-    "w": "anywherive",
-    "ipa": "/ˈeniweər/",
-    "vi": "bất cứ đâu (có tính chất (tính từ))",
-    "cat": 2
-  },
-  {
-    "w": "anywhereless",
-    "ipa": "/ˈeniweər/",
-    "vi": "bất cứ đâu (không có, thiếu (tính từ))",
-    "cat": 3
-  },
-  {
-    "w": "anywhereful",
-    "ipa": "/ˈeniweər/",
-    "vi": "bất cứ đâu (đầy, nhiều (tính từ))",
-    "cat": 4
-  },
-  {
-    "w": "anywhereness",
-    "ipa": "/ˈeniweər/",
-    "vi": "bất cứ đâu (tính chất, trạng thái)",
-    "cat": 5
-  },
-  {
-    "w": "anywhereity",
-    "ipa": "/ˈeniweər/",
-    "vi": "bất cứ đâu (tính/trạng thái (danh từ))",
-    "cat": 1
-  },
-  {
-    "w": "aparts",
-    "ipa": "/əˈpɑːt/",
-    "vi": "cách xa, tách rời (số nhiều / dạng số ít)",
-    "cat": 2
-  },
-  {
-    "w": "aparted",
-    "ipa": "/əˈpɑːt/",
-    "vi": "cách xa, tách rời (dạng quá khứ / phân từ)",
-    "cat": 3
-  },
-  {
-    "w": "aparting",
-    "ipa": "/əˈpɑːt/",
-    "vi": "cách xa, tách rời (dạng tiếp diễn / danh động từ)",
-    "cat": 4
-  },
-  {
-    "w": "aparter",
-    "ipa": "/əˈpɑːt/",
-    "vi": "cách xa, tách rời (người/vật thực hiện hoặc mức hơn)",
-    "cat": 5
-  },
-  {
-    "w": "apartly",
-    "ipa": "/əˈpɑːt/",
-    "vi": "cách xa, tách rời (trạng từ chỉ cách thức)",
-    "cat": 1
-  },
-  {
-    "w": "aparttion",
-    "ipa": "/əˈpɑːt/",
-    "vi": "cách xa, tách rời (sự/quá trình (danh từ))",
-    "cat": 2
-  },
-  {
-    "w": "apartable",
-    "ipa": "/əˈpɑːt/",
-    "vi": "cách xa, tách rời (có thể (tính từ))",
-    "cat": 3
-  },
-  {
-    "w": "apartal",
-    "ipa": "/əˈpɑːt/",
-    "vi": "cách xa, tách rời (thuộc về (tính từ))",
-    "cat": 4
-  },
-  {
-    "w": "apartive",
-    "ipa": "/əˈpɑːt/",
-    "vi": "cách xa, tách rời (có tính chất (tính từ))",
-    "cat": 5
-  },
-  {
-    "w": "apartless",
-    "ipa": "/əˈpɑːt/",
-    "vi": "cách xa, tách rời (không có, thiếu (tính từ))",
-    "cat": 1
-  },
-  {
-    "w": "apartful",
-    "ipa": "/əˈpɑːt/",
-    "vi": "cách xa, tách rời (đầy, nhiều (tính từ))",
-    "cat": 2
-  },
-  {
-    "w": "apartness",
-    "ipa": "/əˈpɑːt/",
-    "vi": "cách xa, tách rời (tính chất, trạng thái)",
-    "cat": 3
-  },
-  {
-    "w": "apartity",
-    "ipa": "/əˈpɑːt/",
-    "vi": "cách xa, tách rời (tính/trạng thái (danh từ))",
-    "cat": 4
-  },
-  {
-    "w": "apartments",
-    "ipa": "/əˈpɑːtmənt/",
-    "vi": "căn hộ (số nhiều / dạng số ít)",
-    "cat": 5
-  },
-  {
-    "w": "apartmented",
-    "ipa": "/əˈpɑːtmənt/",
-    "vi": "căn hộ (dạng quá khứ / phân từ)",
-    "cat": 1
-  },
-  {
-    "w": "apartmenting",
-    "ipa": "/əˈpɑːtmənt/",
-    "vi": "căn hộ (dạng tiếp diễn / danh động từ)",
-    "cat": 2
-  },
-  {
-    "w": "apartmenter",
-    "ipa": "/əˈpɑːtmənt/",
-    "vi": "căn hộ (người/vật thực hiện hoặc mức hơn)",
-    "cat": 3
-  },
-  {
-    "w": "apartmently",
-    "ipa": "/əˈpɑːtmənt/",
-    "vi": "căn hộ (trạng từ chỉ cách thức)",
-    "cat": 4
-  },
-  {
-    "w": "apartmenttion",
-    "ipa": "/əˈpɑːtmənt/",
-    "vi": "căn hộ (sự/quá trình (danh từ))",
-    "cat": 5
-  },
-  {
-    "w": "apartmentment",
-    "ipa": "/əˈpɑːtmənt/",
-    "vi": "căn hộ (sự/kết quả (danh từ))",
-    "cat": 1
-  },
-  {
-    "w": "apartmentable",
-    "ipa": "/əˈpɑːtmənt/",
-    "vi": "căn hộ (có thể (tính từ))",
-    "cat": 2
-  },
-  {
-    "w": "apartmental",
-    "ipa": "/əˈpɑːtmənt/",
-    "vi": "căn hộ (thuộc về (tính từ))",
-    "cat": 3
-  },
-  {
-    "w": "apartmentive",
-    "ipa": "/əˈpɑːtmənt/",
-    "vi": "căn hộ (có tính chất (tính từ))",
-    "cat": 4
-  },
-  {
-    "w": "apartmentless",
-    "ipa": "/əˈpɑːtmənt/",
-    "vi": "căn hộ (không có, thiếu (tính từ))",
-    "cat": 5
-  },
-  {
-    "w": "apartmentful",
-    "ipa": "/əˈpɑːtmənt/",
-    "vi": "căn hộ (đầy, nhiều (tính từ))",
-    "cat": 1
-  },
-  {
-    "w": "apartmentness",
-    "ipa": "/əˈpɑːtmənt/",
-    "vi": "căn hộ (tính chất, trạng thái)",
-    "cat": 2
-  },
-  {
-    "w": "apartmentity",
-    "ipa": "/əˈpɑːtmənt/",
-    "vi": "căn hộ (tính/trạng thái (danh từ))",
-    "cat": 3
-  },
-  {
-    "w": "apologises",
-    "ipa": "/əˈpɒlədʒaɪz/",
-    "vi": "xin lỗi (số nhiều / dạng số ít)",
-    "cat": 4
-  },
-  {
-    "w": "apologised",
-    "ipa": "/əˈpɒlədʒaɪz/",
-    "vi": "xin lỗi (dạng quá khứ / phân từ)",
-    "cat": 5
-  },
-  {
-    "w": "apologising",
-    "ipa": "/əˈpɒlədʒaɪz/",
-    "vi": "xin lỗi (dạng tiếp diễn / danh động từ)",
-    "cat": 1
-  },
-  {
-    "w": "apologiseer",
-    "ipa": "/əˈpɒlədʒaɪz/",
-    "vi": "xin lỗi (người/vật thực hiện hoặc mức hơn)",
-    "cat": 2
-  },
-  {
-    "w": "apologisely",
-    "ipa": "/əˈpɒlədʒaɪz/",
-    "vi": "xin lỗi (trạng từ chỉ cách thức)",
-    "cat": 3
-  },
-  {
-    "w": "apologisetion",
-    "ipa": "/əˈpɒlədʒaɪz/",
-    "vi": "xin lỗi (sự/quá trình (danh từ))",
-    "cat": 4
-  },
-  {
-    "w": "apologisement",
-    "ipa": "/əˈpɒlədʒaɪz/",
-    "vi": "xin lỗi (sự/kết quả (danh từ))",
-    "cat": 5
-  },
-  {
-    "w": "apologisable",
-    "ipa": "/əˈpɒlədʒaɪz/",
-    "vi": "xin lỗi (có thể (tính từ))",
-    "cat": 1
-  },
-  {
-    "w": "apologiseal",
-    "ipa": "/əˈpɒlədʒaɪz/",
-    "vi": "xin lỗi (thuộc về (tính từ))",
-    "cat": 2
-  },
-  {
-    "w": "apologisive",
-    "ipa": "/əˈpɒlədʒaɪz/",
-    "vi": "xin lỗi (có tính chất (tính từ))",
-    "cat": 3
-  },
-  {
-    "w": "apologiseless",
-    "ipa": "/əˈpɒlədʒaɪz/",
-    "vi": "xin lỗi (không có, thiếu (tính từ))",
-    "cat": 4
-  },
-  {
-    "w": "apologiseful",
-    "ipa": "/əˈpɒlədʒaɪz/",
-    "vi": "xin lỗi (đầy, nhiều (tính từ))",
-    "cat": 5
-  },
-  {
-    "w": "apologiseness",
-    "ipa": "/əˈpɒlədʒaɪz/",
-    "vi": "xin lỗi (tính chất, trạng thái)",
-    "cat": 1
-  },
-  {
-    "w": "apologiseity",
-    "ipa": "/əˈpɒlədʒaɪz/",
-    "vi": "xin lỗi (tính/trạng thái (danh từ))",
-    "cat": 2
-  },
-  {
-    "w": "apparents",
-    "ipa": "/əˈpærənt/",
-    "vi": "rõ ràng, hiển nhiên (số nhiều / dạng số ít)",
-    "cat": 3
-  },
-  {
-    "w": "apparented",
-    "ipa": "/əˈpærənt/",
-    "vi": "rõ ràng, hiển nhiên (dạng quá khứ / phân từ)",
-    "cat": 4
-  },
-  {
-    "w": "apparenting",
-    "ipa": "/əˈpærənt/",
-    "vi": "rõ ràng, hiển nhiên (dạng tiếp diễn / danh động từ)",
-    "cat": 5
-  },
-  {
-    "w": "apparenter",
-    "ipa": "/əˈpærənt/",
-    "vi": "rõ ràng, hiển nhiên (người/vật thực hiện hoặc mức hơn)",
-    "cat": 1
-  },
-  {
-    "w": "apparently",
-    "ipa": "/əˈpærənt/",
-    "vi": "rõ ràng, hiển nhiên (trạng từ chỉ cách thức)",
-    "cat": 2
-  },
-  {
-    "w": "apparenttion",
-    "ipa": "/əˈpærənt/",
-    "vi": "rõ ràng, hiển nhiên (sự/quá trình (danh từ))",
-    "cat": 3
-  },
-  {
-    "w": "apparentment",
-    "ipa": "/əˈpærənt/",
-    "vi": "rõ ràng, hiển nhiên (sự/kết quả (danh từ))",
-    "cat": 4
-  },
-  {
-    "w": "apparentable",
-    "ipa": "/əˈpærənt/",
-    "vi": "rõ ràng, hiển nhiên (có thể (tính từ))",
-    "cat": 5
-  },
-  {
-    "w": "apparental",
-    "ipa": "/əˈpærənt/",
-    "vi": "rõ ràng, hiển nhiên (thuộc về (tính từ))",
-    "cat": 1
-  },
-  {
-    "w": "apparentive",
-    "ipa": "/əˈpærənt/",
-    "vi": "rõ ràng, hiển nhiên (có tính chất (tính từ))",
-    "cat": 2
-  },
-  {
-    "w": "apparentless",
-    "ipa": "/əˈpærənt/",
-    "vi": "rõ ràng, hiển nhiên (không có, thiếu (tính từ))",
-    "cat": 3
-  },
-  {
-    "w": "apparentful",
-    "ipa": "/əˈpærənt/",
-    "vi": "rõ ràng, hiển nhiên (đầy, nhiều (tính từ))",
-    "cat": 4
-  },
-  {
-    "w": "apparentness",
-    "ipa": "/əˈpærənt/",
-    "vi": "rõ ràng, hiển nhiên (tính chất, trạng thái)",
-    "cat": 5
-  },
-  {
-    "w": "apparentity",
-    "ipa": "/əˈpærənt/",
-    "vi": "rõ ràng, hiển nhiên (tính/trạng thái (danh từ))",
-    "cat": 1
-  },
-  {
-    "w": "appeals",
-    "ipa": "/əˈpiːl/",
-    "vi": "hấp dẫn, lời kêu gọi (số nhiều / dạng số ít)",
-    "cat": 2
-  },
-  {
-    "w": "appealed",
-    "ipa": "/əˈpiːl/",
-    "vi": "hấp dẫn, lời kêu gọi (dạng quá khứ / phân từ)",
-    "cat": 3
-  },
-  {
-    "w": "appealing",
-    "ipa": "/əˈpiːl/",
-    "vi": "hấp dẫn, lời kêu gọi (dạng tiếp diễn / danh động từ)",
-    "cat": 4
-  },
-  {
-    "w": "appealer",
-    "ipa": "/əˈpiːl/",
-    "vi": "hấp dẫn, lời kêu gọi (người/vật thực hiện hoặc mức hơn)",
-    "cat": 5
-  },
-  {
-    "w": "appeally",
-    "ipa": "/əˈpiːl/",
-    "vi": "hấp dẫn, lời kêu gọi (trạng từ chỉ cách thức)",
-    "cat": 1
-  },
-  {
-    "w": "appealtion",
-    "ipa": "/əˈpiːl/",
-    "vi": "hấp dẫn, lời kêu gọi (sự/quá trình (danh từ))",
-    "cat": 2
-  },
-  {
-    "w": "appealment",
-    "ipa": "/əˈpiːl/",
-    "vi": "hấp dẫn, lời kêu gọi (sự/kết quả (danh từ))",
-    "cat": 3
-  },
-  {
-    "w": "appealable",
-    "ipa": "/əˈpiːl/",
-    "vi": "hấp dẫn, lời kêu gọi (có thể (tính từ))",
-    "cat": 4
-  },
-  {
-    "w": "appealal",
-    "ipa": "/əˈpiːl/",
-    "vi": "hấp dẫn, lời kêu gọi (thuộc về (tính từ))",
-    "cat": 5
-  },
-  {
-    "w": "appealive",
-    "ipa": "/əˈpiːl/",
-    "vi": "hấp dẫn, lời kêu gọi (có tính chất (tính từ))",
-    "cat": 1
-  },
-  {
-    "w": "appealless",
-    "ipa": "/əˈpiːl/",
-    "vi": "hấp dẫn, lời kêu gọi (không có, thiếu (tính từ))",
-    "cat": 2
-  },
-  {
-    "w": "appealful",
-    "ipa": "/əˈpiːl/",
-    "vi": "hấp dẫn, lời kêu gọi (đầy, nhiều (tính từ))",
-    "cat": 3
-  },
-  {
-    "w": "appealness",
-    "ipa": "/əˈpiːl/",
-    "vi": "hấp dẫn, lời kêu gọi (tính chất, trạng thái)",
-    "cat": 4
-  },
-  {
-    "w": "appeality",
-    "ipa": "/əˈpiːl/",
-    "vi": "hấp dẫn, lời kêu gọi (tính/trạng thái (danh từ))",
-    "cat": 5
-  },
-  {
-    "w": "appears",
-    "ipa": "/əˈpɪər/",
-    "vi": "xuất hiện, dường như (số nhiều / dạng số ít)",
-    "cat": 1
-  },
-  {
-    "w": "appeared",
-    "ipa": "/əˈpɪər/",
-    "vi": "xuất hiện, dường như (dạng quá khứ / phân từ)",
-    "cat": 2
-  },
-  {
-    "w": "appearing",
-    "ipa": "/əˈpɪər/",
-    "vi": "xuất hiện, dường như (dạng tiếp diễn / danh động từ)",
-    "cat": 3
-  },
-  {
-    "w": "appearer",
-    "ipa": "/əˈpɪər/",
-    "vi": "xuất hiện, dường như (người/vật thực hiện hoặc mức hơn)",
-    "cat": 4
-  },
-  {
-    "w": "appearly",
-    "ipa": "/əˈpɪər/",
-    "vi": "xuất hiện, dường như (trạng từ chỉ cách thức)",
-    "cat": 5
-  },
-  {
-    "w": "appeartion",
-    "ipa": "/əˈpɪər/",
-    "vi": "xuất hiện, dường như (sự/quá trình (danh từ))",
-    "cat": 1
-  },
-  {
-    "w": "appearment",
-    "ipa": "/əˈpɪər/",
-    "vi": "xuất hiện, dường như (sự/kết quả (danh từ))",
-    "cat": 2
-  },
-  {
-    "w": "appearable",
-    "ipa": "/əˈpɪər/",
-    "vi": "xuất hiện, dường như (có thể (tính từ))",
-    "cat": 3
-  },
-  {
-    "w": "appearal",
-    "ipa": "/əˈpɪər/",
-    "vi": "xuất hiện, dường như (thuộc về (tính từ))",
-    "cat": 4
-  },
-  {
-    "w": "appearive",
-    "ipa": "/əˈpɪər/",
-    "vi": "xuất hiện, dường như (có tính chất (tính từ))",
-    "cat": 5
-  },
-  {
-    "w": "appearless",
-    "ipa": "/əˈpɪər/",
-    "vi": "xuất hiện, dường như (không có, thiếu (tính từ))",
-    "cat": 1
-  },
-  {
-    "w": "appearful",
-    "ipa": "/əˈpɪər/",
-    "vi": "xuất hiện, dường như (đầy, nhiều (tính từ))",
-    "cat": 2
-  },
-  {
-    "w": "appearness",
-    "ipa": "/əˈpɪər/",
-    "vi": "xuất hiện, dường như (tính chất, trạng thái)",
-    "cat": 3
-  },
-  {
-    "w": "appearity",
-    "ipa": "/əˈpɪər/",
-    "vi": "xuất hiện, dường như (tính/trạng thái (danh từ))",
-    "cat": 4
-  },
-  {
-    "w": "apples",
-    "ipa": "/ˈæpəl/",
-    "vi": "quả táo (số nhiều / dạng số ít)",
-    "cat": 5
-  },
-  {
-    "w": "appled",
-    "ipa": "/ˈæpəl/",
-    "vi": "quả táo (dạng quá khứ / phân từ)",
-    "cat": 1
-  },
-  {
-    "w": "appling",
-    "ipa": "/ˈæpəl/",
-    "vi": "quả táo (dạng tiếp diễn / danh động từ)",
-    "cat": 2
-  },
-  {
-    "w": "appleer",
-    "ipa": "/ˈæpəl/",
-    "vi": "quả táo (người/vật thực hiện hoặc mức hơn)",
-    "cat": 3
-  },
-  {
-    "w": "applely",
-    "ipa": "/ˈæpəl/",
-    "vi": "quả táo (trạng từ chỉ cách thức)",
-    "cat": 4
-  },
-  {
-    "w": "appletion",
-    "ipa": "/ˈæpəl/",
-    "vi": "quả táo (sự/quá trình (danh từ))",
-    "cat": 5
-  },
-  {
-    "w": "applement",
-    "ipa": "/ˈæpəl/",
-    "vi": "quả táo (sự/kết quả (danh từ))",
-    "cat": 1
-  },
-  {
-    "w": "applable",
-    "ipa": "/ˈæpəl/",
-    "vi": "quả táo (có thể (tính từ))",
-    "cat": 2
-  },
-  {
-    "w": "appleal",
-    "ipa": "/ˈæpəl/",
-    "vi": "quả táo (thuộc về (tính từ))",
-    "cat": 3
-  },
-  {
-    "w": "applive",
-    "ipa": "/ˈæpəl/",
-    "vi": "quả táo (có tính chất (tính từ))",
-    "cat": 4
-  },
-  {
-    "w": "appleless",
-    "ipa": "/ˈæpəl/",
-    "vi": "quả táo (không có, thiếu (tính từ))",
-    "cat": 5
-  },
-  {
-    "w": "appleful",
-    "ipa": "/ˈæpəl/",
-    "vi": "quả táo (đầy, nhiều (tính từ))",
-    "cat": 1
-  },
-  {
-    "w": "appleness",
-    "ipa": "/ˈæpəl/",
-    "vi": "quả táo (tính chất, trạng thái)",
-    "cat": 2
-  },
-  {
-    "w": "appleity",
-    "ipa": "/ˈæpəl/",
-    "vi": "quả táo (tính/trạng thái (danh từ))",
-    "cat": 3
-  },
-  {
-    "w": "applications",
-    "ipa": "/ˌæplɪˈkeɪʃən/",
-    "vi": "ứng dụng, đơn đăng ký (số nhiều / dạng số ít)",
-    "cat": 4
-  },
-  {
-    "w": "applicationed",
-    "ipa": "/ˌæplɪˈkeɪʃən/",
-    "vi": "ứng dụng, đơn đăng ký (dạng quá khứ / phân từ)",
-    "cat": 5
-  },
-  {
-    "w": "applicationing",
-    "ipa": "/ˌæplɪˈkeɪʃən/",
-    "vi": "ứng dụng, đơn đăng ký (dạng tiếp diễn / danh động từ)",
-    "cat": 1
-  },
-  {
-    "w": "applicationer",
-    "ipa": "/ˌæplɪˈkeɪʃən/",
-    "vi": "ứng dụng, đơn đăng ký (người/vật thực hiện hoặc mức hơn)",
-    "cat": 2
-  },
-  {
-    "w": "applicationly",
-    "ipa": "/ˌæplɪˈkeɪʃən/",
-    "vi": "ứng dụng, đơn đăng ký (trạng từ chỉ cách thức)",
-    "cat": 3
-  },
-  {
-    "w": "applicational",
-    "ipa": "/ˌæplɪˈkeɪʃən/",
-    "vi": "ứng dụng, đơn đăng ký (thuộc về (tính từ))",
-    "cat": 4
-  },
-  {
-    "w": "applicationive",
-    "ipa": "/ˌæplɪˈkeɪʃən/",
-    "vi": "ứng dụng, đơn đăng ký (có tính chất (tính từ))",
-    "cat": 5
-  },
-  {
-    "w": "applicationful",
-    "ipa": "/ˌæplɪˈkeɪʃən/",
-    "vi": "ứng dụng, đơn đăng ký (đầy, nhiều (tính từ))",
-    "cat": 1
-  },
-  {
-    "w": "applicationity",
-    "ipa": "/ˌæplɪˈkeɪʃən/",
-    "vi": "ứng dụng, đơn đăng ký (tính/trạng thái (danh từ))",
-    "cat": 2
-  },
-  {
-    "w": "applis",
-    "ipa": "/əˈplaɪ/",
-    "vi": "áp dụng, ứng tuyển (số nhiều / dạng số ít)",
-    "cat": 3
-  },
-  {
-    "w": "applied",
-    "ipa": "/əˈplaɪ/",
-    "vi": "áp dụng, ứng tuyển (dạng quá khứ / phân từ)",
-    "cat": 4
-  },
-  {
-    "w": "applying",
-    "ipa": "/əˈplaɪ/",
-    "vi": "áp dụng, ứng tuyển (dạng tiếp diễn / danh động từ)",
-    "cat": 5
-  },
-  {
-    "w": "applier",
-    "ipa": "/əˈplaɪ/",
-    "vi": "áp dụng, ứng tuyển (người/vật thực hiện hoặc mức hơn)",
-    "cat": 1
-  },
-  {
-    "w": "applily",
-    "ipa": "/əˈplaɪ/",
-    "vi": "áp dụng, ứng tuyển (trạng từ chỉ cách thức)",
-    "cat": 2
-  },
-  {
-    "w": "applytion",
-    "ipa": "/əˈplaɪ/",
-    "vi": "áp dụng, ứng tuyển (sự/quá trình (danh từ))",
-    "cat": 3
-  },
-  {
-    "w": "applyment",
-    "ipa": "/əˈplaɪ/",
-    "vi": "áp dụng, ứng tuyển (sự/kết quả (danh từ))",
-    "cat": 4
-  },
-  {
-    "w": "applyable",
-    "ipa": "/əˈplaɪ/",
-    "vi": "áp dụng, ứng tuyển (có thể (tính từ))",
-    "cat": 5
-  },
-  {
-    "w": "applyal",
-    "ipa": "/əˈplaɪ/",
-    "vi": "áp dụng, ứng tuyển (thuộc về (tính từ))",
-    "cat": 1
-  },
-  {
-    "w": "applyive",
-    "ipa": "/əˈplaɪ/",
-    "vi": "áp dụng, ứng tuyển (có tính chất (tính từ))",
-    "cat": 2
-  },
-  {
-    "w": "applyless",
-    "ipa": "/əˈplaɪ/",
-    "vi": "áp dụng, ứng tuyển (không có, thiếu (tính từ))",
-    "cat": 3
-  },
-  {
-    "w": "applyful",
-    "ipa": "/əˈplaɪ/",
-    "vi": "áp dụng, ứng tuyển (đầy, nhiều (tính từ))",
-    "cat": 4
-  },
-  {
-    "w": "appliness",
-    "ipa": "/əˈplaɪ/",
-    "vi": "áp dụng, ứng tuyển (tính chất, trạng thái)",
-    "cat": 5
-  },
-  {
-    "w": "applyity",
-    "ipa": "/əˈplaɪ/",
-    "vi": "áp dụng, ứng tuyển (tính/trạng thái (danh từ))",
-    "cat": 1
-  },
-  {
-    "w": "appoints",
-    "ipa": "/əˈpɔɪnt/",
-    "vi": "bổ nhiệm, chỉ định (số nhiều / dạng số ít)",
-    "cat": 2
-  },
-  {
-    "w": "appointed",
-    "ipa": "/əˈpɔɪnt/",
-    "vi": "bổ nhiệm, chỉ định (dạng quá khứ / phân từ)",
-    "cat": 3
-  },
-  {
-    "w": "appointing",
-    "ipa": "/əˈpɔɪnt/",
-    "vi": "bổ nhiệm, chỉ định (dạng tiếp diễn / danh động từ)",
-    "cat": 4
-  },
-  {
-    "w": "appointer",
-    "ipa": "/əˈpɔɪnt/",
-    "vi": "bổ nhiệm, chỉ định (người/vật thực hiện hoặc mức hơn)",
-    "cat": 5
-  },
-  {
-    "w": "appointly",
-    "ipa": "/əˈpɔɪnt/",
-    "vi": "bổ nhiệm, chỉ định (trạng từ chỉ cách thức)",
-    "cat": 1
-  },
-  {
-    "w": "appointtion",
-    "ipa": "/əˈpɔɪnt/",
-    "vi": "bổ nhiệm, chỉ định (sự/quá trình (danh từ))",
-    "cat": 2
-  },
-  {
-    "w": "appointment",
-    "ipa": "/əˈpɔɪnt/",
-    "vi": "bổ nhiệm, chỉ định (sự/kết quả (danh từ))",
-    "cat": 3
-  },
-  {
-    "w": "appointable",
-    "ipa": "/əˈpɔɪnt/",
-    "vi": "bổ nhiệm, chỉ định (có thể (tính từ))",
-    "cat": 4
-  },
-  {
-    "w": "appointal",
-    "ipa": "/əˈpɔɪnt/",
-    "vi": "bổ nhiệm, chỉ định (thuộc về (tính từ))",
-    "cat": 5
-  },
-  {
-    "w": "appointive",
-    "ipa": "/əˈpɔɪnt/",
-    "vi": "bổ nhiệm, chỉ định (có tính chất (tính từ))",
-    "cat": 1
-  },
-  {
-    "w": "appointless",
-    "ipa": "/əˈpɔɪnt/",
-    "vi": "bổ nhiệm, chỉ định (không có, thiếu (tính từ))",
-    "cat": 2
-  },
-  {
-    "w": "appointful",
-    "ipa": "/əˈpɔɪnt/",
-    "vi": "bổ nhiệm, chỉ định (đầy, nhiều (tính từ))",
-    "cat": 3
-  },
-  {
-    "w": "appointness",
-    "ipa": "/əˈpɔɪnt/",
-    "vi": "bổ nhiệm, chỉ định (tính chất, trạng thái)",
-    "cat": 4
-  },
-  {
-    "w": "appointity",
-    "ipa": "/əˈpɔɪnt/",
-    "vi": "bổ nhiệm, chỉ định (tính/trạng thái (danh từ))",
-    "cat": 5
-  },
-  {
-    "w": "appreciates",
-    "ipa": "/əˈpriːʃieɪt/",
-    "vi": "trân trọng, cảm kích (số nhiều / dạng số ít)",
-    "cat": 1
-  },
-  {
-    "w": "appreciated",
-    "ipa": "/əˈpriːʃieɪt/",
-    "vi": "trân trọng, cảm kích (dạng quá khứ / phân từ)",
-    "cat": 2
-  },
-  {
-    "w": "appreciating",
-    "ipa": "/əˈpriːʃieɪt/",
-    "vi": "trân trọng, cảm kích (dạng tiếp diễn / danh động từ)",
-    "cat": 3
-  },
-  {
-    "w": "appreciateer",
-    "ipa": "/əˈpriːʃieɪt/",
-    "vi": "trân trọng, cảm kích (người/vật thực hiện hoặc mức hơn)",
-    "cat": 4
-  },
-  {
-    "w": "appreciately",
-    "ipa": "/əˈpriːʃieɪt/",
-    "vi": "trân trọng, cảm kích (trạng từ chỉ cách thức)",
-    "cat": 5
-  },
-  {
-    "w": "appreciatetion",
-    "ipa": "/əˈpriːʃieɪt/",
-    "vi": "trân trọng, cảm kích (sự/quá trình (danh từ))",
-    "cat": 1
-  },
-  {
-    "w": "appreciatement",
-    "ipa": "/əˈpriːʃieɪt/",
-    "vi": "trân trọng, cảm kích (sự/kết quả (danh từ))",
-    "cat": 2
-  },
-  {
-    "w": "appreciatable",
-    "ipa": "/əˈpriːʃieɪt/",
-    "vi": "trân trọng, cảm kích (có thể (tính từ))",
-    "cat": 3
-  },
-  {
-    "w": "appreciateal",
-    "ipa": "/əˈpriːʃieɪt/",
-    "vi": "trân trọng, cảm kích (thuộc về (tính từ))",
-    "cat": 4
-  },
-  {
-    "w": "appreciative",
-    "ipa": "/əˈpriːʃieɪt/",
-    "vi": "trân trọng, cảm kích (có tính chất (tính từ))",
-    "cat": 5
-  },
-  {
-    "w": "appreciateless",
-    "ipa": "/əˈpriːʃieɪt/",
-    "vi": "trân trọng, cảm kích (không có, thiếu (tính từ))",
-    "cat": 1
-  },
-  {
-    "w": "appreciateful",
-    "ipa": "/əˈpriːʃieɪt/",
-    "vi": "trân trọng, cảm kích (đầy, nhiều (tính từ))",
-    "cat": 2
-  },
-  {
-    "w": "appreciateness",
-    "ipa": "/əˈpriːʃieɪt/",
-    "vi": "trân trọng, cảm kích (tính chất, trạng thái)",
-    "cat": 3
-  },
-  {
-    "w": "appreciateity",
-    "ipa": "/əˈpriːʃieɪt/",
-    "vi": "trân trọng, cảm kích (tính/trạng thái (danh từ))",
-    "cat": 4
-  },
-  {
-    "w": "approachs",
-    "ipa": "/əˈprəʊtʃ/",
-    "vi": "tiếp cận, phương pháp (số nhiều / dạng số ít)",
-    "cat": 5
-  },
-  {
-    "w": "approached",
-    "ipa": "/əˈprəʊtʃ/",
-    "vi": "tiếp cận, phương pháp (dạng quá khứ / phân từ)",
-    "cat": 1
-  },
-  {
-    "w": "approaching",
-    "ipa": "/əˈprəʊtʃ/",
-    "vi": "tiếp cận, phương pháp (dạng tiếp diễn / danh động từ)",
-    "cat": 2
-  },
-  {
-    "w": "approacher",
-    "ipa": "/əˈprəʊtʃ/",
-    "vi": "tiếp cận, phương pháp (người/vật thực hiện hoặc mức hơn)",
-    "cat": 3
-  },
-  {
-    "w": "approachly",
-    "ipa": "/əˈprəʊtʃ/",
-    "vi": "tiếp cận, phương pháp (trạng từ chỉ cách thức)",
-    "cat": 4
-  },
-  {
-    "w": "approachtion",
-    "ipa": "/əˈprəʊtʃ/",
-    "vi": "tiếp cận, phương pháp (sự/quá trình (danh từ))",
-    "cat": 5
-  },
-  {
-    "w": "approachment",
-    "ipa": "/əˈprəʊtʃ/",
-    "vi": "tiếp cận, phương pháp (sự/kết quả (danh từ))",
-    "cat": 1
-  },
-  {
-    "w": "approachable",
-    "ipa": "/əˈprəʊtʃ/",
-    "vi": "tiếp cận, phương pháp (có thể (tính từ))",
-    "cat": 2
-  },
-  {
-    "w": "approachal",
-    "ipa": "/əˈprəʊtʃ/",
-    "vi": "tiếp cận, phương pháp (thuộc về (tính từ))",
-    "cat": 3
-  },
-  {
-    "w": "approachive",
-    "ipa": "/əˈprəʊtʃ/",
-    "vi": "tiếp cận, phương pháp (có tính chất (tính từ))",
-    "cat": 4
-  },
-  {
-    "w": "approachless",
-    "ipa": "/əˈprəʊtʃ/",
-    "vi": "tiếp cận, phương pháp (không có, thiếu (tính từ))",
-    "cat": 5
-  },
-  {
-    "w": "approachful",
-    "ipa": "/əˈprəʊtʃ/",
-    "vi": "tiếp cận, phương pháp (đầy, nhiều (tính từ))",
-    "cat": 1
-  },
-  {
-    "w": "approachness",
-    "ipa": "/əˈprəʊtʃ/",
-    "vi": "tiếp cận, phương pháp (tính chất, trạng thái)",
-    "cat": 2
-  },
-  {
-    "w": "approachity",
-    "ipa": "/əˈprəʊtʃ/",
-    "vi": "tiếp cận, phương pháp (tính/trạng thái (danh từ))",
-    "cat": 3
-  },
-  {
-    "w": "appropriates",
-    "ipa": "/əˈprəʊpriət/",
-    "vi": "thích hợp, phù hợp (số nhiều / dạng số ít)",
-    "cat": 4
-  },
-  {
-    "w": "appropriated",
-    "ipa": "/əˈprəʊpriət/",
-    "vi": "thích hợp, phù hợp (dạng quá khứ / phân từ)",
-    "cat": 5
-  },
-  {
-    "w": "appropriating",
-    "ipa": "/əˈprəʊpriət/",
-    "vi": "thích hợp, phù hợp (dạng tiếp diễn / danh động từ)",
-    "cat": 1
-  },
-  {
-    "w": "appropriateer",
-    "ipa": "/əˈprəʊpriət/",
-    "vi": "thích hợp, phù hợp (người/vật thực hiện hoặc mức hơn)",
-    "cat": 2
-  },
-  {
-    "w": "appropriately",
-    "ipa": "/əˈprəʊpriət/",
-    "vi": "thích hợp, phù hợp (trạng từ chỉ cách thức)",
-    "cat": 3
-  },
-  {
-    "w": "appropriatable",
-    "ipa": "/əˈprəʊpriət/",
-    "vi": "thích hợp, phù hợp (có thể (tính từ))",
-    "cat": 4
-  },
-  {
-    "w": "appropriateal",
-    "ipa": "/əˈprəʊpriət/",
-    "vi": "thích hợp, phù hợp (thuộc về (tính từ))",
-    "cat": 5
-  },
-  {
-    "w": "appropriative",
-    "ipa": "/əˈprəʊpriət/",
-    "vi": "thích hợp, phù hợp (có tính chất (tính từ))",
-    "cat": 1
-  },
-  {
-    "w": "appropriateful",
-    "ipa": "/əˈprəʊpriət/",
-    "vi": "thích hợp, phù hợp (đầy, nhiều (tính từ))",
-    "cat": 2
-  },
-  {
-    "w": "appropriateity",
-    "ipa": "/əˈprəʊpriət/",
-    "vi": "thích hợp, phù hợp (tính/trạng thái (danh từ))",
-    "cat": 3
-  },
-  {
-    "w": "approves",
-    "ipa": "/əˈpruːv/",
-    "vi": "chấp thuận, phê duyệt (số nhiều / dạng số ít)",
-    "cat": 4
-  },
-  {
-    "w": "approved",
-    "ipa": "/əˈpruːv/",
-    "vi": "chấp thuận, phê duyệt (dạng quá khứ / phân từ)",
-    "cat": 5
-  },
-  {
-    "w": "approving",
-    "ipa": "/əˈpruːv/",
-    "vi": "chấp thuận, phê duyệt (dạng tiếp diễn / danh động từ)",
-    "cat": 1
-  },
-  {
-    "w": "approveer",
-    "ipa": "/əˈpruːv/",
-    "vi": "chấp thuận, phê duyệt (người/vật thực hiện hoặc mức hơn)",
-    "cat": 2
-  },
-  {
-    "w": "approvely",
-    "ipa": "/əˈpruːv/",
-    "vi": "chấp thuận, phê duyệt (trạng từ chỉ cách thức)",
-    "cat": 3
-  },
-  {
-    "w": "approvetion",
-    "ipa": "/əˈpruːv/",
-    "vi": "chấp thuận, phê duyệt (sự/quá trình (danh từ))",
-    "cat": 4
-  },
-  {
-    "w": "approvement",
-    "ipa": "/əˈpruːv/",
-    "vi": "chấp thuận, phê duyệt (sự/kết quả (danh từ))",
-    "cat": 5
-  },
-  {
-    "w": "approvable",
-    "ipa": "/əˈpruːv/",
-    "vi": "chấp thuận, phê duyệt (có thể (tính từ))",
-    "cat": 1
-  },
-  {
-    "w": "approveal",
-    "ipa": "/əˈpruːv/",
-    "vi": "chấp thuận, phê duyệt (thuộc về (tính từ))",
-    "cat": 2
-  },
-  {
-    "w": "approvive",
-    "ipa": "/əˈpruːv/",
-    "vi": "chấp thuận, phê duyệt (có tính chất (tính từ))",
-    "cat": 3
-  },
-  {
-    "w": "approveless",
-    "ipa": "/əˈpruːv/",
-    "vi": "chấp thuận, phê duyệt (không có, thiếu (tính từ))",
-    "cat": 4
-  },
-  {
-    "w": "approveful",
-    "ipa": "/əˈpruːv/",
-    "vi": "chấp thuận, phê duyệt (đầy, nhiều (tính từ))",
-    "cat": 5
-  },
-  {
-    "w": "approveness",
-    "ipa": "/əˈpruːv/",
-    "vi": "chấp thuận, phê duyệt (tính chất, trạng thái)",
-    "cat": 1
-  },
-  {
-    "w": "approveity",
-    "ipa": "/əˈpruːv/",
-    "vi": "chấp thuận, phê duyệt (tính/trạng thái (danh từ))",
-    "cat": 2
-  },
-  {
-    "w": "areas",
-    "ipa": "/ˈeəriə/",
-    "vi": "khu vực, lĩnh vực (số nhiều / dạng số ít)",
-    "cat": 3
-  },
-  {
-    "w": "areaed",
-    "ipa": "/ˈeəriə/",
-    "vi": "khu vực, lĩnh vực (dạng quá khứ / phân từ)",
-    "cat": 4
-  },
-  {
-    "w": "areaing",
-    "ipa": "/ˈeəriə/",
-    "vi": "khu vực, lĩnh vực (dạng tiếp diễn / danh động từ)",
-    "cat": 5
-  },
-  {
-    "w": "areaer",
-    "ipa": "/ˈeəriə/",
-    "vi": "khu vực, lĩnh vực (người/vật thực hiện hoặc mức hơn)",
-    "cat": 1
-  },
-  {
-    "w": "arealy",
-    "ipa": "/ˈeəriə/",
-    "vi": "khu vực, lĩnh vực (trạng từ chỉ cách thức)",
-    "cat": 2
-  },
-  {
-    "w": "areation",
-    "ipa": "/ˈeəriə/",
-    "vi": "khu vực, lĩnh vực (sự/quá trình (danh từ))",
-    "cat": 3
-  },
-  {
-    "w": "areament",
-    "ipa": "/ˈeəriə/",
-    "vi": "khu vực, lĩnh vực (sự/kết quả (danh từ))",
-    "cat": 4
-  },
-  {
-    "w": "areaable",
-    "ipa": "/ˈeəriə/",
-    "vi": "khu vực, lĩnh vực (có thể (tính từ))",
-    "cat": 5
-  },
-  {
-    "w": "areaal",
-    "ipa": "/ˈeəriə/",
-    "vi": "khu vực, lĩnh vực (thuộc về (tính từ))",
-    "cat": 1
-  },
-  {
-    "w": "areaive",
-    "ipa": "/ˈeəriə/",
-    "vi": "khu vực, lĩnh vực (có tính chất (tính từ))",
-    "cat": 2
-  },
-  {
-    "w": "arealess",
-    "ipa": "/ˈeəriə/",
-    "vi": "khu vực, lĩnh vực (không có, thiếu (tính từ))",
-    "cat": 3
-  },
-  {
-    "w": "areaful",
-    "ipa": "/ˈeəriə/",
-    "vi": "khu vực, lĩnh vực (đầy, nhiều (tính từ))",
-    "cat": 4
-  },
-  {
-    "w": "areaness",
-    "ipa": "/ˈeəriə/",
-    "vi": "khu vực, lĩnh vực (tính chất, trạng thái)",
-    "cat": 5
-  },
-  {
-    "w": "areaity",
-    "ipa": "/ˈeəriə/",
-    "vi": "khu vực, lĩnh vực (tính/trạng thái (danh từ))",
-    "cat": 1
-  },
-  {
-    "w": "argues",
-    "ipa": "/ˈɑːɡjuː/",
-    "vi": "tranh luận, lý lẽ (số nhiều / dạng số ít)",
-    "cat": 2
-  },
-  {
-    "w": "argued",
-    "ipa": "/ˈɑːɡjuː/",
-    "vi": "tranh luận, lý lẽ (dạng quá khứ / phân từ)",
-    "cat": 3
-  },
-  {
-    "w": "arguing",
-    "ipa": "/ˈɑːɡjuː/",
-    "vi": "tranh luận, lý lẽ (dạng tiếp diễn / danh động từ)",
-    "cat": 4
-  },
-  {
-    "w": "argueer",
-    "ipa": "/ˈɑːɡjuː/",
-    "vi": "tranh luận, lý lẽ (người/vật thực hiện hoặc mức hơn)",
-    "cat": 5
-  },
-  {
-    "w": "arguely",
-    "ipa": "/ˈɑːɡjuː/",
-    "vi": "tranh luận, lý lẽ (trạng từ chỉ cách thức)",
-    "cat": 1
-  },
-  {
-    "w": "arguetion",
-    "ipa": "/ˈɑːɡjuː/",
-    "vi": "tranh luận, lý lẽ (sự/quá trình (danh từ))",
-    "cat": 2
-  },
-  {
-    "w": "arguement",
-    "ipa": "/ˈɑːɡjuː/",
-    "vi": "tranh luận, lý lẽ (sự/kết quả (danh từ))",
-    "cat": 3
-  },
-  {
-    "w": "arguable",
-    "ipa": "/ˈɑːɡjuː/",
-    "vi": "tranh luận, lý lẽ (có thể (tính từ))",
-    "cat": 4
-  },
-  {
-    "w": "argueal",
-    "ipa": "/ˈɑːɡjuː/",
-    "vi": "tranh luận, lý lẽ (thuộc về (tính từ))",
-    "cat": 5
-  },
-  {
-    "w": "arguive",
-    "ipa": "/ˈɑːɡjuː/",
-    "vi": "tranh luận, lý lẽ (có tính chất (tính từ))",
-    "cat": 1
-  },
-  {
-    "w": "argueless",
-    "ipa": "/ˈɑːɡjuː/",
-    "vi": "tranh luận, lý lẽ (không có, thiếu (tính từ))",
-    "cat": 2
-  },
-  {
-    "w": "argueful",
-    "ipa": "/ˈɑːɡjuː/",
-    "vi": "tranh luận, lý lẽ (đầy, nhiều (tính từ))",
-    "cat": 3
-  },
-  {
-    "w": "argueness",
-    "ipa": "/ˈɑːɡjuː/",
-    "vi": "tranh luận, lý lẽ (tính chất, trạng thái)",
-    "cat": 4
-  },
-  {
-    "w": "argueity",
-    "ipa": "/ˈɑːɡjuː/",
-    "vi": "tranh luận, lý lẽ (tính/trạng thái (danh từ))",
-    "cat": 5
-  },
-  {
-    "w": "arguments",
-    "ipa": "/ˈɑːɡjumənt/",
-    "vi": "lập luận, cuộc tranh cãi (số nhiều / dạng số ít)",
-    "cat": 1
-  },
-  {
-    "w": "argumented",
-    "ipa": "/ˈɑːɡjumənt/",
-    "vi": "lập luận, cuộc tranh cãi (dạng quá khứ / phân từ)",
-    "cat": 2
-  },
-  {
-    "w": "argumenting",
-    "ipa": "/ˈɑːɡjumənt/",
-    "vi": "lập luận, cuộc tranh cãi (dạng tiếp diễn / danh động từ)",
-    "cat": 3
-  },
-  {
-    "w": "argumenter",
-    "ipa": "/ˈɑːɡjumənt/",
-    "vi": "lập luận, cuộc tranh cãi (người/vật thực hiện hoặc mức hơn)",
-    "cat": 4
-  },
-  {
-    "w": "argumently",
-    "ipa": "/ˈɑːɡjumənt/",
-    "vi": "lập luận, cuộc tranh cãi (trạng từ chỉ cách thức)",
-    "cat": 5
-  },
-  {
-    "w": "argumenttion",
-    "ipa": "/ˈɑːɡjumənt/",
-    "vi": "lập luận, cuộc tranh cãi (sự/quá trình (danh từ))",
-    "cat": 1
-  },
-  {
-    "w": "argumentment",
-    "ipa": "/ˈɑːɡjumənt/",
-    "vi": "lập luận, cuộc tranh cãi (sự/kết quả (danh từ))",
-    "cat": 2
-  },
-  {
-    "w": "argumentable",
-    "ipa": "/ˈɑːɡjumənt/",
-    "vi": "lập luận, cuộc tranh cãi (có thể (tính từ))",
-    "cat": 3
-  },
-  {
-    "w": "argumental",
-    "ipa": "/ˈɑːɡjumənt/",
-    "vi": "lập luận, cuộc tranh cãi (thuộc về (tính từ))",
-    "cat": 4
-  },
-  {
-    "w": "argumentive",
-    "ipa": "/ˈɑːɡjumənt/",
-    "vi": "lập luận, cuộc tranh cãi (có tính chất (tính từ))",
-    "cat": 5
-  },
-  {
-    "w": "argumentless",
-    "ipa": "/ˈɑːɡjumənt/",
-    "vi": "lập luận, cuộc tranh cãi (không có, thiếu (tính từ))",
-    "cat": 1
-  },
-  {
-    "w": "argumentful",
-    "ipa": "/ˈɑːɡjumənt/",
-    "vi": "lập luận, cuộc tranh cãi (đầy, nhiều (tính từ))",
-    "cat": 2
-  },
-  {
-    "w": "argumentness",
-    "ipa": "/ˈɑːɡjumənt/",
-    "vi": "lập luận, cuộc tranh cãi (tính chất, trạng thái)",
-    "cat": 3
-  },
-  {
-    "w": "argumentity",
-    "ipa": "/ˈɑːɡjumənt/",
-    "vi": "lập luận, cuộc tranh cãi (tính/trạng thái (danh từ))",
-    "cat": 4
-  },
-  {
-    "w": "arises",
-    "ipa": "/əˈraɪz/",
-    "vi": "nảy sinh, phát sinh (số nhiều / dạng số ít)",
-    "cat": 5
-  },
-  {
-    "w": "arised",
-    "ipa": "/əˈraɪz/",
-    "vi": "nảy sinh, phát sinh (dạng quá khứ / phân từ)",
-    "cat": 1
-  },
-  {
-    "w": "arising",
-    "ipa": "/əˈraɪz/",
-    "vi": "nảy sinh, phát sinh (dạng tiếp diễn / danh động từ)",
-    "cat": 2
-  },
-  {
-    "w": "ariseer",
-    "ipa": "/əˈraɪz/",
-    "vi": "nảy sinh, phát sinh (người/vật thực hiện hoặc mức hơn)",
-    "cat": 3
-  },
-  {
-    "w": "arisely",
-    "ipa": "/əˈraɪz/",
-    "vi": "nảy sinh, phát sinh (trạng từ chỉ cách thức)",
-    "cat": 4
-  },
-  {
-    "w": "arisetion",
-    "ipa": "/əˈraɪz/",
-    "vi": "nảy sinh, phát sinh (sự/quá trình (danh từ))",
-    "cat": 5
-  },
-  {
-    "w": "arisement",
-    "ipa": "/əˈraɪz/",
-    "vi": "nảy sinh, phát sinh (sự/kết quả (danh từ))",
-    "cat": 1
-  },
-  {
-    "w": "arisable",
-    "ipa": "/əˈraɪz/",
-    "vi": "nảy sinh, phát sinh (có thể (tính từ))",
-    "cat": 2
-  },
-  {
-    "w": "ariseal",
-    "ipa": "/əˈraɪz/",
-    "vi": "nảy sinh, phát sinh (thuộc về (tính từ))",
-    "cat": 3
-  },
-  {
-    "w": "arisive",
-    "ipa": "/əˈraɪz/",
-    "vi": "nảy sinh, phát sinh (có tính chất (tính từ))",
-    "cat": 4
-  },
-  {
-    "w": "ariseless",
-    "ipa": "/əˈraɪz/",
-    "vi": "nảy sinh, phát sinh (không có, thiếu (tính từ))",
-    "cat": 5
-  },
-  {
-    "w": "ariseful",
-    "ipa": "/əˈraɪz/",
-    "vi": "nảy sinh, phát sinh (đầy, nhiều (tính từ))",
-    "cat": 1
-  },
-  {
-    "w": "ariseness",
-    "ipa": "/əˈraɪz/",
-    "vi": "nảy sinh, phát sinh (tính chất, trạng thái)",
-    "cat": 2
-  },
-  {
-    "w": "ariseity",
-    "ipa": "/əˈraɪz/",
-    "vi": "nảy sinh, phát sinh (tính/trạng thái (danh từ))",
-    "cat": 3
-  },
-  {
-    "w": "arms",
-    "ipa": "/ɑːm/",
-    "vi": "cánh tay, vũ khí (số nhiều / dạng số ít)",
-    "cat": 4
-  },
-  {
-    "w": "armed",
-    "ipa": "/ɑːm/",
-    "vi": "cánh tay, vũ khí (dạng quá khứ / phân từ)",
-    "cat": 5
-  },
-  {
-    "w": "arming",
-    "ipa": "/ɑːm/",
-    "vi": "cánh tay, vũ khí (dạng tiếp diễn / danh động từ)",
-    "cat": 1
-  },
-  {
-    "w": "armer",
-    "ipa": "/ɑːm/",
-    "vi": "cánh tay, vũ khí (người/vật thực hiện hoặc mức hơn)",
-    "cat": 2
-  },
-  {
-    "w": "armly",
-    "ipa": "/ɑːm/",
-    "vi": "cánh tay, vũ khí (trạng từ chỉ cách thức)",
-    "cat": 3
-  },
-  {
-    "w": "armtion",
-    "ipa": "/ɑːm/",
-    "vi": "cánh tay, vũ khí (sự/quá trình (danh từ))",
-    "cat": 4
-  },
-  {
-    "w": "armment",
-    "ipa": "/ɑːm/",
-    "vi": "cánh tay, vũ khí (sự/kết quả (danh từ))",
-    "cat": 5
-  },
-  {
-    "w": "armable",
-    "ipa": "/ɑːm/",
-    "vi": "cánh tay, vũ khí (có thể (tính từ))",
-    "cat": 1
-  },
-  {
-    "w": "armal",
-    "ipa": "/ɑːm/",
-    "vi": "cánh tay, vũ khí (thuộc về (tính từ))",
-    "cat": 2
-  },
-  {
-    "w": "armive",
-    "ipa": "/ɑːm/",
-    "vi": "cánh tay, vũ khí (có tính chất (tính từ))",
-    "cat": 3
-  },
-  {
-    "w": "armless",
-    "ipa": "/ɑːm/",
-    "vi": "cánh tay, vũ khí (không có, thiếu (tính từ))",
-    "cat": 4
-  },
-  {
-    "w": "armful",
-    "ipa": "/ɑːm/",
-    "vi": "cánh tay, vũ khí (đầy, nhiều (tính từ))",
-    "cat": 5
-  },
-  {
-    "w": "armness",
-    "ipa": "/ɑːm/",
-    "vi": "cánh tay, vũ khí (tính chất, trạng thái)",
-    "cat": 1
-  },
-  {
-    "w": "armity",
-    "ipa": "/ɑːm/",
-    "vi": "cánh tay, vũ khí (tính/trạng thái (danh từ))",
-    "cat": 2
-  },
-  {
-    "w": "armis",
-    "ipa": "/ˈɑːmi/",
-    "vi": "quân đội (số nhiều / dạng số ít)",
-    "cat": 3
-  },
-  {
-    "w": "armied",
-    "ipa": "/ˈɑːmi/",
-    "vi": "quân đội (dạng quá khứ / phân từ)",
-    "cat": 4
-  },
-  {
-    "w": "armying",
-    "ipa": "/ˈɑːmi/",
-    "vi": "quân đội (dạng tiếp diễn / danh động từ)",
-    "cat": 5
-  },
-  {
-    "w": "armier",
-    "ipa": "/ˈɑːmi/",
-    "vi": "quân đội (người/vật thực hiện hoặc mức hơn)",
-    "cat": 1
-  },
-  {
-    "w": "armily",
-    "ipa": "/ˈɑːmi/",
-    "vi": "quân đội (trạng từ chỉ cách thức)",
-    "cat": 2
-  },
-  {
-    "w": "armytion",
-    "ipa": "/ˈɑːmi/",
-    "vi": "quân đội (sự/quá trình (danh từ))",
-    "cat": 3
-  },
-  {
-    "w": "armyment",
-    "ipa": "/ˈɑːmi/",
-    "vi": "quân đội (sự/kết quả (danh từ))",
-    "cat": 4
-  },
-  {
-    "w": "armyable",
-    "ipa": "/ˈɑːmi/",
-    "vi": "quân đội (có thể (tính từ))",
-    "cat": 5
-  },
-  {
-    "w": "armyal",
-    "ipa": "/ˈɑːmi/",
-    "vi": "quân đội (thuộc về (tính từ))",
-    "cat": 1
-  },
-  {
-    "w": "armyive",
-    "ipa": "/ˈɑːmi/",
-    "vi": "quân đội (có tính chất (tính từ))",
-    "cat": 2
-  },
-  {
-    "w": "armyless",
-    "ipa": "/ˈɑːmi/",
-    "vi": "quân đội (không có, thiếu (tính từ))",
-    "cat": 3
-  },
-  {
-    "w": "armyful",
-    "ipa": "/ˈɑːmi/",
-    "vi": "quân đội (đầy, nhiều (tính từ))",
-    "cat": 4
-  },
-  {
-    "w": "arminess",
-    "ipa": "/ˈɑːmi/",
-    "vi": "quân đội (tính chất, trạng thái)",
-    "cat": 5
-  },
-  {
-    "w": "armyity",
-    "ipa": "/ˈɑːmi/",
-    "vi": "quân đội (tính/trạng thái (danh từ))",
-    "cat": 1
-  },
-  {
-    "w": "arounds",
-    "ipa": "/əˈraʊnd/",
-    "vi": "xung quanh, khoảng (số nhiều / dạng số ít)",
-    "cat": 2
-  },
-  {
-    "w": "arounded",
-    "ipa": "/əˈraʊnd/",
-    "vi": "xung quanh, khoảng (dạng quá khứ / phân từ)",
-    "cat": 3
-  },
-  {
-    "w": "arounding",
-    "ipa": "/əˈraʊnd/",
-    "vi": "xung quanh, khoảng (dạng tiếp diễn / danh động từ)",
-    "cat": 4
-  },
-  {
-    "w": "arounder",
-    "ipa": "/əˈraʊnd/",
-    "vi": "xung quanh, khoảng (người/vật thực hiện hoặc mức hơn)",
-    "cat": 5
-  },
-  {
-    "w": "aroundly",
-    "ipa": "/əˈraʊnd/",
-    "vi": "xung quanh, khoảng (trạng từ chỉ cách thức)",
-    "cat": 1
-  },
-  {
-    "w": "aroundtion",
-    "ipa": "/əˈraʊnd/",
-    "vi": "xung quanh, khoảng (sự/quá trình (danh từ))",
-    "cat": 2
-  },
-  {
-    "w": "aroundment",
-    "ipa": "/əˈraʊnd/",
-    "vi": "xung quanh, khoảng (sự/kết quả (danh từ))",
-    "cat": 3
-  },
-  {
-    "w": "aroundable",
-    "ipa": "/əˈraʊnd/",
-    "vi": "xung quanh, khoảng (có thể (tính từ))",
-    "cat": 4
-  },
-  {
-    "w": "aroundal",
-    "ipa": "/əˈraʊnd/",
-    "vi": "xung quanh, khoảng (thuộc về (tính từ))",
-    "cat": 5
-  },
-  {
-    "w": "aroundive",
-    "ipa": "/əˈraʊnd/",
-    "vi": "xung quanh, khoảng (có tính chất (tính từ))",
-    "cat": 1
-  },
-  {
-    "w": "aroundless",
-    "ipa": "/əˈraʊnd/",
-    "vi": "xung quanh, khoảng (không có, thiếu (tính từ))",
-    "cat": 2
-  },
-  {
-    "w": "aroundful",
-    "ipa": "/əˈraʊnd/",
-    "vi": "xung quanh, khoảng (đầy, nhiều (tính từ))",
-    "cat": 3
-  },
-  {
-    "w": "aroundness",
-    "ipa": "/əˈraʊnd/",
-    "vi": "xung quanh, khoảng (tính chất, trạng thái)",
-    "cat": 4
-  },
-  {
-    "w": "aroundity",
-    "ipa": "/əˈraʊnd/",
-    "vi": "xung quanh, khoảng (tính/trạng thái (danh từ))",
-    "cat": 5
-  },
-  {
-    "w": "arranges",
-    "ipa": "/əˈreɪndʒ/",
-    "vi": "sắp xếp, bố trí (số nhiều / dạng số ít)",
-    "cat": 1
-  },
-  {
-    "w": "arranged",
-    "ipa": "/əˈreɪndʒ/",
-    "vi": "sắp xếp, bố trí (dạng quá khứ / phân từ)",
-    "cat": 2
-  },
-  {
-    "w": "arranging",
-    "ipa": "/əˈreɪndʒ/",
-    "vi": "sắp xếp, bố trí (dạng tiếp diễn / danh động từ)",
-    "cat": 3
-  },
-  {
-    "w": "arrangeer",
-    "ipa": "/əˈreɪndʒ/",
-    "vi": "sắp xếp, bố trí (người/vật thực hiện hoặc mức hơn)",
-    "cat": 4
-  },
-  {
-    "w": "arrangely",
-    "ipa": "/əˈreɪndʒ/",
-    "vi": "sắp xếp, bố trí (trạng từ chỉ cách thức)",
-    "cat": 5
-  },
-  {
-    "w": "arrangetion",
-    "ipa": "/əˈreɪndʒ/",
-    "vi": "sắp xếp, bố trí (sự/quá trình (danh từ))",
-    "cat": 1
-  },
-  {
-    "w": "arrangable",
-    "ipa": "/əˈreɪndʒ/",
-    "vi": "sắp xếp, bố trí (có thể (tính từ))",
-    "cat": 2
-  },
-  {
-    "w": "arrangeal",
-    "ipa": "/əˈreɪndʒ/",
-    "vi": "sắp xếp, bố trí (thuộc về (tính từ))",
-    "cat": 3
-  },
-  {
-    "w": "arrangive",
-    "ipa": "/əˈreɪndʒ/",
-    "vi": "sắp xếp, bố trí (có tính chất (tính từ))",
-    "cat": 4
-  },
-  {
-    "w": "arrangeless",
-    "ipa": "/əˈreɪndʒ/",
-    "vi": "sắp xếp, bố trí (không có, thiếu (tính từ))",
-    "cat": 5
-  },
-  {
-    "w": "arrangeful",
-    "ipa": "/əˈreɪndʒ/",
-    "vi": "sắp xếp, bố trí (đầy, nhiều (tính từ))",
-    "cat": 1
-  },
-  {
-    "w": "arrangeness",
-    "ipa": "/əˈreɪndʒ/",
-    "vi": "sắp xếp, bố trí (tính chất, trạng thái)",
-    "cat": 2
-  },
-  {
-    "w": "arrangeity",
-    "ipa": "/əˈreɪndʒ/",
-    "vi": "sắp xếp, bố trí (tính/trạng thái (danh từ))",
-    "cat": 3
-  },
-  {
-    "w": "arrangements",
-    "ipa": "/əˈreɪndʒmənt/",
-    "vi": "sự sắp xếp (số nhiều / dạng số ít)",
-    "cat": 4
-  },
-  {
-    "w": "arrangemented",
-    "ipa": "/əˈreɪndʒmənt/",
-    "vi": "sự sắp xếp (dạng quá khứ / phân từ)",
-    "cat": 5
-  },
-  {
-    "w": "arrangementing",
-    "ipa": "/əˈreɪndʒmənt/",
-    "vi": "sự sắp xếp (dạng tiếp diễn / danh động từ)",
-    "cat": 1
-  },
-  {
-    "w": "arrangementer",
-    "ipa": "/əˈreɪndʒmənt/",
-    "vi": "sự sắp xếp (người/vật thực hiện hoặc mức hơn)",
-    "cat": 2
-  },
-  {
-    "w": "arrangemently",
-    "ipa": "/əˈreɪndʒmənt/",
-    "vi": "sự sắp xếp (trạng từ chỉ cách thức)",
-    "cat": 3
-  },
-  {
-    "w": "arrangemental",
-    "ipa": "/əˈreɪndʒmənt/",
-    "vi": "sự sắp xếp (thuộc về (tính từ))",
-    "cat": 4
-  },
-  {
-    "w": "arrangementive",
-    "ipa": "/əˈreɪndʒmənt/",
-    "vi": "sự sắp xếp (có tính chất (tính từ))",
-    "cat": 5
-  },
-  {
-    "w": "arrangementful",
-    "ipa": "/əˈreɪndʒmənt/",
-    "vi": "sự sắp xếp (đầy, nhiều (tính từ))",
-    "cat": 1
-  },
-  {
-    "w": "arrangementity",
-    "ipa": "/əˈreɪndʒmənt/",
-    "vi": "sự sắp xếp (tính/trạng thái (danh từ))",
-    "cat": 2
-  },
-  {
-    "w": "arrests",
-    "ipa": "/əˈrest/",
-    "vi": "bắt giữ (số nhiều / dạng số ít)",
-    "cat": 3
-  },
-  {
-    "w": "arrested",
-    "ipa": "/əˈrest/",
-    "vi": "bắt giữ (dạng quá khứ / phân từ)",
-    "cat": 4
-  },
-  {
-    "w": "arresting",
-    "ipa": "/əˈrest/",
-    "vi": "bắt giữ (dạng tiếp diễn / danh động từ)",
-    "cat": 5
-  },
-  {
-    "w": "arrester",
-    "ipa": "/əˈrest/",
-    "vi": "bắt giữ (người/vật thực hiện hoặc mức hơn)",
-    "cat": 1
-  },
-  {
-    "w": "arrestly",
-    "ipa": "/əˈrest/",
-    "vi": "bắt giữ (trạng từ chỉ cách thức)",
-    "cat": 2
-  },
-  {
-    "w": "arresttion",
-    "ipa": "/əˈrest/",
-    "vi": "bắt giữ (sự/quá trình (danh từ))",
-    "cat": 3
-  },
-  {
-    "w": "arrestment",
-    "ipa": "/əˈrest/",
-    "vi": "bắt giữ (sự/kết quả (danh từ))",
-    "cat": 4
-  },
-  {
-    "w": "arrestable",
-    "ipa": "/əˈrest/",
-    "vi": "bắt giữ (có thể (tính từ))",
-    "cat": 5
-  },
-  {
-    "w": "arrestal",
-    "ipa": "/əˈrest/",
-    "vi": "bắt giữ (thuộc về (tính từ))",
-    "cat": 1
-  },
-  {
-    "w": "arrestive",
-    "ipa": "/əˈrest/",
-    "vi": "bắt giữ (có tính chất (tính từ))",
-    "cat": 2
-  },
-  {
-    "w": "arrestless",
-    "ipa": "/əˈrest/",
-    "vi": "bắt giữ (không có, thiếu (tính từ))",
-    "cat": 3
-  },
-  {
-    "w": "arrestful",
-    "ipa": "/əˈrest/",
-    "vi": "bắt giữ (đầy, nhiều (tính từ))",
-    "cat": 4
-  },
-  {
-    "w": "arrestness",
-    "ipa": "/əˈrest/",
-    "vi": "bắt giữ (tính chất, trạng thái)",
-    "cat": 5
-  },
-  {
-    "w": "arrestity",
-    "ipa": "/əˈrest/",
-    "vi": "bắt giữ (tính/trạng thái (danh từ))",
-    "cat": 1
-  },
-  {
-    "w": "arrives",
-    "ipa": "/əˈraɪv/",
-    "vi": "đến, tới nơi (số nhiều / dạng số ít)",
-    "cat": 2
-  },
-  {
-    "w": "arrived",
-    "ipa": "/əˈraɪv/",
-    "vi": "đến, tới nơi (dạng quá khứ / phân từ)",
-    "cat": 3
-  },
-  {
-    "w": "arriving",
-    "ipa": "/əˈraɪv/",
-    "vi": "đến, tới nơi (dạng tiếp diễn / danh động từ)",
-    "cat": 4
-  },
-  {
-    "w": "arriveer",
-    "ipa": "/əˈraɪv/",
-    "vi": "đến, tới nơi (người/vật thực hiện hoặc mức hơn)",
-    "cat": 5
-  },
-  {
-    "w": "arrively",
-    "ipa": "/əˈraɪv/",
-    "vi": "đến, tới nơi (trạng từ chỉ cách thức)",
-    "cat": 1
-  },
-  {
-    "w": "arrivetion",
-    "ipa": "/əˈraɪv/",
-    "vi": "đến, tới nơi (sự/quá trình (danh từ))",
-    "cat": 2
-  },
-  {
-    "w": "arrivement",
-    "ipa": "/əˈraɪv/",
-    "vi": "đến, tới nơi (sự/kết quả (danh từ))",
-    "cat": 3
-  },
-  {
-    "w": "arrivable",
-    "ipa": "/əˈraɪv/",
-    "vi": "đến, tới nơi (có thể (tính từ))",
-    "cat": 4
-  },
-  {
-    "w": "arriveal",
-    "ipa": "/əˈraɪv/",
-    "vi": "đến, tới nơi (thuộc về (tính từ))",
-    "cat": 5
-  },
-  {
-    "w": "arrivive",
-    "ipa": "/əˈraɪv/",
-    "vi": "đến, tới nơi (có tính chất (tính từ))",
-    "cat": 1
-  },
-  {
-    "w": "arriveless",
-    "ipa": "/əˈraɪv/",
-    "vi": "đến, tới nơi (không có, thiếu (tính từ))",
-    "cat": 2
-  },
-  {
-    "w": "arriveful",
-    "ipa": "/əˈraɪv/",
-    "vi": "đến, tới nơi (đầy, nhiều (tính từ))",
-    "cat": 3
-  },
-  {
-    "w": "arriveness",
-    "ipa": "/əˈraɪv/",
-    "vi": "đến, tới nơi (tính chất, trạng thái)",
-    "cat": 4
-  },
-  {
-    "w": "arriveity",
-    "ipa": "/əˈraɪv/",
-    "vi": "đến, tới nơi (tính/trạng thái (danh từ))",
-    "cat": 5
-  },
-  {
-    "w": "arrows",
-    "ipa": "/ˈærəʊ/",
-    "vi": "mũi tên (số nhiều / dạng số ít)",
-    "cat": 1
-  },
-  {
-    "w": "arrowed",
-    "ipa": "/ˈærəʊ/",
-    "vi": "mũi tên (dạng quá khứ / phân từ)",
-    "cat": 2
-  },
-  {
-    "w": "arrowing",
-    "ipa": "/ˈærəʊ/",
-    "vi": "mũi tên (dạng tiếp diễn / danh động từ)",
-    "cat": 3
-  },
-  {
-    "w": "arrower",
-    "ipa": "/ˈærəʊ/",
-    "vi": "mũi tên (người/vật thực hiện hoặc mức hơn)",
-    "cat": 4
-  },
-  {
-    "w": "arrowly",
-    "ipa": "/ˈærəʊ/",
-    "vi": "mũi tên (trạng từ chỉ cách thức)",
-    "cat": 5
-  },
-  {
-    "w": "arrowtion",
-    "ipa": "/ˈærəʊ/",
-    "vi": "mũi tên (sự/quá trình (danh từ))",
-    "cat": 1
-  },
-  {
-    "w": "arrowment",
-    "ipa": "/ˈærəʊ/",
-    "vi": "mũi tên (sự/kết quả (danh từ))",
-    "cat": 2
-  },
-  {
-    "w": "arrowable",
-    "ipa": "/ˈærəʊ/",
-    "vi": "mũi tên (có thể (tính từ))",
-    "cat": 3
-  },
-  {
-    "w": "arrowal",
-    "ipa": "/ˈærəʊ/",
-    "vi": "mũi tên (thuộc về (tính từ))",
-    "cat": 4
-  },
-  {
-    "w": "arrowive",
-    "ipa": "/ˈærəʊ/",
-    "vi": "mũi tên (có tính chất (tính từ))",
-    "cat": 5
-  },
-  {
-    "w": "arrowless",
-    "ipa": "/ˈærəʊ/",
-    "vi": "mũi tên (không có, thiếu (tính từ))",
-    "cat": 1
-  },
-  {
-    "w": "arrowful",
-    "ipa": "/ˈærəʊ/",
-    "vi": "mũi tên (đầy, nhiều (tính từ))",
-    "cat": 2
-  },
-  {
-    "w": "arrowness",
-    "ipa": "/ˈærəʊ/",
-    "vi": "mũi tên (tính chất, trạng thái)",
-    "cat": 3
-  },
-  {
-    "w": "arrowity",
-    "ipa": "/ˈærəʊ/",
-    "vi": "mũi tên (tính/trạng thái (danh từ))",
-    "cat": 4
-  },
-  {
-    "w": "arts",
-    "ipa": "/ɑːt/",
-    "vi": "nghệ thuật (số nhiều / dạng số ít)",
-    "cat": 5
-  },
-  {
-    "w": "arted",
-    "ipa": "/ɑːt/",
-    "vi": "nghệ thuật (dạng quá khứ / phân từ)",
-    "cat": 1
-  },
-  {
-    "w": "arting",
-    "ipa": "/ɑːt/",
-    "vi": "nghệ thuật (dạng tiếp diễn / danh động từ)",
-    "cat": 2
-  },
-  {
-    "w": "arter",
-    "ipa": "/ɑːt/",
-    "vi": "nghệ thuật (người/vật thực hiện hoặc mức hơn)",
-    "cat": 3
-  },
-  {
-    "w": "artly",
-    "ipa": "/ɑːt/",
-    "vi": "nghệ thuật (trạng từ chỉ cách thức)",
-    "cat": 4
-  },
-  {
-    "w": "arttion",
-    "ipa": "/ɑːt/",
-    "vi": "nghệ thuật (sự/quá trình (danh từ))",
-    "cat": 5
-  },
-  {
-    "w": "artment",
-    "ipa": "/ɑːt/",
-    "vi": "nghệ thuật (sự/kết quả (danh từ))",
-    "cat": 1
-  },
-  {
-    "w": "artable",
-    "ipa": "/ɑːt/",
-    "vi": "nghệ thuật (có thể (tính từ))",
-    "cat": 2
-  },
-  {
-    "w": "artal",
-    "ipa": "/ɑːt/",
-    "vi": "nghệ thuật (thuộc về (tính từ))",
-    "cat": 3
-  },
-  {
-    "w": "artive",
-    "ipa": "/ɑːt/",
-    "vi": "nghệ thuật (có tính chất (tính từ))",
-    "cat": 4
-  },
-  {
-    "w": "artless",
-    "ipa": "/ɑːt/",
-    "vi": "nghệ thuật (không có, thiếu (tính từ))",
-    "cat": 5
-  },
-  {
-    "w": "artful",
-    "ipa": "/ɑːt/",
-    "vi": "nghệ thuật (đầy, nhiều (tính từ))",
-    "cat": 1
-  },
-  {
-    "w": "artness",
-    "ipa": "/ɑːt/",
-    "vi": "nghệ thuật (tính chất, trạng thái)",
-    "cat": 2
-  },
-  {
-    "w": "artity",
-    "ipa": "/ɑːt/",
-    "vi": "nghệ thuật (tính/trạng thái (danh từ))",
-    "cat": 3
-  },
-  {
-    "w": "articles",
-    "ipa": "/ˈɑːtɪkəl/",
-    "vi": "bài báo, điều khoản (số nhiều / dạng số ít)",
-    "cat": 4
-  },
-  {
-    "w": "articled",
-    "ipa": "/ˈɑːtɪkəl/",
-    "vi": "bài báo, điều khoản (dạng quá khứ / phân từ)",
-    "cat": 5
-  },
-  {
-    "w": "articling",
-    "ipa": "/ˈɑːtɪkəl/",
-    "vi": "bài báo, điều khoản (dạng tiếp diễn / danh động từ)",
-    "cat": 1
-  },
-  {
-    "w": "articleer",
-    "ipa": "/ˈɑːtɪkəl/",
-    "vi": "bài báo, điều khoản (người/vật thực hiện hoặc mức hơn)",
-    "cat": 2
-  },
-  {
-    "w": "articlely",
-    "ipa": "/ˈɑːtɪkəl/",
-    "vi": "bài báo, điều khoản (trạng từ chỉ cách thức)",
-    "cat": 3
-  },
-  {
-    "w": "articletion",
-    "ipa": "/ˈɑːtɪkəl/",
-    "vi": "bài báo, điều khoản (sự/quá trình (danh từ))",
-    "cat": 4
-  },
-  {
-    "w": "articlement",
-    "ipa": "/ˈɑːtɪkəl/",
-    "vi": "bài báo, điều khoản (sự/kết quả (danh từ))",
-    "cat": 5
-  },
-  {
-    "w": "articlable",
-    "ipa": "/ˈɑːtɪkəl/",
-    "vi": "bài báo, điều khoản (có thể (tính từ))",
-    "cat": 1
-  },
-  {
-    "w": "articleal",
-    "ipa": "/ˈɑːtɪkəl/",
-    "vi": "bài báo, điều khoản (thuộc về (tính từ))",
-    "cat": 2
-  },
-  {
-    "w": "articlive",
-    "ipa": "/ˈɑːtɪkəl/",
-    "vi": "bài báo, điều khoản (có tính chất (tính từ))",
-    "cat": 3
-  },
-  {
-    "w": "articleless",
-    "ipa": "/ˈɑːtɪkəl/",
-    "vi": "bài báo, điều khoản (không có, thiếu (tính từ))",
-    "cat": 4
-  },
-  {
-    "w": "articleful",
-    "ipa": "/ˈɑːtɪkəl/",
-    "vi": "bài báo, điều khoản (đầy, nhiều (tính từ))",
-    "cat": 5
-  },
-  {
-    "w": "articleness",
-    "ipa": "/ˈɑːtɪkəl/",
-    "vi": "bài báo, điều khoản (tính chất, trạng thái)",
-    "cat": 1
-  },
-  {
-    "w": "articleity",
-    "ipa": "/ˈɑːtɪkəl/",
-    "vi": "bài báo, điều khoản (tính/trạng thái (danh từ))",
-    "cat": 2
-  },
-  {
-    "w": "artists",
-    "ipa": "/ˈɑːtɪst/",
-    "vi": "nghệ sĩ (số nhiều / dạng số ít)",
-    "cat": 3
-  },
-  {
-    "w": "artisted",
-    "ipa": "/ˈɑːtɪst/",
-    "vi": "nghệ sĩ (dạng quá khứ / phân từ)",
-    "cat": 4
-  },
-  {
-    "w": "artisting",
-    "ipa": "/ˈɑːtɪst/",
-    "vi": "nghệ sĩ (dạng tiếp diễn / danh động từ)",
-    "cat": 5
-  },
-  {
-    "w": "artister",
-    "ipa": "/ˈɑːtɪst/",
-    "vi": "nghệ sĩ (người/vật thực hiện hoặc mức hơn)",
-    "cat": 1
-  },
-  {
-    "w": "artistly",
-    "ipa": "/ˈɑːtɪst/",
-    "vi": "nghệ sĩ (trạng từ chỉ cách thức)",
-    "cat": 2
-  },
-  {
-    "w": "artisttion",
-    "ipa": "/ˈɑːtɪst/",
-    "vi": "nghệ sĩ (sự/quá trình (danh từ))",
-    "cat": 3
-  },
-  {
-    "w": "artistment",
-    "ipa": "/ˈɑːtɪst/",
-    "vi": "nghệ sĩ (sự/kết quả (danh từ))",
-    "cat": 4
-  },
-  {
-    "w": "artistable",
-    "ipa": "/ˈɑːtɪst/",
-    "vi": "nghệ sĩ (có thể (tính từ))",
-    "cat": 5
-  },
-  {
-    "w": "artistal",
-    "ipa": "/ˈɑːtɪst/",
-    "vi": "nghệ sĩ (thuộc về (tính từ))",
-    "cat": 1
-  },
-  {
-    "w": "artistive",
-    "ipa": "/ˈɑːtɪst/",
-    "vi": "nghệ sĩ (có tính chất (tính từ))",
-    "cat": 2
-  },
-  {
-    "w": "artistless",
-    "ipa": "/ˈɑːtɪst/",
-    "vi": "nghệ sĩ (không có, thiếu (tính từ))",
-    "cat": 3
-  },
-  {
-    "w": "artistful",
-    "ipa": "/ˈɑːtɪst/",
-    "vi": "nghệ sĩ (đầy, nhiều (tính từ))",
-    "cat": 4
-  },
-  {
-    "w": "artistness",
-    "ipa": "/ˈɑːtɪst/",
-    "vi": "nghệ sĩ (tính chất, trạng thái)",
-    "cat": 5
-  },
-  {
-    "w": "artistity",
-    "ipa": "/ˈɑːtɪst/",
-    "vi": "nghệ sĩ (tính/trạng thái (danh từ))",
-    "cat": 1
-  },
-  {
-    "w": "ass",
-    "ipa": "/æz/",
-    "vi": "như, khi, vì (số nhiều / dạng số ít)",
-    "cat": 2
-  },
-  {
-    "w": "ased",
-    "ipa": "/æz/",
-    "vi": "như, khi, vì (dạng quá khứ / phân từ)",
-    "cat": 3
-  },
-  {
-    "w": "asing",
-    "ipa": "/æz/",
-    "vi": "như, khi, vì (dạng tiếp diễn / danh động từ)",
-    "cat": 4
-  },
-  {
-    "w": "aser",
-    "ipa": "/æz/",
-    "vi": "như, khi, vì (người/vật thực hiện hoặc mức hơn)",
-    "cat": 5
-  },
-  {
-    "w": "asly",
-    "ipa": "/æz/",
-    "vi": "như, khi, vì (trạng từ chỉ cách thức)",
-    "cat": 1
-  },
-  {
-    "w": "astion",
-    "ipa": "/æz/",
-    "vi": "như, khi, vì (sự/quá trình (danh từ))",
-    "cat": 2
-  },
-  {
-    "w": "asment",
-    "ipa": "/æz/",
-    "vi": "như, khi, vì (sự/kết quả (danh từ))",
-    "cat": 3
-  },
-  {
-    "w": "asable",
-    "ipa": "/æz/",
-    "vi": "như, khi, vì (có thể (tính từ))",
-    "cat": 4
-  },
-  {
-    "w": "asal",
-    "ipa": "/æz/",
-    "vi": "như, khi, vì (thuộc về (tính từ))",
-    "cat": 5
-  },
-  {
-    "w": "asive",
-    "ipa": "/æz/",
-    "vi": "như, khi, vì (có tính chất (tính từ))",
-    "cat": 1
-  },
-  {
-    "w": "asless",
-    "ipa": "/æz/",
-    "vi": "như, khi, vì (không có, thiếu (tính từ))",
-    "cat": 2
-  },
-  {
-    "w": "asful",
-    "ipa": "/æz/",
-    "vi": "như, khi, vì (đầy, nhiều (tính từ))",
-    "cat": 3
-  },
-  {
-    "w": "asness",
-    "ipa": "/æz/",
-    "vi": "như, khi, vì (tính chất, trạng thái)",
-    "cat": 4
-  },
-  {
-    "w": "asity",
-    "ipa": "/æz/",
-    "vi": "như, khi, vì (tính/trạng thái (danh từ))",
-    "cat": 5
-  },
-  {
-    "w": "ashameds",
-    "ipa": "/əˈʃeɪmd/",
-    "vi": "xấu hổ, hổ thẹn (số nhiều / dạng số ít)",
-    "cat": 1
-  },
-  {
-    "w": "ashameded",
-    "ipa": "/əˈʃeɪmd/",
-    "vi": "xấu hổ, hổ thẹn (dạng quá khứ / phân từ)",
-    "cat": 2
-  },
-  {
-    "w": "ashameding",
-    "ipa": "/əˈʃeɪmd/",
-    "vi": "xấu hổ, hổ thẹn (dạng tiếp diễn / danh động từ)",
-    "cat": 3
-  },
-  {
-    "w": "ashameder",
-    "ipa": "/əˈʃeɪmd/",
-    "vi": "xấu hổ, hổ thẹn (người/vật thực hiện hoặc mức hơn)",
-    "cat": 4
-  },
-  {
-    "w": "ashamedly",
-    "ipa": "/əˈʃeɪmd/",
-    "vi": "xấu hổ, hổ thẹn (trạng từ chỉ cách thức)",
-    "cat": 5
-  },
-  {
-    "w": "ashamedtion",
-    "ipa": "/əˈʃeɪmd/",
-    "vi": "xấu hổ, hổ thẹn (sự/quá trình (danh từ))",
-    "cat": 1
-  },
-  {
-    "w": "ashamedment",
-    "ipa": "/əˈʃeɪmd/",
-    "vi": "xấu hổ, hổ thẹn (sự/kết quả (danh từ))",
-    "cat": 2
-  },
-  {
-    "w": "ashamedable",
-    "ipa": "/əˈʃeɪmd/",
-    "vi": "xấu hổ, hổ thẹn (có thể (tính từ))",
-    "cat": 3
-  },
-  {
-    "w": "ashamedal",
-    "ipa": "/əˈʃeɪmd/",
-    "vi": "xấu hổ, hổ thẹn (thuộc về (tính từ))",
-    "cat": 4
-  },
-  {
-    "w": "ashamedive",
-    "ipa": "/əˈʃeɪmd/",
-    "vi": "xấu hổ, hổ thẹn (có tính chất (tính từ))",
-    "cat": 5
-  },
-  {
-    "w": "ashamedless",
-    "ipa": "/əˈʃeɪmd/",
-    "vi": "xấu hổ, hổ thẹn (không có, thiếu (tính từ))",
-    "cat": 1
-  },
-  {
-    "w": "ashamedful",
-    "ipa": "/əˈʃeɪmd/",
-    "vi": "xấu hổ, hổ thẹn (đầy, nhiều (tính từ))",
-    "cat": 2
-  },
-  {
-    "w": "ashamedness",
-    "ipa": "/əˈʃeɪmd/",
-    "vi": "xấu hổ, hổ thẹn (tính chất, trạng thái)",
-    "cat": 3
-  },
-  {
-    "w": "ashamedity",
-    "ipa": "/əˈʃeɪmd/",
-    "vi": "xấu hổ, hổ thẹn (tính/trạng thái (danh từ))",
-    "cat": 4
-  },
-  {
-    "w": "asides",
-    "ipa": "/əˈsaɪd/",
-    "vi": "sang một bên, để riêng (số nhiều / dạng số ít)",
-    "cat": 5
-  },
-  {
-    "w": "asided",
-    "ipa": "/əˈsaɪd/",
-    "vi": "sang một bên, để riêng (dạng quá khứ / phân từ)",
-    "cat": 1
-  },
-  {
-    "w": "asiding",
-    "ipa": "/əˈsaɪd/",
-    "vi": "sang một bên, để riêng (dạng tiếp diễn / danh động từ)",
-    "cat": 2
-  },
-  {
-    "w": "asideer",
-    "ipa": "/əˈsaɪd/",
-    "vi": "sang một bên, để riêng (người/vật thực hiện hoặc mức hơn)",
-    "cat": 3
-  },
-  {
-    "w": "asidely",
-    "ipa": "/əˈsaɪd/",
-    "vi": "sang một bên, để riêng (trạng từ chỉ cách thức)",
-    "cat": 4
-  },
-  {
-    "w": "asidetion",
-    "ipa": "/əˈsaɪd/",
-    "vi": "sang một bên, để riêng (sự/quá trình (danh từ))",
-    "cat": 5
-  },
-  {
-    "w": "asidement",
-    "ipa": "/əˈsaɪd/",
-    "vi": "sang một bên, để riêng (sự/kết quả (danh từ))",
-    "cat": 1
-  },
-  {
-    "w": "asidable",
-    "ipa": "/əˈsaɪd/",
-    "vi": "sang một bên, để riêng (có thể (tính từ))",
-    "cat": 2
-  },
-  {
-    "w": "asideal",
-    "ipa": "/əˈsaɪd/",
-    "vi": "sang một bên, để riêng (thuộc về (tính từ))",
-    "cat": 3
-  },
-  {
-    "w": "asidive",
-    "ipa": "/əˈsaɪd/",
-    "vi": "sang một bên, để riêng (có tính chất (tính từ))",
-    "cat": 4
-  },
-  {
-    "w": "asideless",
-    "ipa": "/əˈsaɪd/",
-    "vi": "sang một bên, để riêng (không có, thiếu (tính từ))",
-    "cat": 5
-  },
-  {
-    "w": "asideful",
-    "ipa": "/əˈsaɪd/",
-    "vi": "sang một bên, để riêng (đầy, nhiều (tính từ))",
-    "cat": 1
-  },
-  {
-    "w": "asideness",
-    "ipa": "/əˈsaɪd/",
-    "vi": "sang một bên, để riêng (tính chất, trạng thái)",
-    "cat": 2
-  },
-  {
-    "w": "asideity",
-    "ipa": "/əˈsaɪd/",
-    "vi": "sang một bên, để riêng (tính/trạng thái (danh từ))",
-    "cat": 3
-  },
-  {
-    "w": "asks",
-    "ipa": "/ɑːsk/",
-    "vi": "hỏi, yêu cầu (số nhiều / dạng số ít)",
-    "cat": 4
-  },
-  {
-    "w": "asked",
-    "ipa": "/ɑːsk/",
-    "vi": "hỏi, yêu cầu (dạng quá khứ / phân từ)",
-    "cat": 5
-  },
-  {
-    "w": "asking",
-    "ipa": "/ɑːsk/",
-    "vi": "hỏi, yêu cầu (dạng tiếp diễn / danh động từ)",
-    "cat": 1
-  },
-  {
-    "w": "asker",
-    "ipa": "/ɑːsk/",
-    "vi": "hỏi, yêu cầu (người/vật thực hiện hoặc mức hơn)",
-    "cat": 2
-  },
-  {
-    "w": "askly",
-    "ipa": "/ɑːsk/",
-    "vi": "hỏi, yêu cầu (trạng từ chỉ cách thức)",
-    "cat": 3
-  },
-  {
-    "w": "asktion",
-    "ipa": "/ɑːsk/",
-    "vi": "hỏi, yêu cầu (sự/quá trình (danh từ))",
-    "cat": 4
-  },
-  {
-    "w": "askment",
-    "ipa": "/ɑːsk/",
-    "vi": "hỏi, yêu cầu (sự/kết quả (danh từ))",
-    "cat": 5
-  },
-  {
-    "w": "askable",
-    "ipa": "/ɑːsk/",
-    "vi": "hỏi, yêu cầu (có thể (tính từ))",
-    "cat": 1
-  },
-  {
-    "w": "askal",
-    "ipa": "/ɑːsk/",
-    "vi": "hỏi, yêu cầu (thuộc về (tính từ))",
-    "cat": 2
-  },
-  {
-    "w": "askive",
-    "ipa": "/ɑːsk/",
-    "vi": "hỏi, yêu cầu (có tính chất (tính từ))",
-    "cat": 3
-  },
-  {
-    "w": "askless",
-    "ipa": "/ɑːsk/",
-    "vi": "hỏi, yêu cầu (không có, thiếu (tính từ))",
-    "cat": 4
-  },
-  {
-    "w": "askful",
-    "ipa": "/ɑːsk/",
-    "vi": "hỏi, yêu cầu (đầy, nhiều (tính từ))",
-    "cat": 5
-  },
-  {
-    "w": "askness",
-    "ipa": "/ɑːsk/",
-    "vi": "hỏi, yêu cầu (tính chất, trạng thái)",
-    "cat": 1
-  },
-  {
-    "w": "askity",
-    "ipa": "/ɑːsk/",
-    "vi": "hỏi, yêu cầu (tính/trạng thái (danh từ))",
-    "cat": 2
-  },
-  {
-    "w": "asleeps",
-    "ipa": "/əˈsliːp/",
-    "vi": "đang ngủ, ngủ say (số nhiều / dạng số ít)",
-    "cat": 3
-  },
-  {
-    "w": "asleeped",
-    "ipa": "/əˈsliːp/",
-    "vi": "đang ngủ, ngủ say (dạng quá khứ / phân từ)",
-    "cat": 4
-  },
-  {
-    "w": "asleeping",
-    "ipa": "/əˈsliːp/",
-    "vi": "đang ngủ, ngủ say (dạng tiếp diễn / danh động từ)",
-    "cat": 5
-  },
-  {
-    "w": "asleeper",
-    "ipa": "/əˈsliːp/",
-    "vi": "đang ngủ, ngủ say (người/vật thực hiện hoặc mức hơn)",
-    "cat": 1
-  },
-  {
-    "w": "asleeply",
-    "ipa": "/əˈsliːp/",
-    "vi": "đang ngủ, ngủ say (trạng từ chỉ cách thức)",
-    "cat": 2
-  },
-  {
-    "w": "asleeption",
-    "ipa": "/əˈsliːp/",
-    "vi": "đang ngủ, ngủ say (sự/quá trình (danh từ))",
-    "cat": 3
-  },
-  {
-    "w": "asleepment",
-    "ipa": "/əˈsliːp/",
-    "vi": "đang ngủ, ngủ say (sự/kết quả (danh từ))",
-    "cat": 4
-  },
-  {
-    "w": "asleepable",
-    "ipa": "/əˈsliːp/",
-    "vi": "đang ngủ, ngủ say (có thể (tính từ))",
-    "cat": 5
-  },
-  {
-    "w": "asleepal",
-    "ipa": "/əˈsliːp/",
-    "vi": "đang ngủ, ngủ say (thuộc về (tính từ))",
-    "cat": 1
-  },
-  {
-    "w": "asleepive",
-    "ipa": "/əˈsliːp/",
-    "vi": "đang ngủ, ngủ say (có tính chất (tính từ))",
-    "cat": 2
-  },
-  {
-    "w": "asleepless",
-    "ipa": "/əˈsliːp/",
-    "vi": "đang ngủ, ngủ say (không có, thiếu (tính từ))",
-    "cat": 3
-  },
-  {
-    "w": "asleepful",
-    "ipa": "/əˈsliːp/",
-    "vi": "đang ngủ, ngủ say (đầy, nhiều (tính từ))",
-    "cat": 4
-  },
-  {
-    "w": "asleepness",
-    "ipa": "/əˈsliːp/",
-    "vi": "đang ngủ, ngủ say (tính chất, trạng thái)",
-    "cat": 5
-  },
-  {
-    "w": "asleepity",
-    "ipa": "/əˈsliːp/",
-    "vi": "đang ngủ, ngủ say (tính/trạng thái (danh từ))",
-    "cat": 1
-  },
-  {
-    "w": "aspects",
-    "ipa": "/ˈæspekt/",
-    "vi": "khía cạnh, phương diện (số nhiều / dạng số ít)",
-    "cat": 2
-  },
-  {
-    "w": "aspected",
-    "ipa": "/ˈæspekt/",
-    "vi": "khía cạnh, phương diện (dạng quá khứ / phân từ)",
-    "cat": 3
-  },
-  {
-    "w": "aspecting",
-    "ipa": "/ˈæspekt/",
-    "vi": "khía cạnh, phương diện (dạng tiếp diễn / danh động từ)",
-    "cat": 4
-  },
-  {
-    "w": "aspecter",
-    "ipa": "/ˈæspekt/",
-    "vi": "khía cạnh, phương diện (người/vật thực hiện hoặc mức hơn)",
-    "cat": 5
-  },
-  {
-    "w": "aspectly",
-    "ipa": "/ˈæspekt/",
-    "vi": "khía cạnh, phương diện (trạng từ chỉ cách thức)",
-    "cat": 1
-  },
-  {
-    "w": "aspecttion",
-    "ipa": "/ˈæspekt/",
-    "vi": "khía cạnh, phương diện (sự/quá trình (danh từ))",
-    "cat": 2
-  },
-  {
-    "w": "aspectment",
-    "ipa": "/ˈæspekt/",
-    "vi": "khía cạnh, phương diện (sự/kết quả (danh từ))",
-    "cat": 3
-  },
-  {
-    "w": "aspectable",
-    "ipa": "/ˈæspekt/",
-    "vi": "khía cạnh, phương diện (có thể (tính từ))",
-    "cat": 4
-  },
-  {
-    "w": "aspectal",
-    "ipa": "/ˈæspekt/",
-    "vi": "khía cạnh, phương diện (thuộc về (tính từ))",
-    "cat": 5
-  },
-  {
-    "w": "aspective",
-    "ipa": "/ˈæspekt/",
-    "vi": "khía cạnh, phương diện (có tính chất (tính từ))",
-    "cat": 1
-  },
-  {
-    "w": "aspectless",
-    "ipa": "/ˈæspekt/",
-    "vi": "khía cạnh, phương diện (không có, thiếu (tính từ))",
-    "cat": 2
-  },
-  {
-    "w": "aspectful",
-    "ipa": "/ˈæspekt/",
-    "vi": "khía cạnh, phương diện (đầy, nhiều (tính từ))",
-    "cat": 3
-  },
-  {
-    "w": "aspectness",
-    "ipa": "/ˈæspekt/",
-    "vi": "khía cạnh, phương diện (tính chất, trạng thái)",
-    "cat": 4
-  },
-  {
-    "w": "aspectity",
-    "ipa": "/ˈæspekt/",
-    "vi": "khía cạnh, phương diện (tính/trạng thái (danh từ))",
-    "cat": 5
-  },
-  {
-    "w": "assesss",
-    "ipa": "/əˈses/",
-    "vi": "đánh giá, thẩm định (số nhiều / dạng số ít)",
-    "cat": 1
-  },
-  {
-    "w": "assessed",
-    "ipa": "/əˈses/",
-    "vi": "đánh giá, thẩm định (dạng quá khứ / phân từ)",
-    "cat": 2
-  },
-  {
-    "w": "assessing",
-    "ipa": "/əˈses/",
-    "vi": "đánh giá, thẩm định (dạng tiếp diễn / danh động từ)",
-    "cat": 3
-  },
-  {
-    "w": "assesser",
-    "ipa": "/əˈses/",
-    "vi": "đánh giá, thẩm định (người/vật thực hiện hoặc mức hơn)",
-    "cat": 4
-  },
-  {
-    "w": "assessly",
-    "ipa": "/əˈses/",
-    "vi": "đánh giá, thẩm định (trạng từ chỉ cách thức)",
-    "cat": 5
-  },
-  {
-    "w": "assesstion",
-    "ipa": "/əˈses/",
-    "vi": "đánh giá, thẩm định (sự/quá trình (danh từ))",
-    "cat": 1
-  },
-  {
-    "w": "assessment",
-    "ipa": "/əˈses/",
-    "vi": "đánh giá, thẩm định (sự/kết quả (danh từ))",
-    "cat": 2
-  },
-  {
-    "w": "assessable",
-    "ipa": "/əˈses/",
-    "vi": "đánh giá, thẩm định (có thể (tính từ))",
-    "cat": 3
-  },
-  {
-    "w": "assessal",
-    "ipa": "/əˈses/",
-    "vi": "đánh giá, thẩm định (thuộc về (tính từ))",
-    "cat": 4
-  },
-  {
-    "w": "assessive",
-    "ipa": "/əˈses/",
-    "vi": "đánh giá, thẩm định (có tính chất (tính từ))",
-    "cat": 5
-  },
-  {
-    "w": "assessless",
-    "ipa": "/əˈses/",
-    "vi": "đánh giá, thẩm định (không có, thiếu (tính từ))",
-    "cat": 1
-  },
-  {
-    "w": "assessful",
-    "ipa": "/əˈses/",
-    "vi": "đánh giá, thẩm định (đầy, nhiều (tính từ))",
-    "cat": 2
-  },
-  {
-    "w": "assessness",
-    "ipa": "/əˈses/",
-    "vi": "đánh giá, thẩm định (tính chất, trạng thái)",
-    "cat": 3
-  },
-  {
-    "w": "assessity",
-    "ipa": "/əˈses/",
-    "vi": "đánh giá, thẩm định (tính/trạng thái (danh từ))",
-    "cat": 4
-  },
-  {
-    "w": "assets",
-    "ipa": "/ˈæset/",
-    "vi": "tài sản (số nhiều / dạng số ít)",
-    "cat": 5
-  },
-  {
-    "w": "asseted",
-    "ipa": "/ˈæset/",
-    "vi": "tài sản (dạng quá khứ / phân từ)",
-    "cat": 1
-  },
-  {
-    "w": "asseting",
-    "ipa": "/ˈæset/",
-    "vi": "tài sản (dạng tiếp diễn / danh động từ)",
-    "cat": 2
-  },
-  {
-    "w": "asseter",
-    "ipa": "/ˈæset/",
-    "vi": "tài sản (người/vật thực hiện hoặc mức hơn)",
-    "cat": 3
-  },
-  {
-    "w": "assetly",
-    "ipa": "/ˈæset/",
-    "vi": "tài sản (trạng từ chỉ cách thức)",
-    "cat": 4
-  },
-  {
-    "w": "assettion",
-    "ipa": "/ˈæset/",
-    "vi": "tài sản (sự/quá trình (danh từ))",
-    "cat": 5
-  },
-  {
-    "w": "assetment",
-    "ipa": "/ˈæset/",
-    "vi": "tài sản (sự/kết quả (danh từ))",
-    "cat": 1
-  },
-  {
-    "w": "assetable",
-    "ipa": "/ˈæset/",
-    "vi": "tài sản (có thể (tính từ))",
-    "cat": 2
-  },
-  {
-    "w": "assetal",
-    "ipa": "/ˈæset/",
-    "vi": "tài sản (thuộc về (tính từ))",
-    "cat": 3
-  },
-  {
-    "w": "assetive",
-    "ipa": "/ˈæset/",
-    "vi": "tài sản (có tính chất (tính từ))",
-    "cat": 4
-  },
-  {
-    "w": "assetless",
-    "ipa": "/ˈæset/",
-    "vi": "tài sản (không có, thiếu (tính từ))",
-    "cat": 5
-  },
-  {
-    "w": "assetful",
-    "ipa": "/ˈæset/",
-    "vi": "tài sản (đầy, nhiều (tính từ))",
-    "cat": 1
-  },
-  {
-    "w": "assetness",
-    "ipa": "/ˈæset/",
-    "vi": "tài sản (tính chất, trạng thái)",
-    "cat": 2
-  },
-  {
-    "w": "assetity",
-    "ipa": "/ˈæset/",
-    "vi": "tài sản (tính/trạng thái (danh từ))",
-    "cat": 3
-  },
-  {
-    "w": "assigns",
-    "ipa": "/əˈsaɪn/",
-    "vi": "phân công, giao việc (số nhiều / dạng số ít)",
-    "cat": 4
-  },
-  {
-    "w": "assigned",
-    "ipa": "/əˈsaɪn/",
-    "vi": "phân công, giao việc (dạng quá khứ / phân từ)",
-    "cat": 5
-  },
-  {
-    "w": "assigning",
-    "ipa": "/əˈsaɪn/",
-    "vi": "phân công, giao việc (dạng tiếp diễn / danh động từ)",
-    "cat": 1
-  },
-  {
-    "w": "assigner",
-    "ipa": "/əˈsaɪn/",
-    "vi": "phân công, giao việc (người/vật thực hiện hoặc mức hơn)",
-    "cat": 2
-  },
-  {
-    "w": "assignly",
-    "ipa": "/əˈsaɪn/",
-    "vi": "phân công, giao việc (trạng từ chỉ cách thức)",
-    "cat": 3
-  },
-  {
-    "w": "assigntion",
-    "ipa": "/əˈsaɪn/",
-    "vi": "phân công, giao việc (sự/quá trình (danh từ))",
-    "cat": 4
-  },
-  {
-    "w": "assignment",
-    "ipa": "/əˈsaɪn/",
-    "vi": "phân công, giao việc (sự/kết quả (danh từ))",
-    "cat": 5
-  },
-  {
-    "w": "assignable",
-    "ipa": "/əˈsaɪn/",
-    "vi": "phân công, giao việc (có thể (tính từ))",
-    "cat": 1
-  },
-  {
-    "w": "assignal",
-    "ipa": "/əˈsaɪn/",
-    "vi": "phân công, giao việc (thuộc về (tính từ))",
-    "cat": 2
-  },
-  {
-    "w": "assignive",
-    "ipa": "/əˈsaɪn/",
-    "vi": "phân công, giao việc (có tính chất (tính từ))",
-    "cat": 3
-  },
-  {
-    "w": "assignless",
-    "ipa": "/əˈsaɪn/",
-    "vi": "phân công, giao việc (không có, thiếu (tính từ))",
-    "cat": 4
-  },
-  {
-    "w": "assignful",
-    "ipa": "/əˈsaɪn/",
-    "vi": "phân công, giao việc (đầy, nhiều (tính từ))",
-    "cat": 5
-  },
-  {
-    "w": "assignness",
-    "ipa": "/əˈsaɪn/",
-    "vi": "phân công, giao việc (tính chất, trạng thái)",
-    "cat": 1
-  },
-  {
-    "w": "assignity",
-    "ipa": "/əˈsaɪn/",
-    "vi": "phân công, giao việc (tính/trạng thái (danh từ))",
-    "cat": 2
-  },
-  {
-    "w": "assists",
-    "ipa": "/əˈsɪst/",
-    "vi": "hỗ trợ, giúp đỡ (số nhiều / dạng số ít)",
-    "cat": 3
-  },
-  {
-    "w": "assisted",
-    "ipa": "/əˈsɪst/",
-    "vi": "hỗ trợ, giúp đỡ (dạng quá khứ / phân từ)",
-    "cat": 4
-  },
-  {
-    "w": "assisting",
-    "ipa": "/əˈsɪst/",
-    "vi": "hỗ trợ, giúp đỡ (dạng tiếp diễn / danh động từ)",
-    "cat": 5
-  },
-  {
-    "w": "assister",
-    "ipa": "/əˈsɪst/",
-    "vi": "hỗ trợ, giúp đỡ (người/vật thực hiện hoặc mức hơn)",
-    "cat": 1
-  },
-  {
-    "w": "assistly",
-    "ipa": "/əˈsɪst/",
-    "vi": "hỗ trợ, giúp đỡ (trạng từ chỉ cách thức)",
-    "cat": 2
-  },
-  {
-    "w": "assisttion",
-    "ipa": "/əˈsɪst/",
-    "vi": "hỗ trợ, giúp đỡ (sự/quá trình (danh từ))",
-    "cat": 3
-  },
-  {
-    "w": "assistment",
-    "ipa": "/əˈsɪst/",
-    "vi": "hỗ trợ, giúp đỡ (sự/kết quả (danh từ))",
-    "cat": 4
-  },
-  {
-    "w": "assistable",
-    "ipa": "/əˈsɪst/",
-    "vi": "hỗ trợ, giúp đỡ (có thể (tính từ))",
-    "cat": 5
-  },
-  {
-    "w": "assistal",
-    "ipa": "/əˈsɪst/",
-    "vi": "hỗ trợ, giúp đỡ (thuộc về (tính từ))",
-    "cat": 1
-  },
-  {
-    "w": "assistive",
-    "ipa": "/əˈsɪst/",
-    "vi": "hỗ trợ, giúp đỡ (có tính chất (tính từ))",
-    "cat": 2
-  },
-  {
-    "w": "assistless",
-    "ipa": "/əˈsɪst/",
-    "vi": "hỗ trợ, giúp đỡ (không có, thiếu (tính từ))",
-    "cat": 3
-  },
-  {
-    "w": "assistful",
-    "ipa": "/əˈsɪst/",
-    "vi": "hỗ trợ, giúp đỡ (đầy, nhiều (tính từ))",
-    "cat": 4
-  },
-  {
-    "w": "assistness",
-    "ipa": "/əˈsɪst/",
-    "vi": "hỗ trợ, giúp đỡ (tính chất, trạng thái)",
-    "cat": 5
-  },
-  {
-    "w": "assistity",
-    "ipa": "/əˈsɪst/",
-    "vi": "hỗ trợ, giúp đỡ (tính/trạng thái (danh từ))",
-    "cat": 1
-  },
-  {
-    "w": "associates",
-    "ipa": "/əˈsəʊʃieɪt/",
-    "vi": "liên kết, cộng sự (số nhiều / dạng số ít)",
-    "cat": 2
-  },
-  {
-    "w": "associated",
-    "ipa": "/əˈsəʊʃieɪt/",
-    "vi": "liên kết, cộng sự (dạng quá khứ / phân từ)",
-    "cat": 3
-  },
-  {
-    "w": "associating",
-    "ipa": "/əˈsəʊʃieɪt/",
-    "vi": "liên kết, cộng sự (dạng tiếp diễn / danh động từ)",
-    "cat": 4
-  },
-  {
-    "w": "associateer",
-    "ipa": "/əˈsəʊʃieɪt/",
-    "vi": "liên kết, cộng sự (người/vật thực hiện hoặc mức hơn)",
-    "cat": 5
-  },
-  {
-    "w": "associately",
-    "ipa": "/əˈsəʊʃieɪt/",
-    "vi": "liên kết, cộng sự (trạng từ chỉ cách thức)",
-    "cat": 1
-  },
-  {
-    "w": "associatetion",
-    "ipa": "/əˈsəʊʃieɪt/",
-    "vi": "liên kết, cộng sự (sự/quá trình (danh từ))",
-    "cat": 2
-  },
-  {
-    "w": "associatement",
-    "ipa": "/əˈsəʊʃieɪt/",
-    "vi": "liên kết, cộng sự (sự/kết quả (danh từ))",
-    "cat": 3
-  },
-  {
-    "w": "associatable",
-    "ipa": "/əˈsəʊʃieɪt/",
-    "vi": "liên kết, cộng sự (có thể (tính từ))",
-    "cat": 4
-  },
-  {
-    "w": "associateal",
-    "ipa": "/əˈsəʊʃieɪt/",
-    "vi": "liên kết, cộng sự (thuộc về (tính từ))",
-    "cat": 5
-  },
-  {
-    "w": "associative",
-    "ipa": "/əˈsəʊʃieɪt/",
-    "vi": "liên kết, cộng sự (có tính chất (tính từ))",
-    "cat": 1
-  },
-  {
-    "w": "associateless",
-    "ipa": "/əˈsəʊʃieɪt/",
-    "vi": "liên kết, cộng sự (không có, thiếu (tính từ))",
-    "cat": 2
-  },
-  {
-    "w": "associateful",
-    "ipa": "/əˈsəʊʃieɪt/",
-    "vi": "liên kết, cộng sự (đầy, nhiều (tính từ))",
-    "cat": 3
-  },
-  {
-    "w": "associateness",
-    "ipa": "/əˈsəʊʃieɪt/",
-    "vi": "liên kết, cộng sự (tính chất, trạng thái)",
-    "cat": 4
-  },
-  {
-    "w": "associateity",
-    "ipa": "/əˈsəʊʃieɪt/",
-    "vi": "liên kết, cộng sự (tính/trạng thái (danh từ))",
-    "cat": 5
-  },
-  {
-    "w": "assumes",
-    "ipa": "/əˈsjuːm/",
-    "vi": "giả định, đảm nhận (số nhiều / dạng số ít)",
-    "cat": 1
-  },
-  {
-    "w": "assumed",
-    "ipa": "/əˈsjuːm/",
-    "vi": "giả định, đảm nhận (dạng quá khứ / phân từ)",
-    "cat": 2
-  },
-  {
-    "w": "assuming",
-    "ipa": "/əˈsjuːm/",
-    "vi": "giả định, đảm nhận (dạng tiếp diễn / danh động từ)",
-    "cat": 3
-  },
-  {
-    "w": "assumeer",
-    "ipa": "/əˈsjuːm/",
-    "vi": "giả định, đảm nhận (người/vật thực hiện hoặc mức hơn)",
-    "cat": 4
-  },
-  {
-    "w": "assumely",
-    "ipa": "/əˈsjuːm/",
-    "vi": "giả định, đảm nhận (trạng từ chỉ cách thức)",
-    "cat": 5
-  },
-  {
-    "w": "assumetion",
-    "ipa": "/əˈsjuːm/",
-    "vi": "giả định, đảm nhận (sự/quá trình (danh từ))",
-    "cat": 1
-  },
-  {
-    "w": "assumement",
-    "ipa": "/əˈsjuːm/",
-    "vi": "giả định, đảm nhận (sự/kết quả (danh từ))",
-    "cat": 2
-  },
-  {
-    "w": "assumable",
-    "ipa": "/əˈsjuːm/",
-    "vi": "giả định, đảm nhận (có thể (tính từ))",
-    "cat": 3
-  },
-  {
-    "w": "assumeal",
-    "ipa": "/əˈsjuːm/",
-    "vi": "giả định, đảm nhận (thuộc về (tính từ))",
-    "cat": 4
-  },
-  {
-    "w": "assumive",
-    "ipa": "/əˈsjuːm/",
-    "vi": "giả định, đảm nhận (có tính chất (tính từ))",
-    "cat": 5
-  },
-  {
-    "w": "assumeless",
-    "ipa": "/əˈsjuːm/",
-    "vi": "giả định, đảm nhận (không có, thiếu (tính từ))",
-    "cat": 1
-  },
-  {
-    "w": "assumeful",
-    "ipa": "/əˈsjuːm/",
-    "vi": "giả định, đảm nhận (đầy, nhiều (tính từ))",
-    "cat": 2
-  },
-  {
-    "w": "assumeness",
-    "ipa": "/əˈsjuːm/",
-    "vi": "giả định, đảm nhận (tính chất, trạng thái)",
-    "cat": 3
-  },
-  {
-    "w": "assumeity",
-    "ipa": "/əˈsjuːm/",
-    "vi": "giả định, đảm nhận (tính/trạng thái (danh từ))",
-    "cat": 4
-  },
-  {
-    "w": "assures",
-    "ipa": "/əˈʃʊər/",
-    "vi": "đảm bảo, cam đoan (số nhiều / dạng số ít)",
-    "cat": 5
-  },
-  {
-    "w": "assured",
-    "ipa": "/əˈʃʊər/",
-    "vi": "đảm bảo, cam đoan (dạng quá khứ / phân từ)",
-    "cat": 1
-  },
-  {
-    "w": "assuring",
-    "ipa": "/əˈʃʊər/",
-    "vi": "đảm bảo, cam đoan (dạng tiếp diễn / danh động từ)",
-    "cat": 2
-  },
-  {
-    "w": "assureer",
-    "ipa": "/əˈʃʊər/",
-    "vi": "đảm bảo, cam đoan (người/vật thực hiện hoặc mức hơn)",
-    "cat": 3
-  },
-  {
-    "w": "assurely",
-    "ipa": "/əˈʃʊər/",
-    "vi": "đảm bảo, cam đoan (trạng từ chỉ cách thức)",
-    "cat": 4
-  },
-  {
-    "w": "assuretion",
-    "ipa": "/əˈʃʊər/",
-    "vi": "đảm bảo, cam đoan (sự/quá trình (danh từ))",
-    "cat": 5
-  },
-  {
-    "w": "assurement",
-    "ipa": "/əˈʃʊər/",
-    "vi": "đảm bảo, cam đoan (sự/kết quả (danh từ))",
-    "cat": 1
-  },
-  {
-    "w": "assurable",
-    "ipa": "/əˈʃʊər/",
-    "vi": "đảm bảo, cam đoan (có thể (tính từ))",
-    "cat": 2
-  },
-  {
-    "w": "assureal",
-    "ipa": "/əˈʃʊər/",
-    "vi": "đảm bảo, cam đoan (thuộc về (tính từ))",
-    "cat": 3
-  },
-  {
-    "w": "assurive",
-    "ipa": "/əˈʃʊər/",
-    "vi": "đảm bảo, cam đoan (có tính chất (tính từ))",
-    "cat": 4
-  },
-  {
-    "w": "assureless",
-    "ipa": "/əˈʃʊər/",
-    "vi": "đảm bảo, cam đoan (không có, thiếu (tính từ))",
-    "cat": 5
-  },
-  {
-    "w": "assureful",
-    "ipa": "/əˈʃʊər/",
-    "vi": "đảm bảo, cam đoan (đầy, nhiều (tính từ))",
-    "cat": 1
-  },
-  {
-    "w": "assureness",
-    "ipa": "/əˈʃʊər/",
-    "vi": "đảm bảo, cam đoan (tính chất, trạng thái)",
-    "cat": 2
-  },
-  {
-    "w": "assureity",
-    "ipa": "/əˈʃʊər/",
-    "vi": "đảm bảo, cam đoan (tính/trạng thái (danh từ))",
-    "cat": 3
-  },
-  {
-    "w": "atmospheres",
-    "ipa": "/ˈætməsfɪər/",
-    "vi": "bầu không khí (số nhiều / dạng số ít)",
-    "cat": 4
-  },
-  {
-    "w": "atmosphered",
-    "ipa": "/ˈætməsfɪər/",
-    "vi": "bầu không khí (dạng quá khứ / phân từ)",
-    "cat": 5
-  },
-  {
-    "w": "atmosphering",
-    "ipa": "/ˈætməsfɪər/",
-    "vi": "bầu không khí (dạng tiếp diễn / danh động từ)",
-    "cat": 1
-  },
-  {
-    "w": "atmosphereer",
-    "ipa": "/ˈætməsfɪər/",
-    "vi": "bầu không khí (người/vật thực hiện hoặc mức hơn)",
-    "cat": 2
-  },
-  {
-    "w": "atmospherely",
-    "ipa": "/ˈætməsfɪər/",
-    "vi": "bầu không khí (trạng từ chỉ cách thức)",
-    "cat": 3
-  },
-  {
-    "w": "atmospheretion",
-    "ipa": "/ˈætməsfɪər/",
-    "vi": "bầu không khí (sự/quá trình (danh từ))",
-    "cat": 4
-  },
-  {
-    "w": "atmospherement",
-    "ipa": "/ˈætməsfɪər/",
-    "vi": "bầu không khí (sự/kết quả (danh từ))",
-    "cat": 5
-  },
-  {
-    "w": "atmospherable",
-    "ipa": "/ˈætməsfɪər/",
-    "vi": "bầu không khí (có thể (tính từ))",
-    "cat": 1
-  },
-  {
-    "w": "atmosphereal",
-    "ipa": "/ˈætməsfɪər/",
-    "vi": "bầu không khí (thuộc về (tính từ))",
-    "cat": 2
-  },
-  {
-    "w": "atmospherive",
-    "ipa": "/ˈætməsfɪər/",
-    "vi": "bầu không khí (có tính chất (tính từ))",
-    "cat": 3
-  },
-  {
-    "w": "atmosphereless",
-    "ipa": "/ˈætməsfɪər/",
-    "vi": "bầu không khí (không có, thiếu (tính từ))",
-    "cat": 4
-  },
-  {
-    "w": "atmosphereful",
-    "ipa": "/ˈætməsfɪər/",
-    "vi": "bầu không khí (đầy, nhiều (tính từ))",
-    "cat": 5
-  },
-  {
-    "w": "atmosphereness",
-    "ipa": "/ˈætməsfɪər/",
-    "vi": "bầu không khí (tính chất, trạng thái)",
-    "cat": 1
-  },
-  {
-    "w": "atmosphereity",
-    "ipa": "/ˈætməsfɪər/",
-    "vi": "bầu không khí (tính/trạng thái (danh từ))",
-    "cat": 2
-  },
-  {
-    "w": "attachs",
-    "ipa": "/əˈtætʃ/",
-    "vi": "đính kèm, gắn vào (số nhiều / dạng số ít)",
-    "cat": 3
-  },
-  {
-    "w": "attached",
-    "ipa": "/əˈtætʃ/",
-    "vi": "đính kèm, gắn vào (dạng quá khứ / phân từ)",
-    "cat": 4
-  },
-  {
-    "w": "attaching",
-    "ipa": "/əˈtætʃ/",
-    "vi": "đính kèm, gắn vào (dạng tiếp diễn / danh động từ)",
-    "cat": 5
-  },
-  {
-    "w": "attacher",
-    "ipa": "/əˈtætʃ/",
-    "vi": "đính kèm, gắn vào (người/vật thực hiện hoặc mức hơn)",
-    "cat": 1
-  },
-  {
-    "w": "attachly",
-    "ipa": "/əˈtætʃ/",
-    "vi": "đính kèm, gắn vào (trạng từ chỉ cách thức)",
-    "cat": 2
-  },
-  {
-    "w": "attachtion",
-    "ipa": "/əˈtætʃ/",
-    "vi": "đính kèm, gắn vào (sự/quá trình (danh từ))",
-    "cat": 3
-  },
-  {
-    "w": "attachment",
-    "ipa": "/əˈtætʃ/",
-    "vi": "đính kèm, gắn vào (sự/kết quả (danh từ))",
-    "cat": 4
-  },
-  {
-    "w": "attachable",
-    "ipa": "/əˈtætʃ/",
-    "vi": "đính kèm, gắn vào (có thể (tính từ))",
-    "cat": 5
-  },
-  {
-    "w": "attachal",
-    "ipa": "/əˈtætʃ/",
-    "vi": "đính kèm, gắn vào (thuộc về (tính từ))",
-    "cat": 1
-  },
-  {
-    "w": "attachive",
-    "ipa": "/əˈtætʃ/",
-    "vi": "đính kèm, gắn vào (có tính chất (tính từ))",
-    "cat": 2
-  },
-  {
-    "w": "attachless",
-    "ipa": "/əˈtætʃ/",
-    "vi": "đính kèm, gắn vào (không có, thiếu (tính từ))",
-    "cat": 3
-  },
-  {
-    "w": "attachful",
-    "ipa": "/əˈtætʃ/",
-    "vi": "đính kèm, gắn vào (đầy, nhiều (tính từ))",
-    "cat": 4
-  },
-  {
-    "w": "attachness",
-    "ipa": "/əˈtætʃ/",
-    "vi": "đính kèm, gắn vào (tính chất, trạng thái)",
-    "cat": 5
-  },
-  {
-    "w": "attachity",
-    "ipa": "/əˈtætʃ/",
-    "vi": "đính kèm, gắn vào (tính/trạng thái (danh từ))",
-    "cat": 1
-  },
-  {
-    "w": "attacks",
-    "ipa": "/əˈtæk/",
-    "vi": "tấn công (số nhiều / dạng số ít)",
-    "cat": 2
-  },
-  {
-    "w": "attacked",
-    "ipa": "/əˈtæk/",
-    "vi": "tấn công (dạng quá khứ / phân từ)",
-    "cat": 3
-  },
-  {
-    "w": "attacking",
-    "ipa": "/əˈtæk/",
-    "vi": "tấn công (dạng tiếp diễn / danh động từ)",
-    "cat": 4
-  },
-  {
-    "w": "attacker",
-    "ipa": "/əˈtæk/",
-    "vi": "tấn công (người/vật thực hiện hoặc mức hơn)",
-    "cat": 5
-  },
-  {
-    "w": "attackly",
-    "ipa": "/əˈtæk/",
-    "vi": "tấn công (trạng từ chỉ cách thức)",
-    "cat": 1
-  },
-  {
-    "w": "attacktion",
-    "ipa": "/əˈtæk/",
-    "vi": "tấn công (sự/quá trình (danh từ))",
-    "cat": 2
-  },
-  {
-    "w": "attackment",
-    "ipa": "/əˈtæk/",
-    "vi": "tấn công (sự/kết quả (danh từ))",
-    "cat": 3
-  },
-  {
-    "w": "attackable",
-    "ipa": "/əˈtæk/",
-    "vi": "tấn công (có thể (tính từ))",
-    "cat": 4
-  },
-  {
-    "w": "attackal",
-    "ipa": "/əˈtæk/",
-    "vi": "tấn công (thuộc về (tính từ))",
-    "cat": 5
-  },
-  {
-    "w": "attackive",
-    "ipa": "/əˈtæk/",
-    "vi": "tấn công (có tính chất (tính từ))",
-    "cat": 1
-  },
-  {
-    "w": "attackless",
-    "ipa": "/əˈtæk/",
-    "vi": "tấn công (không có, thiếu (tính từ))",
-    "cat": 2
-  },
-  {
-    "w": "attackful",
-    "ipa": "/əˈtæk/",
-    "vi": "tấn công (đầy, nhiều (tính từ))",
-    "cat": 3
-  },
-  {
-    "w": "attackness",
-    "ipa": "/əˈtæk/",
-    "vi": "tấn công (tính chất, trạng thái)",
-    "cat": 4
-  },
-  {
-    "w": "attackity",
-    "ipa": "/əˈtæk/",
-    "vi": "tấn công (tính/trạng thái (danh từ))",
-    "cat": 5
-  },
-  {
-    "w": "attempts",
-    "ipa": "/əˈtempt/",
-    "vi": "nỗ lực, thử (số nhiều / dạng số ít)",
-    "cat": 1
-  },
-  {
-    "w": "attempted",
-    "ipa": "/əˈtempt/",
-    "vi": "nỗ lực, thử (dạng quá khứ / phân từ)",
-    "cat": 2
-  },
-  {
-    "w": "attempting",
-    "ipa": "/əˈtempt/",
-    "vi": "nỗ lực, thử (dạng tiếp diễn / danh động từ)",
-    "cat": 3
-  },
-  {
-    "w": "attempter",
-    "ipa": "/əˈtempt/",
-    "vi": "nỗ lực, thử (người/vật thực hiện hoặc mức hơn)",
-    "cat": 4
-  },
-  {
-    "w": "attemptly",
-    "ipa": "/əˈtempt/",
-    "vi": "nỗ lực, thử (trạng từ chỉ cách thức)",
-    "cat": 5
-  },
-  {
-    "w": "attempttion",
-    "ipa": "/əˈtempt/",
-    "vi": "nỗ lực, thử (sự/quá trình (danh từ))",
-    "cat": 1
-  },
-  {
-    "w": "attemptment",
-    "ipa": "/əˈtempt/",
-    "vi": "nỗ lực, thử (sự/kết quả (danh từ))",
-    "cat": 2
-  },
-  {
-    "w": "attemptable",
-    "ipa": "/əˈtempt/",
-    "vi": "nỗ lực, thử (có thể (tính từ))",
-    "cat": 3
-  },
-  {
-    "w": "attemptal",
-    "ipa": "/əˈtempt/",
-    "vi": "nỗ lực, thử (thuộc về (tính từ))",
-    "cat": 4
-  },
-  {
-    "w": "attemptive",
-    "ipa": "/əˈtempt/",
-    "vi": "nỗ lực, thử (có tính chất (tính từ))",
-    "cat": 5
-  },
-  {
-    "w": "attemptless",
-    "ipa": "/əˈtempt/",
-    "vi": "nỗ lực, thử (không có, thiếu (tính từ))",
-    "cat": 1
-  },
-  {
-    "w": "attemptful",
-    "ipa": "/əˈtempt/",
-    "vi": "nỗ lực, thử (đầy, nhiều (tính từ))",
-    "cat": 2
-  },
-  {
-    "w": "attemptness",
-    "ipa": "/əˈtempt/",
-    "vi": "nỗ lực, thử (tính chất, trạng thái)",
-    "cat": 3
-  },
-  {
-    "w": "attemptity",
-    "ipa": "/əˈtempt/",
-    "vi": "nỗ lực, thử (tính/trạng thái (danh từ))",
-    "cat": 4
-  },
-  {
-    "w": "attends",
-    "ipa": "/əˈtend/",
-    "vi": "tham dự, chăm sóc (số nhiều / dạng số ít)",
-    "cat": 5
-  },
-  {
-    "w": "attended",
-    "ipa": "/əˈtend/",
-    "vi": "tham dự, chăm sóc (dạng quá khứ / phân từ)",
-    "cat": 1
-  },
-  {
-    "w": "attending",
-    "ipa": "/əˈtend/",
-    "vi": "tham dự, chăm sóc (dạng tiếp diễn / danh động từ)",
-    "cat": 2
-  },
-  {
-    "w": "attender",
-    "ipa": "/əˈtend/",
-    "vi": "tham dự, chăm sóc (người/vật thực hiện hoặc mức hơn)",
-    "cat": 3
-  },
-  {
-    "w": "attendly",
-    "ipa": "/əˈtend/",
-    "vi": "tham dự, chăm sóc (trạng từ chỉ cách thức)",
-    "cat": 4
-  },
-  {
-    "w": "attendtion",
-    "ipa": "/əˈtend/",
-    "vi": "tham dự, chăm sóc (sự/quá trình (danh từ))",
-    "cat": 5
-  },
-  {
-    "w": "attendment",
-    "ipa": "/əˈtend/",
-    "vi": "tham dự, chăm sóc (sự/kết quả (danh từ))",
-    "cat": 1
-  },
-  {
-    "w": "attendable",
-    "ipa": "/əˈtend/",
-    "vi": "tham dự, chăm sóc (có thể (tính từ))",
-    "cat": 2
-  },
-  {
-    "w": "attendal",
-    "ipa": "/əˈtend/",
-    "vi": "tham dự, chăm sóc (thuộc về (tính từ))",
-    "cat": 3
-  },
-  {
-    "w": "attendive",
-    "ipa": "/əˈtend/",
-    "vi": "tham dự, chăm sóc (có tính chất (tính từ))",
-    "cat": 4
-  },
-  {
-    "w": "attendless",
-    "ipa": "/əˈtend/",
-    "vi": "tham dự, chăm sóc (không có, thiếu (tính từ))",
-    "cat": 5
-  },
-  {
-    "w": "attendful",
-    "ipa": "/əˈtend/",
-    "vi": "tham dự, chăm sóc (đầy, nhiều (tính từ))",
-    "cat": 1
-  },
-  {
-    "w": "attendness",
-    "ipa": "/əˈtend/",
-    "vi": "tham dự, chăm sóc (tính chất, trạng thái)",
-    "cat": 2
-  },
-  {
-    "w": "attendity",
-    "ipa": "/əˈtend/",
-    "vi": "tham dự, chăm sóc (tính/trạng thái (danh từ))",
-    "cat": 3
-  },
-  {
-    "w": "attentions",
-    "ipa": "/əˈtenʃən/",
-    "vi": "sự chú ý (số nhiều / dạng số ít)",
-    "cat": 4
-  },
-  {
-    "w": "attentioned",
-    "ipa": "/əˈtenʃən/",
-    "vi": "sự chú ý (dạng quá khứ / phân từ)",
-    "cat": 5
-  },
-  {
-    "w": "attentioning",
-    "ipa": "/əˈtenʃən/",
-    "vi": "sự chú ý (dạng tiếp diễn / danh động từ)",
-    "cat": 1
-  },
-  {
-    "w": "attentioner",
-    "ipa": "/əˈtenʃən/",
-    "vi": "sự chú ý (người/vật thực hiện hoặc mức hơn)",
-    "cat": 2
-  },
-  {
-    "w": "attentionly",
-    "ipa": "/əˈtenʃən/",
-    "vi": "sự chú ý (trạng từ chỉ cách thức)",
-    "cat": 3
-  },
-  {
-    "w": "attentiontion",
-    "ipa": "/əˈtenʃən/",
-    "vi": "sự chú ý (sự/quá trình (danh từ))",
-    "cat": 4
-  },
-  {
-    "w": "attentionment",
-    "ipa": "/əˈtenʃən/",
-    "vi": "sự chú ý (sự/kết quả (danh từ))",
-    "cat": 5
-  },
-  {
-    "w": "attentionable",
-    "ipa": "/əˈtenʃən/",
-    "vi": "sự chú ý (có thể (tính từ))",
-    "cat": 1
-  },
-  {
-    "w": "attentional",
-    "ipa": "/əˈtenʃən/",
-    "vi": "sự chú ý (thuộc về (tính từ))",
-    "cat": 2
-  },
-  {
-    "w": "attentionive",
-    "ipa": "/əˈtenʃən/",
-    "vi": "sự chú ý (có tính chất (tính từ))",
-    "cat": 3
-  },
-  {
-    "w": "attentionless",
-    "ipa": "/əˈtenʃən/",
-    "vi": "sự chú ý (không có, thiếu (tính từ))",
-    "cat": 4
-  },
-  {
-    "w": "attentionful",
-    "ipa": "/əˈtenʃən/",
-    "vi": "sự chú ý (đầy, nhiều (tính từ))",
-    "cat": 5
-  },
-  {
-    "w": "attentionness",
-    "ipa": "/əˈtenʃən/",
-    "vi": "sự chú ý (tính chất, trạng thái)",
-    "cat": 1
-  },
-  {
-    "w": "attentionity",
-    "ipa": "/əˈtenʃən/",
-    "vi": "sự chú ý (tính/trạng thái (danh từ))",
-    "cat": 2
-  },
-  {
-    "w": "attitudes",
-    "ipa": "/ˈætɪtjuːd/",
-    "vi": "thái độ, quan điểm (số nhiều / dạng số ít)",
-    "cat": 3
-  },
-  {
-    "w": "attituded",
-    "ipa": "/ˈætɪtjuːd/",
-    "vi": "thái độ, quan điểm (dạng quá khứ / phân từ)",
-    "cat": 4
-  },
-  {
-    "w": "attituding",
-    "ipa": "/ˈætɪtjuːd/",
-    "vi": "thái độ, quan điểm (dạng tiếp diễn / danh động từ)",
-    "cat": 5
-  },
-  {
-    "w": "attitudeer",
-    "ipa": "/ˈætɪtjuːd/",
-    "vi": "thái độ, quan điểm (người/vật thực hiện hoặc mức hơn)",
-    "cat": 1
-  },
-  {
-    "w": "attitudely",
-    "ipa": "/ˈætɪtjuːd/",
-    "vi": "thái độ, quan điểm (trạng từ chỉ cách thức)",
-    "cat": 2
-  },
-  {
-    "w": "attitudetion",
-    "ipa": "/ˈætɪtjuːd/",
-    "vi": "thái độ, quan điểm (sự/quá trình (danh từ))",
-    "cat": 3
-  },
-  {
-    "w": "attitudement",
-    "ipa": "/ˈætɪtjuːd/",
-    "vi": "thái độ, quan điểm (sự/kết quả (danh từ))",
-    "cat": 4
-  },
-  {
-    "w": "attitudable",
-    "ipa": "/ˈætɪtjuːd/",
-    "vi": "thái độ, quan điểm (có thể (tính từ))",
-    "cat": 5
-  },
-  {
-    "w": "attitudeal",
-    "ipa": "/ˈætɪtjuːd/",
-    "vi": "thái độ, quan điểm (thuộc về (tính từ))",
-    "cat": 1
-  },
-  {
-    "w": "attitudive",
-    "ipa": "/ˈætɪtjuːd/",
-    "vi": "thái độ, quan điểm (có tính chất (tính từ))",
-    "cat": 2
-  },
-  {
-    "w": "attitudeless",
-    "ipa": "/ˈætɪtjuːd/",
-    "vi": "thái độ, quan điểm (không có, thiếu (tính từ))",
-    "cat": 3
-  },
-  {
-    "w": "attitudeful",
-    "ipa": "/ˈætɪtjuːd/",
-    "vi": "thái độ, quan điểm (đầy, nhiều (tính từ))",
-    "cat": 4
-  },
-  {
-    "w": "attitudeness",
-    "ipa": "/ˈætɪtjuːd/",
-    "vi": "thái độ, quan điểm (tính chất, trạng thái)",
-    "cat": 5
-  },
-  {
-    "w": "attitudeity",
-    "ipa": "/ˈætɪtjuːd/",
-    "vi": "thái độ, quan điểm (tính/trạng thái (danh từ))",
-    "cat": 1
-  },
-  {
-    "w": "attracts",
-    "ipa": "/əˈtrækt/",
-    "vi": "thu hút, hấp dẫn (số nhiều / dạng số ít)",
-    "cat": 2
-  },
-  {
-    "w": "attracted",
-    "ipa": "/əˈtrækt/",
-    "vi": "thu hút, hấp dẫn (dạng quá khứ / phân từ)",
-    "cat": 3
-  },
-  {
-    "w": "attracting",
-    "ipa": "/əˈtrækt/",
-    "vi": "thu hút, hấp dẫn (dạng tiếp diễn / danh động từ)",
-    "cat": 4
-  },
-  {
-    "w": "attracter",
-    "ipa": "/əˈtrækt/",
-    "vi": "thu hút, hấp dẫn (người/vật thực hiện hoặc mức hơn)",
-    "cat": 5
-  },
-  {
-    "w": "attractly",
-    "ipa": "/əˈtrækt/",
-    "vi": "thu hút, hấp dẫn (trạng từ chỉ cách thức)",
-    "cat": 1
-  },
-  {
-    "w": "attracttion",
-    "ipa": "/əˈtrækt/",
-    "vi": "thu hút, hấp dẫn (sự/quá trình (danh từ))",
-    "cat": 2
-  },
-  {
-    "w": "attractment",
-    "ipa": "/əˈtrækt/",
-    "vi": "thu hút, hấp dẫn (sự/kết quả (danh từ))",
-    "cat": 3
-  },
-  {
-    "w": "attractable",
-    "ipa": "/əˈtrækt/",
-    "vi": "thu hút, hấp dẫn (có thể (tính từ))",
-    "cat": 4
-  },
-  {
-    "w": "attractal",
-    "ipa": "/əˈtrækt/",
-    "vi": "thu hút, hấp dẫn (thuộc về (tính từ))",
-    "cat": 5
-  },
-  {
-    "w": "attractive",
-    "ipa": "/əˈtrækt/",
-    "vi": "thu hút, hấp dẫn (có tính chất (tính từ))",
-    "cat": 1
-  },
-  {
-    "w": "attractless",
-    "ipa": "/əˈtrækt/",
-    "vi": "thu hút, hấp dẫn (không có, thiếu (tính từ))",
-    "cat": 2
-  },
-  {
-    "w": "attractful",
-    "ipa": "/əˈtrækt/",
-    "vi": "thu hút, hấp dẫn (đầy, nhiều (tính từ))",
-    "cat": 3
-  },
-  {
-    "w": "attractness",
-    "ipa": "/əˈtrækt/",
-    "vi": "thu hút, hấp dẫn (tính chất, trạng thái)",
-    "cat": 4
-  },
-  {
-    "w": "attractity",
-    "ipa": "/əˈtrækt/",
-    "vi": "thu hút, hấp dẫn (tính/trạng thái (danh từ))",
-    "cat": 5
-  },
-  {
-    "w": "attributes",
-    "ipa": "/ˈætrɪbjuːt/",
-    "vi": "thuộc tính, quy cho (số nhiều / dạng số ít)",
-    "cat": 1
-  },
-  {
-    "w": "attributed",
-    "ipa": "/ˈætrɪbjuːt/",
-    "vi": "thuộc tính, quy cho (dạng quá khứ / phân từ)",
-    "cat": 2
-  },
-  {
-    "w": "attributing",
-    "ipa": "/ˈætrɪbjuːt/",
-    "vi": "thuộc tính, quy cho (dạng tiếp diễn / danh động từ)",
-    "cat": 3
-  },
-  {
-    "w": "attributeer",
-    "ipa": "/ˈætrɪbjuːt/",
-    "vi": "thuộc tính, quy cho (người/vật thực hiện hoặc mức hơn)",
-    "cat": 4
-  },
-  {
-    "w": "attributely",
-    "ipa": "/ˈætrɪbjuːt/",
-    "vi": "thuộc tính, quy cho (trạng từ chỉ cách thức)",
-    "cat": 5
-  },
-  {
-    "w": "attributetion",
-    "ipa": "/ˈætrɪbjuːt/",
-    "vi": "thuộc tính, quy cho (sự/quá trình (danh từ))",
-    "cat": 1
-  },
-  {
-    "w": "attributement",
-    "ipa": "/ˈætrɪbjuːt/",
-    "vi": "thuộc tính, quy cho (sự/kết quả (danh từ))",
-    "cat": 2
-  },
-  {
-    "w": "attributable",
-    "ipa": "/ˈætrɪbjuːt/",
-    "vi": "thuộc tính, quy cho (có thể (tính từ))",
-    "cat": 3
-  },
-  {
-    "w": "attributeal",
-    "ipa": "/ˈætrɪbjuːt/",
-    "vi": "thuộc tính, quy cho (thuộc về (tính từ))",
-    "cat": 4
-  },
-  {
-    "w": "attributive",
-    "ipa": "/ˈætrɪbjuːt/",
-    "vi": "thuộc tính, quy cho (có tính chất (tính từ))",
-    "cat": 5
-  },
-  {
-    "w": "attributeless",
-    "ipa": "/ˈætrɪbjuːt/",
-    "vi": "thuộc tính, quy cho (không có, thiếu (tính từ))",
-    "cat": 1
-  },
-  {
-    "w": "attributeful",
-    "ipa": "/ˈætrɪbjuːt/",
-    "vi": "thuộc tính, quy cho (đầy, nhiều (tính từ))",
-    "cat": 2
-  },
-  {
-    "w": "attributeness",
-    "ipa": "/ˈætrɪbjuːt/",
-    "vi": "thuộc tính, quy cho (tính chất, trạng thái)",
-    "cat": 3
-  },
-  {
-    "w": "attributeity",
-    "ipa": "/ˈætrɪbjuːt/",
-    "vi": "thuộc tính, quy cho (tính/trạng thái (danh từ))",
-    "cat": 4
-  },
-  {
-    "w": "audiences",
-    "ipa": "/ˈɔːdiəns/",
-    "vi": "khán giả, thính giả (số nhiều / dạng số ít)",
-    "cat": 5
-  },
-  {
-    "w": "audienced",
-    "ipa": "/ˈɔːdiəns/",
-    "vi": "khán giả, thính giả (dạng quá khứ / phân từ)",
-    "cat": 1
-  },
-  {
-    "w": "audiencing",
-    "ipa": "/ˈɔːdiəns/",
-    "vi": "khán giả, thính giả (dạng tiếp diễn / danh động từ)",
-    "cat": 2
-  },
-  {
-    "w": "audienceer",
-    "ipa": "/ˈɔːdiəns/",
-    "vi": "khán giả, thính giả (người/vật thực hiện hoặc mức hơn)",
-    "cat": 3
-  },
-  {
-    "w": "audiencely",
-    "ipa": "/ˈɔːdiəns/",
-    "vi": "khán giả, thính giả (trạng từ chỉ cách thức)",
-    "cat": 4
-  },
-  {
-    "w": "audiencetion",
-    "ipa": "/ˈɔːdiəns/",
-    "vi": "khán giả, thính giả (sự/quá trình (danh từ))",
-    "cat": 5
-  },
-  {
-    "w": "audiencement",
-    "ipa": "/ˈɔːdiəns/",
-    "vi": "khán giả, thính giả (sự/kết quả (danh từ))",
-    "cat": 1
-  },
-  {
-    "w": "audiencable",
-    "ipa": "/ˈɔːdiəns/",
-    "vi": "khán giả, thính giả (có thể (tính từ))",
-    "cat": 2
-  },
-  {
-    "w": "audienceal",
-    "ipa": "/ˈɔːdiəns/",
-    "vi": "khán giả, thính giả (thuộc về (tính từ))",
-    "cat": 3
-  },
-  {
-    "w": "audiencive",
-    "ipa": "/ˈɔːdiəns/",
-    "vi": "khán giả, thính giả (có tính chất (tính từ))",
-    "cat": 4
-  },
-  {
-    "w": "audienceless",
-    "ipa": "/ˈɔːdiəns/",
-    "vi": "khán giả, thính giả (không có, thiếu (tính từ))",
-    "cat": 5
-  },
-  {
-    "w": "audienceful",
-    "ipa": "/ˈɔːdiəns/",
-    "vi": "khán giả, thính giả (đầy, nhiều (tính từ))",
-    "cat": 1
-  },
-  {
-    "w": "audienceness",
-    "ipa": "/ˈɔːdiəns/",
-    "vi": "khán giả, thính giả (tính chất, trạng thái)",
-    "cat": 2
-  },
-  {
-    "w": "audienceity",
-    "ipa": "/ˈɔːdiəns/",
-    "vi": "khán giả, thính giả (tính/trạng thái (danh từ))",
-    "cat": 3
-  },
-  {
-    "w": "authors",
-    "ipa": "/ˈɔːθər/",
-    "vi": "tác giả (số nhiều / dạng số ít)",
-    "cat": 4
-  },
-  {
-    "w": "authored",
-    "ipa": "/ˈɔːθər/",
-    "vi": "tác giả (dạng quá khứ / phân từ)",
-    "cat": 5
-  },
-  {
-    "w": "authoring",
-    "ipa": "/ˈɔːθər/",
-    "vi": "tác giả (dạng tiếp diễn / danh động từ)",
-    "cat": 1
-  },
-  {
-    "w": "authorer",
-    "ipa": "/ˈɔːθər/",
-    "vi": "tác giả (người/vật thực hiện hoặc mức hơn)",
-    "cat": 2
-  },
-  {
-    "w": "authorly",
-    "ipa": "/ˈɔːθər/",
-    "vi": "tác giả (trạng từ chỉ cách thức)",
-    "cat": 3
-  },
-  {
-    "w": "authortion",
-    "ipa": "/ˈɔːθər/",
-    "vi": "tác giả (sự/quá trình (danh từ))",
-    "cat": 4
-  },
-  {
-    "w": "authorment",
-    "ipa": "/ˈɔːθər/",
-    "vi": "tác giả (sự/kết quả (danh từ))",
-    "cat": 5
-  },
-  {
-    "w": "authorable",
-    "ipa": "/ˈɔːθər/",
-    "vi": "tác giả (có thể (tính từ))",
-    "cat": 1
-  },
-  {
-    "w": "authoral",
-    "ipa": "/ˈɔːθər/",
-    "vi": "tác giả (thuộc về (tính từ))",
-    "cat": 2
-  },
-  {
-    "w": "authorive",
-    "ipa": "/ˈɔːθər/",
-    "vi": "tác giả (có tính chất (tính từ))",
-    "cat": 3
-  },
-  {
-    "w": "authorless",
-    "ipa": "/ˈɔːθər/",
-    "vi": "tác giả (không có, thiếu (tính từ))",
-    "cat": 4
-  },
-  {
-    "w": "authorful",
-    "ipa": "/ˈɔːθər/",
-    "vi": "tác giả (đầy, nhiều (tính từ))",
-    "cat": 5
-  },
-  {
-    "w": "authorness",
-    "ipa": "/ˈɔːθər/",
-    "vi": "tác giả (tính chất, trạng thái)",
-    "cat": 1
-  },
-  {
-    "w": "authoritis",
-    "ipa": "/ɔːˈθɒrəti/",
-    "vi": "chính quyền, thẩm quyền (số nhiều / dạng số ít)",
-    "cat": 2
-  },
-  {
-    "w": "authoritied",
-    "ipa": "/ɔːˈθɒrəti/",
-    "vi": "chính quyền, thẩm quyền (dạng quá khứ / phân từ)",
-    "cat": 3
-  },
-  {
-    "w": "authoritying",
-    "ipa": "/ɔːˈθɒrəti/",
-    "vi": "chính quyền, thẩm quyền (dạng tiếp diễn / danh động từ)",
-    "cat": 4
-  },
-  {
-    "w": "authoritier",
-    "ipa": "/ɔːˈθɒrəti/",
-    "vi": "chính quyền, thẩm quyền (người/vật thực hiện hoặc mức hơn)",
-    "cat": 5
-  },
-  {
-    "w": "authoritily",
-    "ipa": "/ɔːˈθɒrəti/",
-    "vi": "chính quyền, thẩm quyền (trạng từ chỉ cách thức)",
-    "cat": 1
-  },
-  {
-    "w": "authoritytion",
-    "ipa": "/ɔːˈθɒrəti/",
-    "vi": "chính quyền, thẩm quyền (sự/quá trình (danh từ))",
-    "cat": 2
-  },
-  {
-    "w": "authorityment",
-    "ipa": "/ɔːˈθɒrəti/",
-    "vi": "chính quyền, thẩm quyền (sự/kết quả (danh từ))",
-    "cat": 3
-  },
-  {
-    "w": "authorityable",
-    "ipa": "/ɔːˈθɒrəti/",
-    "vi": "chính quyền, thẩm quyền (có thể (tính từ))",
-    "cat": 4
-  },
-  {
-    "w": "authorityal",
-    "ipa": "/ɔːˈθɒrəti/",
-    "vi": "chính quyền, thẩm quyền (thuộc về (tính từ))",
-    "cat": 5
-  },
-  {
-    "w": "authorityive",
-    "ipa": "/ɔːˈθɒrəti/",
-    "vi": "chính quyền, thẩm quyền (có tính chất (tính từ))",
-    "cat": 1
-  },
-  {
-    "w": "authorityless",
-    "ipa": "/ɔːˈθɒrəti/",
-    "vi": "chính quyền, thẩm quyền (không có, thiếu (tính từ))",
-    "cat": 2
-  },
-  {
-    "w": "authorityful",
-    "ipa": "/ɔːˈθɒrəti/",
-    "vi": "chính quyền, thẩm quyền (đầy, nhiều (tính từ))",
-    "cat": 3
-  },
-  {
-    "w": "authoritiness",
-    "ipa": "/ɔːˈθɒrəti/",
-    "vi": "chính quyền, thẩm quyền (tính chất, trạng thái)",
-    "cat": 4
-  },
-  {
-    "w": "authorityity",
-    "ipa": "/ɔːˈθɒrəti/",
-    "vi": "chính quyền, thẩm quyền (tính/trạng thái (danh từ))",
-    "cat": 5
-  },
-  {
-    "w": "autos",
-    "ipa": "/ˈɔːtəʊ/",
-    "vi": "tự động (số nhiều / dạng số ít)",
-    "cat": 1
-  },
-  {
-    "w": "autoed",
-    "ipa": "/ˈɔːtəʊ/",
-    "vi": "tự động (dạng quá khứ / phân từ)",
-    "cat": 2
-  },
-  {
-    "w": "autoing",
-    "ipa": "/ˈɔːtəʊ/",
-    "vi": "tự động (dạng tiếp diễn / danh động từ)",
-    "cat": 3
-  },
-  {
-    "w": "autoer",
-    "ipa": "/ˈɔːtəʊ/",
-    "vi": "tự động (người/vật thực hiện hoặc mức hơn)",
-    "cat": 4
-  },
-  {
-    "w": "autoly",
-    "ipa": "/ˈɔːtəʊ/",
-    "vi": "tự động (trạng từ chỉ cách thức)",
-    "cat": 5
-  },
-  {
-    "w": "autotion",
-    "ipa": "/ˈɔːtəʊ/",
-    "vi": "tự động (sự/quá trình (danh từ))",
-    "cat": 1
-  },
-  {
-    "w": "automent",
-    "ipa": "/ˈɔːtəʊ/",
-    "vi": "tự động (sự/kết quả (danh từ))",
-    "cat": 2
-  },
-  {
-    "w": "autoable",
-    "ipa": "/ˈɔːtəʊ/",
-    "vi": "tự động (có thể (tính từ))",
-    "cat": 3
-  },
-  {
-    "w": "autoal",
-    "ipa": "/ˈɔːtəʊ/",
-    "vi": "tự động (thuộc về (tính từ))",
-    "cat": 4
-  },
-  {
-    "w": "autoive",
-    "ipa": "/ˈɔːtəʊ/",
-    "vi": "tự động (có tính chất (tính từ))",
-    "cat": 5
-  },
-  {
-    "w": "autoless",
-    "ipa": "/ˈɔːtəʊ/",
-    "vi": "tự động (không có, thiếu (tính từ))",
-    "cat": 1
-  },
-  {
-    "w": "autoful",
-    "ipa": "/ˈɔːtəʊ/",
-    "vi": "tự động (đầy, nhiều (tính từ))",
-    "cat": 2
-  },
-  {
-    "w": "autoness",
-    "ipa": "/ˈɔːtəʊ/",
-    "vi": "tự động (tính chất, trạng thái)",
-    "cat": 3
-  },
-  {
-    "w": "autoity",
-    "ipa": "/ˈɔːtəʊ/",
-    "vi": "tự động (tính/trạng thái (danh từ))",
-    "cat": 4
-  },
-  {
-    "w": "availables",
-    "ipa": "/əˈveɪləbəl/",
-    "vi": "có sẵn, rảnh rỗi (số nhiều / dạng số ít)",
-    "cat": 5
-  },
-  {
-    "w": "availabled",
-    "ipa": "/əˈveɪləbəl/",
-    "vi": "có sẵn, rảnh rỗi (dạng quá khứ / phân từ)",
-    "cat": 1
-  },
-  {
-    "w": "availabling",
-    "ipa": "/əˈveɪləbəl/",
-    "vi": "có sẵn, rảnh rỗi (dạng tiếp diễn / danh động từ)",
-    "cat": 2
-  },
-  {
-    "w": "availableer",
-    "ipa": "/əˈveɪləbəl/",
-    "vi": "có sẵn, rảnh rỗi (người/vật thực hiện hoặc mức hơn)",
-    "cat": 3
-  },
-  {
-    "w": "availablely",
-    "ipa": "/əˈveɪləbəl/",
-    "vi": "có sẵn, rảnh rỗi (trạng từ chỉ cách thức)",
-    "cat": 4
-  },
-  {
-    "w": "availabletion",
-    "ipa": "/əˈveɪləbəl/",
-    "vi": "có sẵn, rảnh rỗi (sự/quá trình (danh từ))",
-    "cat": 5
-  },
-  {
-    "w": "availablement",
-    "ipa": "/əˈveɪləbəl/",
-    "vi": "có sẵn, rảnh rỗi (sự/kết quả (danh từ))",
-    "cat": 1
-  },
-  {
-    "w": "availablable",
-    "ipa": "/əˈveɪləbəl/",
-    "vi": "có sẵn, rảnh rỗi (có thể (tính từ))",
-    "cat": 2
-  },
-  {
-    "w": "availableal",
-    "ipa": "/əˈveɪləbəl/",
-    "vi": "có sẵn, rảnh rỗi (thuộc về (tính từ))",
-    "cat": 3
-  },
-  {
-    "w": "availablive",
-    "ipa": "/əˈveɪləbəl/",
-    "vi": "có sẵn, rảnh rỗi (có tính chất (tính từ))",
-    "cat": 4
-  },
-  {
-    "w": "availableless",
-    "ipa": "/əˈveɪləbəl/",
-    "vi": "có sẵn, rảnh rỗi (không có, thiếu (tính từ))",
-    "cat": 5
-  },
-  {
-    "w": "availableful",
-    "ipa": "/əˈveɪləbəl/",
-    "vi": "có sẵn, rảnh rỗi (đầy, nhiều (tính từ))",
-    "cat": 1
-  },
-  {
-    "w": "availableness",
-    "ipa": "/əˈveɪləbəl/",
-    "vi": "có sẵn, rảnh rỗi (tính chất, trạng thái)",
-    "cat": 2
-  },
-  {
-    "w": "availableity",
-    "ipa": "/əˈveɪləbəl/",
-    "vi": "có sẵn, rảnh rỗi (tính/trạng thái (danh từ))",
-    "cat": 3
-  },
-  {
-    "w": "averages",
-    "ipa": "/ˈævərɪdʒ/",
-    "vi": "trung bình (số nhiều / dạng số ít)",
-    "cat": 4
-  },
-  {
-    "w": "averaged",
-    "ipa": "/ˈævərɪdʒ/",
-    "vi": "trung bình (dạng quá khứ / phân từ)",
-    "cat": 5
-  },
-  {
-    "w": "averaging",
-    "ipa": "/ˈævərɪdʒ/",
-    "vi": "trung bình (dạng tiếp diễn / danh động từ)",
-    "cat": 1
-  },
-  {
-    "w": "averageer",
-    "ipa": "/ˈævərɪdʒ/",
-    "vi": "trung bình (người/vật thực hiện hoặc mức hơn)",
-    "cat": 2
-  },
-  {
-    "w": "averagely",
-    "ipa": "/ˈævərɪdʒ/",
-    "vi": "trung bình (trạng từ chỉ cách thức)",
-    "cat": 3
-  },
-  {
-    "w": "averagetion",
-    "ipa": "/ˈævərɪdʒ/",
-    "vi": "trung bình (sự/quá trình (danh từ))",
-    "cat": 4
-  },
-  {
-    "w": "averagement",
-    "ipa": "/ˈævərɪdʒ/",
-    "vi": "trung bình (sự/kết quả (danh từ))",
-    "cat": 5
-  },
-  {
-    "w": "averagable",
-    "ipa": "/ˈævərɪdʒ/",
-    "vi": "trung bình (có thể (tính từ))",
-    "cat": 1
-  },
-  {
-    "w": "averageal",
-    "ipa": "/ˈævərɪdʒ/",
-    "vi": "trung bình (thuộc về (tính từ))",
-    "cat": 2
-  },
-  {
-    "w": "averagive",
-    "ipa": "/ˈævərɪdʒ/",
-    "vi": "trung bình (có tính chất (tính từ))",
-    "cat": 3
-  },
-  {
-    "w": "averageless",
-    "ipa": "/ˈævərɪdʒ/",
-    "vi": "trung bình (không có, thiếu (tính từ))",
-    "cat": 4
-  },
-  {
-    "w": "averageful",
-    "ipa": "/ˈævərɪdʒ/",
-    "vi": "trung bình (đầy, nhiều (tính từ))",
-    "cat": 5
-  },
-  {
-    "w": "averageness",
-    "ipa": "/ˈævərɪdʒ/",
-    "vi": "trung bình (tính chất, trạng thái)",
-    "cat": 1
-  },
-  {
-    "w": "averageity",
-    "ipa": "/ˈævərɪdʒ/",
-    "vi": "trung bình (tính/trạng thái (danh từ))",
-    "cat": 2
-  },
-  {
-    "w": "avoids",
-    "ipa": "/əˈvɔɪd/",
-    "vi": "tránh, né tránh (số nhiều / dạng số ít)",
-    "cat": 3
-  },
-  {
-    "w": "avoided",
-    "ipa": "/əˈvɔɪd/",
-    "vi": "tránh, né tránh (dạng quá khứ / phân từ)",
-    "cat": 4
-  },
-  {
-    "w": "avoiding",
-    "ipa": "/əˈvɔɪd/",
-    "vi": "tránh, né tránh (dạng tiếp diễn / danh động từ)",
-    "cat": 5
-  },
-  {
-    "w": "avoider",
-    "ipa": "/əˈvɔɪd/",
-    "vi": "tránh, né tránh (người/vật thực hiện hoặc mức hơn)",
-    "cat": 1
-  },
-  {
-    "w": "avoidly",
-    "ipa": "/əˈvɔɪd/",
-    "vi": "tránh, né tránh (trạng từ chỉ cách thức)",
-    "cat": 2
-  },
-  {
-    "w": "avoidtion",
-    "ipa": "/əˈvɔɪd/",
-    "vi": "tránh, né tránh (sự/quá trình (danh từ))",
-    "cat": 3
-  },
-  {
-    "w": "avoidment",
-    "ipa": "/əˈvɔɪd/",
-    "vi": "tránh, né tránh (sự/kết quả (danh từ))",
-    "cat": 4
-  },
-  {
-    "w": "avoidable",
-    "ipa": "/əˈvɔɪd/",
-    "vi": "tránh, né tránh (có thể (tính từ))",
-    "cat": 5
-  },
-  {
-    "w": "avoidal",
-    "ipa": "/əˈvɔɪd/",
-    "vi": "tránh, né tránh (thuộc về (tính từ))",
-    "cat": 1
-  },
-  {
-    "w": "avoidive",
-    "ipa": "/əˈvɔɪd/",
-    "vi": "tránh, né tránh (có tính chất (tính từ))",
-    "cat": 2
-  },
-  {
-    "w": "avoidless",
-    "ipa": "/əˈvɔɪd/",
-    "vi": "tránh, né tránh (không có, thiếu (tính từ))",
-    "cat": 3
-  },
-  {
-    "w": "avoidful",
-    "ipa": "/əˈvɔɪd/",
-    "vi": "tránh, né tránh (đầy, nhiều (tính từ))",
-    "cat": 4
-  },
-  {
-    "w": "avoidness",
-    "ipa": "/əˈvɔɪd/",
-    "vi": "tránh, né tránh (tính chất, trạng thái)",
-    "cat": 5
-  },
-  {
-    "w": "avoidity",
-    "ipa": "/əˈvɔɪd/",
-    "vi": "tránh, né tránh (tính/trạng thái (danh từ))",
-    "cat": 1
-  },
-  {
-    "w": "awards",
-    "ipa": "/əˈwɔːd/",
-    "vi": "giải thưởng, trao tặng (số nhiều / dạng số ít)",
-    "cat": 2
-  },
-  {
-    "w": "awarded",
-    "ipa": "/əˈwɔːd/",
-    "vi": "giải thưởng, trao tặng (dạng quá khứ / phân từ)",
-    "cat": 3
-  },
-  {
-    "w": "awarding",
-    "ipa": "/əˈwɔːd/",
-    "vi": "giải thưởng, trao tặng (dạng tiếp diễn / danh động từ)",
-    "cat": 4
-  },
-  {
-    "w": "awarder",
-    "ipa": "/əˈwɔːd/",
-    "vi": "giải thưởng, trao tặng (người/vật thực hiện hoặc mức hơn)",
-    "cat": 5
-  },
-  {
-    "w": "awardly",
-    "ipa": "/əˈwɔːd/",
-    "vi": "giải thưởng, trao tặng (trạng từ chỉ cách thức)",
-    "cat": 1
-  },
-  {
-    "w": "awardtion",
-    "ipa": "/əˈwɔːd/",
-    "vi": "giải thưởng, trao tặng (sự/quá trình (danh từ))",
-    "cat": 2
-  },
-  {
-    "w": "awardment",
-    "ipa": "/əˈwɔːd/",
-    "vi": "giải thưởng, trao tặng (sự/kết quả (danh từ))",
-    "cat": 3
-  },
-  {
-    "w": "awardable",
-    "ipa": "/əˈwɔːd/",
-    "vi": "giải thưởng, trao tặng (có thể (tính từ))",
-    "cat": 4
-  },
-  {
-    "w": "awardal",
-    "ipa": "/əˈwɔːd/",
-    "vi": "giải thưởng, trao tặng (thuộc về (tính từ))",
-    "cat": 5
-  },
-  {
-    "w": "awardive",
-    "ipa": "/əˈwɔːd/",
-    "vi": "giải thưởng, trao tặng (có tính chất (tính từ))",
-    "cat": 1
-  },
-  {
-    "w": "awardless",
-    "ipa": "/əˈwɔːd/",
-    "vi": "giải thưởng, trao tặng (không có, thiếu (tính từ))",
-    "cat": 2
-  },
-  {
-    "w": "awardful",
-    "ipa": "/əˈwɔːd/",
-    "vi": "giải thưởng, trao tặng (đầy, nhiều (tính từ))",
-    "cat": 3
-  },
-  {
-    "w": "awardness",
-    "ipa": "/əˈwɔːd/",
-    "vi": "giải thưởng, trao tặng (tính chất, trạng thái)",
-    "cat": 4
-  },
-  {
-    "w": "awardity",
-    "ipa": "/əˈwɔːd/",
-    "vi": "giải thưởng, trao tặng (tính/trạng thái (danh từ))",
-    "cat": 5
-  },
-  {
-    "w": "awares",
-    "ipa": "/əˈweər/",
-    "vi": "nhận thức được, biết rõ (số nhiều / dạng số ít)",
-    "cat": 1
-  },
-  {
-    "w": "awared",
-    "ipa": "/əˈweər/",
-    "vi": "nhận thức được, biết rõ (dạng quá khứ / phân từ)",
-    "cat": 2
-  },
-  {
-    "w": "awaring",
-    "ipa": "/əˈweər/",
-    "vi": "nhận thức được, biết rõ (dạng tiếp diễn / danh động từ)",
-    "cat": 3
-  },
-  {
-    "w": "awareer",
-    "ipa": "/əˈweər/",
-    "vi": "nhận thức được, biết rõ (người/vật thực hiện hoặc mức hơn)",
-    "cat": 4
-  },
-  {
-    "w": "awarely",
-    "ipa": "/əˈweər/",
-    "vi": "nhận thức được, biết rõ (trạng từ chỉ cách thức)",
-    "cat": 5
-  },
-  {
-    "w": "awaretion",
-    "ipa": "/əˈweər/",
-    "vi": "nhận thức được, biết rõ (sự/quá trình (danh từ))",
-    "cat": 1
-  },
-  {
-    "w": "awarement",
-    "ipa": "/əˈweər/",
-    "vi": "nhận thức được, biết rõ (sự/kết quả (danh từ))",
-    "cat": 2
-  },
-  {
-    "w": "awarable",
-    "ipa": "/əˈweər/",
-    "vi": "nhận thức được, biết rõ (có thể (tính từ))",
-    "cat": 3
-  },
-  {
-    "w": "awareal",
-    "ipa": "/əˈweər/",
-    "vi": "nhận thức được, biết rõ (thuộc về (tính từ))",
-    "cat": 4
-  },
-  {
-    "w": "awarive",
-    "ipa": "/əˈweər/",
-    "vi": "nhận thức được, biết rõ (có tính chất (tính từ))",
-    "cat": 5
-  },
-  {
-    "w": "awareless",
-    "ipa": "/əˈweər/",
-    "vi": "nhận thức được, biết rõ (không có, thiếu (tính từ))",
-    "cat": 1
-  },
-  {
-    "w": "awareful",
-    "ipa": "/əˈweər/",
-    "vi": "nhận thức được, biết rõ (đầy, nhiều (tính từ))",
-    "cat": 2
-  },
-  {
-    "w": "awareness",
-    "ipa": "/əˈweər/",
-    "vi": "nhận thức được, biết rõ (tính chất, trạng thái)",
-    "cat": 3
-  },
-  {
-    "w": "awareity",
-    "ipa": "/əˈweər/",
-    "vi": "nhận thức được, biết rõ (tính/trạng thái (danh từ))",
-    "cat": 4
-  },
-  {
-    "w": "aways",
-    "ipa": "/əˈweɪ/",
-    "vi": "xa, đi khỏi (số nhiều / dạng số ít)",
-    "cat": 5
-  },
-  {
-    "w": "awayed",
-    "ipa": "/əˈweɪ/",
-    "vi": "xa, đi khỏi (dạng quá khứ / phân từ)",
-    "cat": 1
-  },
-  {
-    "w": "awaying",
-    "ipa": "/əˈweɪ/",
-    "vi": "xa, đi khỏi (dạng tiếp diễn / danh động từ)",
-    "cat": 2
-  },
-  {
-    "w": "awayer",
-    "ipa": "/əˈweɪ/",
-    "vi": "xa, đi khỏi (người/vật thực hiện hoặc mức hơn)",
-    "cat": 3
-  },
-  {
-    "w": "awayly",
-    "ipa": "/əˈweɪ/",
-    "vi": "xa, đi khỏi (trạng từ chỉ cách thức)",
-    "cat": 4
-  },
-  {
-    "w": "awaytion",
-    "ipa": "/əˈweɪ/",
-    "vi": "xa, đi khỏi (sự/quá trình (danh từ))",
-    "cat": 5
-  },
-  {
-    "w": "awayment",
-    "ipa": "/əˈweɪ/",
-    "vi": "xa, đi khỏi (sự/kết quả (danh từ))",
-    "cat": 1
-  },
-  {
-    "w": "awayable",
-    "ipa": "/əˈweɪ/",
-    "vi": "xa, đi khỏi (có thể (tính từ))",
-    "cat": 2
-  },
-  {
-    "w": "awayal",
-    "ipa": "/əˈweɪ/",
-    "vi": "xa, đi khỏi (thuộc về (tính từ))",
-    "cat": 3
-  },
-  {
-    "w": "awayive",
-    "ipa": "/əˈweɪ/",
-    "vi": "xa, đi khỏi (có tính chất (tính từ))",
-    "cat": 4
-  },
-  {
-    "w": "awayless",
-    "ipa": "/əˈweɪ/",
-    "vi": "xa, đi khỏi (không có, thiếu (tính từ))",
-    "cat": 5
-  },
-  {
-    "w": "awayful",
-    "ipa": "/əˈweɪ/",
-    "vi": "xa, đi khỏi (đầy, nhiều (tính từ))",
-    "cat": 1
-  },
-  {
-    "w": "awayness",
-    "ipa": "/əˈweɪ/",
-    "vi": "xa, đi khỏi (tính chất, trạng thái)",
-    "cat": 2
-  },
-  {
-    "w": "awayity",
-    "ipa": "/əˈweɪ/",
-    "vi": "xa, đi khỏi (tính/trạng thái (danh từ))",
-    "cat": 3
-  },
-  {
-    "w": "awfuls",
-    "ipa": "/ˈɔːfəl/",
-    "vi": "tồi tệ, kinh khủng (số nhiều / dạng số ít)",
-    "cat": 4
-  },
-  {
-    "w": "awfuled",
-    "ipa": "/ˈɔːfəl/",
-    "vi": "tồi tệ, kinh khủng (dạng quá khứ / phân từ)",
-    "cat": 5
-  },
-  {
-    "w": "awfuling",
-    "ipa": "/ˈɔːfəl/",
-    "vi": "tồi tệ, kinh khủng (dạng tiếp diễn / danh động từ)",
-    "cat": 1
-  },
-  {
-    "w": "awfuler",
-    "ipa": "/ˈɔːfəl/",
-    "vi": "tồi tệ, kinh khủng (người/vật thực hiện hoặc mức hơn)",
-    "cat": 2
-  },
-  {
-    "w": "awfully",
-    "ipa": "/ˈɔːfəl/",
-    "vi": "tồi tệ, kinh khủng (trạng từ chỉ cách thức)",
-    "cat": 3
-  },
-  {
-    "w": "awfultion",
-    "ipa": "/ˈɔːfəl/",
-    "vi": "tồi tệ, kinh khủng (sự/quá trình (danh từ))",
-    "cat": 4
-  },
-  {
-    "w": "awfulment",
-    "ipa": "/ˈɔːfəl/",
-    "vi": "tồi tệ, kinh khủng (sự/kết quả (danh từ))",
-    "cat": 5
-  },
-  {
-    "w": "awfulable",
-    "ipa": "/ˈɔːfəl/",
-    "vi": "tồi tệ, kinh khủng (có thể (tính từ))",
-    "cat": 1
-  },
-  {
-    "w": "awfulal",
-    "ipa": "/ˈɔːfəl/",
-    "vi": "tồi tệ, kinh khủng (thuộc về (tính từ))",
-    "cat": 2
-  },
-  {
-    "w": "awfulive",
-    "ipa": "/ˈɔːfəl/",
-    "vi": "tồi tệ, kinh khủng (có tính chất (tính từ))",
-    "cat": 3
-  },
-  {
-    "w": "awfulless",
-    "ipa": "/ˈɔːfəl/",
-    "vi": "tồi tệ, kinh khủng (không có, thiếu (tính từ))",
-    "cat": 4
-  },
-  {
-    "w": "awfulful",
-    "ipa": "/ˈɔːfəl/",
-    "vi": "tồi tệ, kinh khủng (đầy, nhiều (tính từ))",
-    "cat": 5
-  },
-  {
-    "w": "awfulness",
-    "ipa": "/ˈɔːfəl/",
-    "vi": "tồi tệ, kinh khủng (tính chất, trạng thái)",
-    "cat": 1
-  },
-  {
-    "w": "awfulity",
-    "ipa": "/ˈɔːfəl/",
-    "vi": "tồi tệ, kinh khủng (tính/trạng thái (danh từ))",
-    "cat": 2
-  },
-  {
-    "w": "babis",
-    "ipa": "/ˈbeɪbi/",
-    "vi": "em bé, trẻ sơ sinh (số nhiều / dạng số ít)",
-    "cat": 3
-  },
-  {
-    "w": "babied",
-    "ipa": "/ˈbeɪbi/",
-    "vi": "em bé, trẻ sơ sinh (dạng quá khứ / phân từ)",
-    "cat": 4
-  },
-  {
-    "w": "babying",
-    "ipa": "/ˈbeɪbi/",
-    "vi": "em bé, trẻ sơ sinh (dạng tiếp diễn / danh động từ)",
-    "cat": 5
-  },
-  {
-    "w": "babier",
-    "ipa": "/ˈbeɪbi/",
-    "vi": "em bé, trẻ sơ sinh (người/vật thực hiện hoặc mức hơn)",
-    "cat": 1
-  },
-  {
-    "w": "babily",
-    "ipa": "/ˈbeɪbi/",
-    "vi": "em bé, trẻ sơ sinh (trạng từ chỉ cách thức)",
-    "cat": 2
-  },
-  {
-    "w": "babytion",
-    "ipa": "/ˈbeɪbi/",
-    "vi": "em bé, trẻ sơ sinh (sự/quá trình (danh từ))",
-    "cat": 3
-  },
-  {
-    "w": "babyment",
-    "ipa": "/ˈbeɪbi/",
-    "vi": "em bé, trẻ sơ sinh (sự/kết quả (danh từ))",
-    "cat": 4
-  },
-  {
-    "w": "babyable",
-    "ipa": "/ˈbeɪbi/",
-    "vi": "em bé, trẻ sơ sinh (có thể (tính từ))",
-    "cat": 5
-  },
-  {
-    "w": "babyal",
-    "ipa": "/ˈbeɪbi/",
-    "vi": "em bé, trẻ sơ sinh (thuộc về (tính từ))",
-    "cat": 1
-  },
-  {
-    "w": "babyive",
-    "ipa": "/ˈbeɪbi/",
-    "vi": "em bé, trẻ sơ sinh (có tính chất (tính từ))",
-    "cat": 2
-  },
-  {
-    "w": "babyless",
-    "ipa": "/ˈbeɪbi/",
-    "vi": "em bé, trẻ sơ sinh (không có, thiếu (tính từ))",
-    "cat": 3
-  },
-  {
-    "w": "babyful",
-    "ipa": "/ˈbeɪbi/",
-    "vi": "em bé, trẻ sơ sinh (đầy, nhiều (tính từ))",
-    "cat": 4
-  },
-  {
-    "w": "babiness",
-    "ipa": "/ˈbeɪbi/",
-    "vi": "em bé, trẻ sơ sinh (tính chất, trạng thái)",
-    "cat": 5
-  },
-  {
-    "w": "babyity",
-    "ipa": "/ˈbeɪbi/",
-    "vi": "em bé, trẻ sơ sinh (tính/trạng thái (danh từ))",
-    "cat": 1
-  },
-  {
-    "w": "backs",
-    "ipa": "/bæk/",
-    "vi": "lưng, phía sau, quay lại (số nhiều / dạng số ít)",
-    "cat": 2
-  },
-  {
-    "w": "backed",
-    "ipa": "/bæk/",
-    "vi": "lưng, phía sau, quay lại (dạng quá khứ / phân từ)",
-    "cat": 3
-  },
-  {
-    "w": "backing",
-    "ipa": "/bæk/",
-    "vi": "lưng, phía sau, quay lại (dạng tiếp diễn / danh động từ)",
-    "cat": 4
-  },
-  {
-    "w": "backer",
-    "ipa": "/bæk/",
-    "vi": "lưng, phía sau, quay lại (người/vật thực hiện hoặc mức hơn)",
-    "cat": 5
-  },
-  {
-    "w": "backly",
-    "ipa": "/bæk/",
-    "vi": "lưng, phía sau, quay lại (trạng từ chỉ cách thức)",
-    "cat": 1
-  },
-  {
-    "w": "backtion",
-    "ipa": "/bæk/",
-    "vi": "lưng, phía sau, quay lại (sự/quá trình (danh từ))",
-    "cat": 2
-  },
-  {
-    "w": "backment",
-    "ipa": "/bæk/",
-    "vi": "lưng, phía sau, quay lại (sự/kết quả (danh từ))",
-    "cat": 3
-  },
-  {
-    "w": "backable",
-    "ipa": "/bæk/",
-    "vi": "lưng, phía sau, quay lại (có thể (tính từ))",
-    "cat": 4
-  },
-  {
-    "w": "backal",
-    "ipa": "/bæk/",
-    "vi": "lưng, phía sau, quay lại (thuộc về (tính từ))",
-    "cat": 5
-  },
-  {
-    "w": "backive",
-    "ipa": "/bæk/",
-    "vi": "lưng, phía sau, quay lại (có tính chất (tính từ))",
-    "cat": 1
-  },
-  {
-    "w": "backless",
-    "ipa": "/bæk/",
-    "vi": "lưng, phía sau, quay lại (không có, thiếu (tính từ))",
-    "cat": 2
-  },
-  {
-    "w": "backful",
-    "ipa": "/bæk/",
-    "vi": "lưng, phía sau, quay lại (đầy, nhiều (tính từ))",
-    "cat": 3
-  },
-  {
-    "w": "backness",
-    "ipa": "/bæk/",
-    "vi": "lưng, phía sau, quay lại (tính chất, trạng thái)",
-    "cat": 4
-  },
-  {
-    "w": "backity",
-    "ipa": "/bæk/",
-    "vi": "lưng, phía sau, quay lại (tính/trạng thái (danh từ))",
-    "cat": 5
-  },
-  {
-    "w": "backgrounds",
-    "ipa": "/ˈbækɡraʊnd/",
-    "vi": "nền tảng, lý lịch (số nhiều / dạng số ít)",
-    "cat": 1
-  },
-  {
-    "w": "backgrounded",
-    "ipa": "/ˈbækɡraʊnd/",
-    "vi": "nền tảng, lý lịch (dạng quá khứ / phân từ)",
-    "cat": 2
-  },
-  {
-    "w": "backgrounding",
-    "ipa": "/ˈbækɡraʊnd/",
-    "vi": "nền tảng, lý lịch (dạng tiếp diễn / danh động từ)",
-    "cat": 3
-  },
-  {
-    "w": "backgrounder",
-    "ipa": "/ˈbækɡraʊnd/",
-    "vi": "nền tảng, lý lịch (người/vật thực hiện hoặc mức hơn)",
-    "cat": 4
-  },
-  {
-    "w": "backgroundly",
-    "ipa": "/ˈbækɡraʊnd/",
-    "vi": "nền tảng, lý lịch (trạng từ chỉ cách thức)",
-    "cat": 5
-  },
-  {
-    "w": "backgroundtion",
-    "ipa": "/ˈbækɡraʊnd/",
-    "vi": "nền tảng, lý lịch (sự/quá trình (danh từ))",
-    "cat": 1
-  },
-  {
-    "w": "backgroundment",
-    "ipa": "/ˈbækɡraʊnd/",
-    "vi": "nền tảng, lý lịch (sự/kết quả (danh từ))",
-    "cat": 2
-  },
-  {
-    "w": "backgroundable",
-    "ipa": "/ˈbækɡraʊnd/",
-    "vi": "nền tảng, lý lịch (có thể (tính từ))",
-    "cat": 3
-  },
-  {
-    "w": "backgroundal",
-    "ipa": "/ˈbækɡraʊnd/",
-    "vi": "nền tảng, lý lịch (thuộc về (tính từ))",
-    "cat": 4
-  },
-  {
-    "w": "backgroundive",
-    "ipa": "/ˈbækɡraʊnd/",
-    "vi": "nền tảng, lý lịch (có tính chất (tính từ))",
-    "cat": 5
-  },
-  {
-    "w": "backgroundless",
-    "ipa": "/ˈbækɡraʊnd/",
-    "vi": "nền tảng, lý lịch (không có, thiếu (tính từ))",
-    "cat": 1
-  },
-  {
-    "w": "backgroundful",
-    "ipa": "/ˈbækɡraʊnd/",
-    "vi": "nền tảng, lý lịch (đầy, nhiều (tính từ))",
-    "cat": 2
-  },
-  {
-    "w": "backgroundness",
-    "ipa": "/ˈbækɡraʊnd/",
-    "vi": "nền tảng, lý lịch (tính chất, trạng thái)",
-    "cat": 3
-  },
-  {
-    "w": "backgroundity",
-    "ipa": "/ˈbækɡraʊnd/",
-    "vi": "nền tảng, lý lịch (tính/trạng thái (danh từ))",
-    "cat": 4
-  },
-  {
-    "w": "bads",
-    "ipa": "/bæd/",
-    "vi": "xấu, tệ, hỏng (số nhiều / dạng số ít)",
-    "cat": 5
-  }
+  {"w":"abandon","ipa":"/əˈbændən/","m":"từ bỏ, ruồng bỏ","c":"advanced"},
+  {"w":"ability","ipa":"/əˈbɪləti/","m":"khả năng, năng lực","c":"basic"},
+  {"w":"able","ipa":"/ˈeɪbəl/","m":"có thể, đủ năng lực","c":"basic"},
+  {"w":"about","ipa":"/əˈbaʊt/","m":"khoảng, về","c":"basic"},
+  {"w":"above","ipa":"/əˈbʌv/","m":"ở trên, phía trên","c":"basic"},
+  {"w":"abroad","ipa":"/əˈbrɔːd/","m":"ở nước ngoài","c":"lifestyle"},
+  {"w":"absence","ipa":"/ˈæbsəns/","m":"sự vắng mặt","c":"business"},
+  {"w":"absolute","ipa":"/ˈæbsəluːt/","m":"tuyệt đối, hoàn toàn","c":"advanced"},
+  {"w":"absorb","ipa":"/əbˈzɔːb/","m":"hấp thụ, tiếp thu","c":"tech"},
+  {"w":"abstract","ipa":"/ˈæbstrækt/","m":"trừu tượng, tóm tắt","c":"advanced"},
+  {"w":"academic","ipa":"/ˌækəˈdemɪk/","m":"thuộc học thuật","c":"advanced"},
+  {"w":"accept","ipa":"/əkˈsept/","m":"chấp nhận, đồng ý","c":"basic"},
+  {"w":"access","ipa":"/ˈækses/","m":"truy cập, tiếp cận","c":"tech"},
+  {"w":"accident","ipa":"/ˈæksɪdənt/","m":"tai nạn, sự tình cờ","c":"lifestyle"},
+  {"w":"account","ipa":"/əˈkaʊnt/","m":"tài khoản, báo cáo","c":"business"},
+  {"w":"accurate","ipa":"/ˈækjərət/","m":"chính xác","c":"tech"},
+  {"w":"achieve","ipa":"/əˈtʃiːv/","m":"đạt được, hoàn thành","c":"business"},
+  {"w":"acid","ipa":"/ˈæsɪd/","m":"axit, chua","c":"tech"},
+  {"w":"acknowledge","ipa":"/əkˈnɒlɪdʒ/","m":"công nhận, thừa nhận","c":"advanced"},
+  {"w":"acquire","ipa":"/əˈkwaɪər/","m":"thu được, lĩnh hội","c":"advanced"},
+  {"w":"across","ipa":"/əˈkrɒs/","m":"băng qua, khắp","c":"lifestyle"},
+  {"w":"action","ipa":"/ˈækʃən/","m":"hành động","c":"basic"},
+  {"w":"active","ipa":"/ˈæktɪv/","m":"chủ động, năng động","c":"basic"},
+  {"w":"actor","ipa":"/ˈæktər/","m":"diễn viên nam","c":"lifestyle"},
+  {"w":"actual","ipa":"/ˈæktʃuəl/","m":"thực tế, có thật","c":"business"},
+  {"w":"adapt","ipa":"/əˈdæpt/","m":"thích nghi, điều chỉnh","c":"tech"},
+  {"w":"add","ipa":"/æd/","m":"thêm vào, cộng","c":"basic"},
+  {"w":"address","ipa":"/əˈdres/","m":"địa chỉ, phát biểu","c":"business"},
+  {"w":"adjust","ipa":"/əˈdʒʌst/","m":"điều chỉnh, căn chỉnh","c":"tech"},
+  {"w":"administer","ipa":"/ədˈmɪnɪstər/","m":"quản lý, điều hành","c":"business"},
+  {"w":"admire","ipa":"/ədˈmaɪər/","m":"ngưỡng mộ, khâm phục","c":"basic"},
+  {"w":"admit","ipa":"/ədˈmɪt/","m":"thừa nhận, cho vào","c":"business"},
+  {"w":"adopt","ipa":"/əˈdɒpt/","m":"nhận nuôi, áp dụng","c":"advanced"},
+  {"w":"adult","ipa":"/ˈædʌlt/","m":"người trưởng thành","c":"lifestyle"},
+  {"w":"advance","ipa":"/ədˈvɑːns/","m":"tiến bộ, ứng trước","c":"business"},
+  {"w":"advantage","ipa":"/ədˈvɑːntɪdʒ/","m":"lợi thế, ưu điểm","c":"business"},
+  {"w":"adventure","ipa":"/ədˈventʃər/","m":"cuộc phiêu lưu","c":"lifestyle"},
+  {"w":"advertise","ipa":"/ˈædvətaɪz/","m":"quảng cáo","c":"business"},
+  {"w":"advice","ipa":"/ədˈvaɪs/","m":"lời khuyên","c":"basic"},
+  {"w":"advise","ipa":"/ədˈvaɪz/","m":"khuyên bảo, tư vấn","c":"business"},
+  {"w":"affair","ipa":"/əˈfeər/","m":"sự việc, công việc","c":"business"},
+  {"w":"affect","ipa":"/əˈfekt/","m":"ảnh hưởng, tác động","c":"basic"},
+  {"w":"afford","ipa":"/əˈfɔːd/","m":"đủ khả năng chi trả","c":"business"},
+  {"w":"afraid","ipa":"/əˈfreɪd/","m":"sợ hãi, e rằng","c":"basic"},
+  {"w":"after","ipa":"/ˈɑːftər/","m":"sau, sau khi","c":"basic"},
+  {"w":"afternoon","ipa":"/ˌɑːftəˈnuːn/","m":"buổi chiều","c":"basic"},
+  {"w":"again","ipa":"/əˈɡen/","m":"lại, một lần nữa","c":"basic"},
+  {"w":"against","ipa":"/əˈɡenst/","m":"chống lại, trái với","c":"basic"},
+  {"w":"age","ipa":"/eɪdʒ/","m":"tuổi, thời đại","c":"basic"},
+  {"w":"agency","ipa":"/ˈeɪdʒənsi/","m":"cơ quan, đại lý","c":"business"},
+  {"w":"agenda","ipa":"/əˈdʒendə/","m":"chương trình nghị sự","c":"business"},
+  {"w":"agent","ipa":"/ˈeɪdʒənt/","m":"đại lý, tác nhân","c":"business"},
+  {"w":"agree","ipa":"/əˈɡriː/","m":"đồng ý, tán thành","c":"basic"},
+  {"w":"agreement","ipa":"/əˈɡriːmənt/","m":"thỏa thuận, hợp đồng","c":"business"},
+  {"w":"ahead","ipa":"/əˈhed/","m":"phía trước, dẫn đầu","c":"lifestyle"},
+  {"w":"aim","ipa":"/eɪm/","m":"mục tiêu, nhắm tới","c":"business"},
+  {"w":"air","ipa":"/eər/","m":"không khí, đường hàng không","c":"lifestyle"},
+  {"w":"airport","ipa":"/ˈeəpɔːrt/","m":"sân bay","c":"lifestyle"},
+  {"w":"alarm","ipa":"/əˈlɑːm/","m":"báo động, báo thức","c":"tech"},
+  {"w":"album","ipa":"/ˈælbəm/","m":"album ảnh/nhạc","c":"lifestyle"},
+  {"w":"alcohol","ipa":"/ˈælkəhɒl/","m":"đồ uống có cồn","c":"lifestyle"},
+  {"w":"alert","ipa":"/əˈlɜːt/","m":"cảnh giác, cảnh báo","c":"tech"},
+  {"w":"algorithm","ipa":"/ˈælɡərɪðəm/","m":"thuật toán","c":"tech"},
+  {"w":"align","ipa":"/əˈlaɪn/","m":"căn chỉnh, liên kết","c":"tech"},
+  {"w":"alive","ipa":"/əˈlaɪv/","m":"còn sống, sinh động","c":"basic"},
+  {"w":"all","ipa":"/ɔːl/","m":"tất cả, toàn bộ","c":"basic"},
+  {"w":"allow","ipa":"/əˈlaʊ/","m":"cho phép","c":"basic"},
+  {"w":"almost","ipa":"/ˈɔːlməʊst/","m":"hầu như, gần như","c":"basic"},
+  {"w":"alone","ipa":"/əˈləʊn/","m":"một mình, cô độc","c":"basic"},
+  {"w":"along","ipa":"/əˈlɒŋ/","m":"dọc theo, cùng với","c":"basic"},
+  {"w":"already","ipa":"/ɔːlˈredi/","m":"đã, rồi","c":"basic"},
+  {"w":"also","ipa":"/ˈɔːlsəʊ/","m":"cũng, ngoài ra","c":"basic"},
+  {"w":"alter","ipa":"/ˈɔːltər/","m":"thay đổi, biến đổi","c":"tech"},
+  {"w":"alternative","ipa":"/ɒlˈtɜːnətɪv/","m":"thay thế, phương án khác","c":"advanced"},
+  {"w":"although","ipa":"/ɔːlˈðəʊ/","m":"mặc dù, dù rằng","c":"basic"},
+  {"w":"always","ipa":"/ˈɔːlweɪz/","m":"luôn luôn","c":"basic"},
+  {"w":"amaze","ipa":"/əˈmeɪz/","m":"làm kinh ngạc","c":"basic"},
+  {"w":"ambition","ipa":"/æmˈbɪʃən/","m":"hoài bão, tham vọng","c":"advanced"},
+  {"w":"among","ipa":"/əˈmʌŋ/","m":"ở giữa, trong số","c":"basic"},
+  {"w":"amount","ipa":"/əˈmaʊnt/","m":"số lượng, tổng số","c":"business"},
+  {"w":"analyse","ipa":"/ˈænəlaɪz/","m":"phân tích","c":"advanced"},
+  {"w":"analysis","ipa":"/əˈnæləsɪs/","m":"sự phân tích","c":"advanced"},
+  {"w":"ancient","ipa":"/ˈeɪnʃənt/","m":"cổ xưa, cổ đại","c":"lifestyle"},
+  {"w":"anger","ipa":"/ˈæŋɡər/","m":"sự tức giận","c":"basic"},
+  {"w":"angle","ipa":"/ˈæŋɡəl/","m":"góc, góc nhìn","c":"tech"},
+  {"w":"angry","ipa":"/ˈæŋɡri/","m":"tức giận, giận dữ","c":"basic"},
+  {"w":"animal","ipa":"/ˈænɪməl/","m":"động vật, con vật","c":"basic"},
+  {"w":"announce","ipa":"/əˈnaʊns/","m":"thông báo, công bố","c":"business"},
+  {"w":"annoy","ipa":"/əˈnɔɪ/","m":"làm phiền, chọc tức","c":"basic"},
+  {"w":"annual","ipa":"/ˈænjuəl/","m":"hàng năm","c":"business"},
+  {"w":"another","ipa":"/əˈnʌðər/","m":"một cái khác, người khác","c":"basic"},
+  {"w":"answer","ipa":"/ˈɑːnsər/","m":"câu trả lời, trả lời","c":"basic"},
+  {"w":"anxious","ipa":"/ˈæŋkʃəs/","m":"lo lắng, bồn chồn","c":"basic"},
+  {"w":"any","ipa":"/ˈeni/","m":"bất kỳ, nào","c":"basic"},
+  {"w":"anybody","ipa":"/ˈenibɒdi/","m":"bất kỳ ai","c":"basic"},
+  {"w":"anymore","ipa":"/ˌeniˈmɔːr/","m":"không còn nữa","c":"basic"},
+  {"w":"anyone","ipa":"/ˈeniwʌn/","m":"bất kỳ ai","c":"basic"},
+  {"w":"anything","ipa":"/ˈeniθɪŋ/","m":"bất kỳ điều gì","c":"basic"},
+  {"w":"anyway","ipa":"/ˈeniweɪ/","m":"dù sao đi nữa","c":"basic"},
+  {"w":"anywhere","ipa":"/ˈeniweər/","m":"bất cứ đâu","c":"basic"},
+  {"w":"apart","ipa":"/əˈpɑːt/","m":"cách xa, tách rời","c":"lifestyle"},
+  {"w":"apartment","ipa":"/əˈpɑːtmənt/","m":"căn hộ","c":"lifestyle"},
+  {"w":"apologise","ipa":"/əˈpɒlədʒaɪz/","m":"xin lỗi","c":"basic"},
+  {"w":"apparent","ipa":"/əˈpærənt/","m":"rõ ràng, hiển nhiên","c":"advanced"},
+  {"w":"appeal","ipa":"/əˈpiːl/","m":"hấp dẫn, lời kêu gọi","c":"advanced"},
+  {"w":"appear","ipa":"/əˈpɪər/","m":"xuất hiện, dường như","c":"basic"},
+  {"w":"apple","ipa":"/ˈæpəl/","m":"quả táo","c":"lifestyle"},
+  {"w":"application","ipa":"/ˌæplɪˈkeɪʃən/","m":"ứng dụng, đơn đăng ký","c":"tech"},
+  {"w":"apply","ipa":"/əˈplaɪ/","m":"áp dụng, ứng tuyển","c":"business"},
+  {"w":"appoint","ipa":"/əˈpɔɪnt/","m":"bổ nhiệm, chỉ định","c":"business"},
+  {"w":"appreciate","ipa":"/əˈpriːʃieɪt/","m":"trân trọng, cảm kích","c":"business"},
+  {"w":"approach","ipa":"/əˈprəʊtʃ/","m":"tiếp cận, phương pháp","c":"advanced"},
+  {"w":"appropriate","ipa":"/əˈprəʊpriət/","m":"thích hợp, phù hợp","c":"advanced"},
+  {"w":"approve","ipa":"/əˈpruːv/","m":"chấp thuận, phê duyệt","c":"business"},
+  {"w":"area","ipa":"/ˈeəriə/","m":"khu vực, lĩnh vực","c":"lifestyle"},
+  {"w":"argue","ipa":"/ˈɑːɡjuː/","m":"tranh luận, lý lẽ","c":"basic"},
+  {"w":"argument","ipa":"/ˈɑːɡjumənt/","m":"lập luận, cuộc tranh cãi","c":"advanced"},
+  {"w":"arise","ipa":"/əˈraɪz/","m":"nảy sinh, phát sinh","c":"advanced"},
+  {"w":"arm","ipa":"/ɑːm/","m":"cánh tay, vũ khí","c":"basic"},
+  {"w":"army","ipa":"/ˈɑːmi/","m":"quân đội","c":"lifestyle"},
+  {"w":"around","ipa":"/əˈraʊnd/","m":"xung quanh, khoảng","c":"basic"},
+  {"w":"arrange","ipa":"/əˈreɪndʒ/","m":"sắp xếp, bố trí","c":"business"},
+  {"w":"arrangement","ipa":"/əˈreɪndʒmənt/","m":"sự sắp xếp","c":"business"},
+  {"w":"arrest","ipa":"/əˈrest/","m":"bắt giữ","c":"lifestyle"},
+  {"w":"arrive","ipa":"/əˈraɪv/","m":"đến, tới nơi","c":"lifestyle"},
+  {"w":"arrow","ipa":"/ˈærəʊ/","m":"mũi tên","c":"tech"},
+  {"w":"art","ipa":"/ɑːt/","m":"nghệ thuật","c":"lifestyle"},
+  {"w":"article","ipa":"/ˈɑːtɪkəl/","m":"bài báo, điều khoản","c":"business"},
+  {"w":"artist","ipa":"/ˈɑːtɪst/","m":"nghệ sĩ","c":"lifestyle"},
+  {"w":"as","ipa":"/æz/","m":"như, khi, vì","c":"basic"},
+  {"w":"ashamed","ipa":"/əˈʃeɪmd/","m":"xấu hổ, hổ thẹn","c":"basic"},
+  {"w":"aside","ipa":"/əˈsaɪd/","m":"sang một bên, để riêng","c":"basic"},
+  {"w":"ask","ipa":"/ɑːsk/","m":"hỏi, yêu cầu","c":"basic"},
+  {"w":"asleep","ipa":"/əˈsliːp/","m":"đang ngủ, ngủ say","c":"basic"},
+  {"w":"aspect","ipa":"/ˈæspekt/","m":"khía cạnh, phương diện","c":"advanced"},
+  {"w":"assess","ipa":"/əˈses/","m":"đánh giá, thẩm định","c":"business"},
+  {"w":"asset","ipa":"/ˈæset/","m":"tài sản","c":"business"},
+  {"w":"assign","ipa":"/əˈsaɪn/","m":"phân công, giao việc","c":"business"},
+  {"w":"assist","ipa":"/əˈsɪst/","m":"hỗ trợ, giúp đỡ","c":"business"},
+  {"w":"associate","ipa":"/əˈsəʊʃieɪt/","m":"liên kết, cộng sự","c":"business"},
+  {"w":"assume","ipa":"/əˈsjuːm/","m":"giả định, đảm nhận","c":"advanced"},
+  {"w":"assure","ipa":"/əˈʃʊər/","m":"đảm bảo, cam đoan","c":"business"},
+  {"w":"atmosphere","ipa":"/ˈætməsfɪər/","m":"bầu không khí","c":"tech"},
+  {"w":"attach","ipa":"/əˈtætʃ/","m":"đính kèm, gắn vào","c":"tech"},
+  {"w":"attack","ipa":"/əˈtæk/","m":"tấn công","c":"lifestyle"},
+  {"w":"attempt","ipa":"/əˈtempt/","m":"nỗ lực, thử","c":"business"},
+  {"w":"attend","ipa":"/əˈtend/","m":"tham dự, chăm sóc","c":"business"},
+  {"w":"attention","ipa":"/əˈtenʃən/","m":"sự chú ý","c":"basic"},
+  {"w":"attitude","ipa":"/ˈætɪtjuːd/","m":"thái độ, quan điểm","c":"basic"},
+  {"w":"attract","ipa":"/əˈtrækt/","m":"thu hút, hấp dẫn","c":"business"},
+  {"w":"attribute","ipa":"/ˈætrɪbjuːt/","m":"thuộc tính, quy cho","c":"tech"},
+  {"w":"audience","ipa":"/ˈɔːdiəns/","m":"khán giả, thính giả","c":"lifestyle"},
+  {"w":"author","ipa":"/ˈɔːθər/","m":"tác giả","c":"lifestyle"},
+  {"w":"authority","ipa":"/ɔːˈθɒrəti/","m":"chính quyền, thẩm quyền","c":"business"},
+  {"w":"auto","ipa":"/ˈɔːtəʊ/","m":"tự động","c":"tech"},
+  {"w":"available","ipa":"/əˈveɪləbəl/","m":"có sẵn, rảnh rỗi","c":"business"},
+  {"w":"average","ipa":"/ˈævərɪdʒ/","m":"trung bình","c":"tech"},
+  {"w":"avoid","ipa":"/əˈvɔɪd/","m":"tránh, né tránh","c":"basic"},
+  {"w":"award","ipa":"/əˈwɔːd/","m":"giải thưởng, trao tặng","c":"business"},
+  {"w":"aware","ipa":"/əˈweər/","m":"nhận thức được, biết rõ","c":"basic"},
+  {"w":"away","ipa":"/əˈweɪ/","m":"xa, đi khỏi","c":"basic"},
+  {"w":"awful","ipa":"/ˈɔːfəl/","m":"tồi tệ, kinh khủng","c":"basic"},
+  {"w":"baby","ipa":"/ˈbeɪbi/","m":"em bé, trẻ sơ sinh","c":"basic"},
+  {"w":"back","ipa":"/bæk/","m":"lưng, phía sau, quay lại","c":"basic"},
+  {"w":"background","ipa":"/ˈbækɡraʊnd/","m":"nền tảng, lý lịch","c":"business"},
+  {"w":"bad","ipa":"/bæd/","m":"xấu, tệ, hỏng","c":"basic"},
+  {"w":"bag","ipa":"/bæɡ/","m":"túi, cặp","c":"lifestyle"},
+  {"w":"balance","ipa":"/ˈbæləns/","m":"sự cân bằng, số dư","c":"business"},
+  {"w":"ball","ipa":"/bɔːl/","m":"quả bóng","c":"lifestyle"},
+  {"w":"ban","ipa":"/bæn/","m":"cấm, lệnh cấm","c":"advanced"},
+  {"w":"band","ipa":"/bænd/","m":"ban nhạc, dải băng","c":"lifestyle"},
+  {"w":"bank","ipa":"/bæŋk/","m":"ngân hàng, bờ sông","c":"business"},
+  {"w":"bar","ipa":"/bɑːr/","m":"quán bar, thanh, rào chắn","c":"lifestyle"},
+  {"w":"barrier","ipa":"/ˈbæriər/","m":"rào cản","c":"advanced"},
+  {"w":"base","ipa":"/beɪs/","m":"cơ sở, nền tảng, gốc","c":"tech"},
+  {"w":"basic","ipa":"/ˈbeɪsɪk/","m":"cơ bản, nền tảng","c":"basic"},
+  {"w":"basis","ipa":"/ˈbeɪsɪs/","m":"nền tảng, cơ sở","c":"advanced"},
+  {"w":"bath","ipa":"/bɑːθ/","m":"bồn tắm, tắm","c":"lifestyle"},
+  {"w":"battle","ipa":"/ˈbætəl/","m":"trận chiến, đấu tranh","c":"lifestyle"},
+  {"w":"beach","ipa":"/biːtʃ/","m":"bãi biển","c":"lifestyle"},
+  {"w":"bear","ipa":"/beər/","m":"chịu đựng, sinh ra, gấu","c":"basic"},
+  {"w":"beat","ipa":"/biːt/","m":"đánh bại, nhịp đập","c":"basic"},
+  {"w":"beautiful","ipa":"/ˈbjuːtɪfəl/","m":"đẹp, xinh đẹp","c":"basic"},
+  {"w":"beauty","ipa":"/ˈbjuːti/","m":"vẻ đẹp","c":"lifestyle"},
+  {"w":"because","ipa":"/bɪˈkɒz/","m":"bởi vì","c":"basic"},
+  {"w":"become","ipa":"/bɪˈkʌm/","m":"trở nên, trở thành","c":"basic"},
+  {"w":"bed","ipa":"/bed/","m":"giường","c":"basic"},
+  {"w":"bedroom","ipa":"/ˈbedruːm/","m":"phòng ngủ","c":"lifestyle"},
+  {"w":"before","ipa":"/bɪˈfɔːr/","m":"trước, trước khi","c":"basic"},
+  {"w":"begin","ipa":"/bɪˈɡɪn/","m":"bắt đầu","c":"basic"},
+  {"w":"behave","ipa":"/bɪˈheɪv/","m":"cư xử, hoạt động","c":"basic"},
+  {"w":"behind","ipa":"/bɪˈhaɪnd/","m":"phía sau, chậm hơn","c":"basic"},
+  {"w":"belief","ipa":"/bɪˈliːf/","m":"niềm tin","c":"advanced"},
+  {"w":"believe","ipa":"/bɪˈliːv/","m":"tin, tin tưởng","c":"basic"},
+  {"w":"bell","ipa":"/bel/","m":"cái chuông","c":"lifestyle"},
+  {"w":"belong","ipa":"/bɪˈlɒŋ/","m":"thuộc về","c":"basic"},
+  {"w":"below","ipa":"/bɪˈləʊ/","m":"ở dưới, thấp hơn","c":"basic"},
+  {"w":"belt","ipa":"/belt/","m":"thắt lưng, dây đai","c":"lifestyle"},
+  {"w":"bench","ipa":"/bentʃ/","m":"ghế dài","c":"lifestyle"},
+  {"w":"bend","ipa":"/bend/","m":"uốn cong, cúi xuống","c":"tech"},
+  {"w":"beneath","ipa":"/bɪˈniːθ/","m":"ở ngay dưới","c":"advanced"},
+  {"w":"benefit","ipa":"/ˈbenɪfɪt/","m":"lợi ích, phúc lợi","c":"business"},
+  {"w":"best","ipa":"/best/","m":"tốt nhất, giỏi nhất","c":"basic"},
+  {"w":"bet","ipa":"/bet/","m":"cá cược, đánh cược","c":"lifestyle"},
+  {"w":"better","ipa":"/ˈbetər/","m":"tốt hơn, khỏe hơn","c":"basic"},
+  {"w":"between","ipa":"/bɪˈtwiːn/","m":"ở giữa","c":"basic"},
+  {"w":"beyond","ipa":"/bɪˈjɒnd/","m":"vượt ra ngoài, xa hơn","c":"advanced"},
+  {"w":"bicycle","ipa":"/ˈbaɪsɪkəl/","m":"xe đạp","c":"lifestyle"},
+  {"w":"big","ipa":"/bɪɡ/","m":"lớn, to","c":"basic"},
+  {"w":"bill","ipa":"/bɪl/","m":"hóa đơn, dự luật","c":"business"},
+  {"w":"billion","ipa":"/ˈbɪljən/","m":"một tỷ","c":"business"},
+  {"w":"binary","ipa":"/ˈbaɪnəri/","m":"nhị phân","c":"tech"},
+  {"w":"bind","ipa":"/baɪnd/","m":"ràng buộc, đóng sách","c":"tech"},
+  {"w":"biology","ipa":"/baɪˈɒlədʒi/","m":"sinh học","c":"tech"},
+  {"w":"bird","ipa":"/bɜːd/","m":"con chim","c":"lifestyle"},
+  {"w":"birth","ipa":"/bɜːθ/","m":"sự ra đời, sinh nở","c":"lifestyle"},
+  {"w":"bit","ipa":"/bɪt/","m":"một chút, mảnh nhỏ, bit","c":"tech"},
+  {"w":"bite","ipa":"/baɪt/","m":"cắn","c":"lifestyle"},
+  {"w":"bitter","ipa":"/ˈbɪtər/","m":"đắng, cay đắng","c":"basic"},
+  {"w":"black","ipa":"/blæk/","m":"màu đen","c":"basic"},
+  {"w":"blade","ipa":"/bleɪd/","m":"lưỡi dao, cánh quạt","c":"tech"},
+  {"w":"blame","ipa":"/bleɪm/","m":"đổ lỗi, trách móc","c":"basic"},
+  {"w":"blank","ipa":"/blæŋk/","m":"trống, tờ giấy trắng","c":"tech"},
+  {"w":"blind","ipa":"/blaɪnd/","m":"mù, thiếu sáng suốt","c":"advanced"},
+  {"w":"block","ipa":"/blɒk/","m":"khối, chặn lại","c":"tech"},
+  {"w":"blood","ipa":"/blʌd/","m":"máu, huyết","c":"lifestyle"},
+  {"w":"blow","ipa":"/bləʊ/","m":"thổi, cú đánh","c":"lifestyle"},
+  {"w":"blue","ipa":"/bluː/","m":"màu xanh dương","c":"basic"},
+  {"w":"board","ipa":"/bɔːd/","m":"bảng, ban quản trị, lên tàu","c":"business"},
+  {"w":"boat","ipa":"/bəʊt/","m":"thuyền, tàu nhỏ","c":"lifestyle"},
+  {"w":"body","ipa":"/ˈbɒdi/","m":"cơ thể, thân thể","c":"basic"},
+  {"w":"boil","ipa":"/bɔɪl/","m":"đun sôi, sôi","c":"lifestyle"},
+  {"w":"bold","ipa":"/bəʊld/","m":"in đậm, táo bạo","c":"tech"},
+  {"w":"bomb","ipa":"/bɒm/","m":"quả bom, đánh bom","c":"lifestyle"},
+  {"w":"bond","ipa":"/bɒnd/","m":"sự gắn kết, trái phiếu","c":"business"},
+  {"w":"bone","ipa":"/bəʊn/","m":"xương","c":"lifestyle"},
+  {"w":"book","ipa":"/bʊk/","m":"quyển sách, đặt chỗ","c":"lifestyle"},
+  {"w":"boom","ipa":"/buːm/","m":"bùng nổ, thịnh vượng","c":"business"},
+  {"w":"boost","ipa":"/buːst/","m":"thúc đẩy, tăng cường","c":"business"},
+  {"w":"boot","ipa":"/buːt/","m":"ủng, khởi động máy","c":"tech"},
+  {"w":"border","ipa":"/ˈbɔːdər/","m":"biên giới, viền","c":"lifestyle"},
+  {"w":"bored","ipa":"/bɔːd/","m":"chán, buồn chán","c":"basic"},
+  {"w":"boring","ipa":"/ˈbɔːrɪŋ/","m":"nhàm chán","c":"basic"},
+  {"w":"born","ipa":"/bɔːn/","m":"được sinh ra","c":"basic"},
+  {"w":"borrow","ipa":"/ˈbɒrəʊ/","m":"mượn, vay","c":"business"},
+  {"w":"boss","ipa":"/bɒs/","m":"sếp, ông chủ","c":"business"},
+  {"w":"both","ipa":"/bəʊθ/","m":"cả hai","c":"basic"},
+  {"w":"bother","ipa":"/ˈbɒðər/","m":"làm phiền, bận tâm","c":"basic"},
+  {"w":"bottle","ipa":"/ˈbɒtəl/","m":"cái chai","c":"lifestyle"},
+  {"w":"bottom","ipa":"/ˈbɒtəm/","m":"đáy, phần dưới cùng","c":"basic"},
+  {"w":"bound","ipa":"/baʊnd/","m":"bị ràng buộc, giới hạn","c":"advanced"},
+  {"w":"boundary","ipa":"/ˈbaʊndri/","m":"ranh giới","c":"advanced"},
+  {"w":"bowl","ipa":"/bəʊl/","m":"cái bát, tô","c":"lifestyle"},
+  {"w":"box","ipa":"/bɒks/","m":"cái hộp, ô","c":"lifestyle"},
+  {"w":"boy","ipa":"/bɔɪ/","m":"bé trai, cậu bé","c":"basic"},
+  {"w":"brain","ipa":"/breɪn/","m":"não bộ, trí thông minh","c":"tech"},
+  {"w":"branch","ipa":"/brɑːntʃ/","m":"cành cây, chi nhánh","c":"business"},
+  {"w":"brand","ipa":"/brænd/","m":"thương hiệu, nhãn hiệu","c":"business"},
+  {"w":"brave","ipa":"/breɪv/","m":"dũng cảm, gan dạ","c":"basic"},
+  {"w":"bread","ipa":"/bred/","m":"bánh mì","c":"lifestyle"},
+  {"w":"break","ipa":"/breɪk/","m":"làm vỡ, giờ nghỉ, phá vỡ","c":"basic"},
+  {"w":"breakfast","ipa":"/ˈbrekfəst/","m":"bữa sáng","c":"lifestyle"},
+  {"w":"breath","ipa":"/breθ/","m":"hơi thở","c":"lifestyle"},
+  {"w":"breathe","ipa":"/briːð/","m":"hít thở, thở","c":"lifestyle"},
+  {"w":"bridge","ipa":"/brɪdʒ/","m":"cây cầu, cầu nối","c":"lifestyle"},
+  {"w":"brief","ipa":"/briːf/","m":"ngắn gọn, tóm tắt","c":"business"},
+  {"w":"bright","ipa":"/braɪt/","m":"sáng, thông minh, tươi sáng","c":"basic"},
+  {"w":"brilliant","ipa":"/ˈbrɪliənt/","m":"rực rỡ, xuất sắc","c":"basic"},
+  {"w":"bring","ipa":"/brɪŋ/","m":"mang đến, đem lại","c":"basic"},
+  {"w":"broad","ipa":"/brɔːd/","m":"rộng, bao quát","c":"advanced"},
+  {"w":"broadcast","ipa":"/ˈbrɔːdkɑːst/","m":"phát sóng, phát thanh","c":"tech"},
+  {"w":"broken","ipa":"/ˈbrəʊkən/","m":"bị vỡ, hỏng","c":"basic"},
+  {"w":"brother","ipa":"/ˈbrʌðər/","m":"anh/em trai","c":"basic"},
+  {"w":"brown","ipa":"/braʊn/","m":"màu nâu","c":"basic"},
+  {"w":"browser","ipa":"/ˈbraʊzər/","m":"trình duyệt","c":"tech"},
+  {"w":"brush","ipa":"/brʌʃ/","m":"bàn chải, chải, quét","c":"lifestyle"},
+  {"w":"bubble","ipa":"/ˈbʌbəl/","m":"bong bóng","c":"tech"},
+  {"w":"bucket","ipa":"/ˈbʌkɪt/","m":"cái xô","c":"lifestyle"},
+  {"w":"budget","ipa":"/ˈbʌdʒɪt/","m":"ngân sách","c":"business"},
+  {"w":"buffer","ipa":"/ˈbʌfər/","m":"bộ đệm","c":"tech"},
+  {"w":"bug","ipa":"/bʌɡ/","m":"lỗi phần mềm, bọ","c":"tech"},
+  {"w":"build","ipa":"/bɪld/","m":"xây dựng, tạo dựng","c":"business"},
+  {"w":"building","ipa":"/ˈbɪldɪŋ/","m":"tòa nhà, công trình","c":"lifestyle"},
+  {"w":"bulb","ipa":"/bʌlb/","m":"bóng đèn","c":"tech"},
+  {"w":"bulk","ipa":"/bʌlk/","m":"phần lớn, số lượng lớn","c":"business"},
+  {"w":"bullet","ipa":"/ˈbʊlɪt/","m":"viên đạn, dấu đầu dòng","c":"tech"},
+  {"w":"bunch","ipa":"/bʌntʃ/","m":"bó, chùm, nhóm","c":"basic"},
+  {"w":"burden","ipa":"/ˈbɜːdən/","m":"gánh nặng","c":"advanced"},
+  {"w":"bureau","ipa":"/ˈbjʊərəʊ/","m":"cục, văn phòng","c":"business"},
+  {"w":"burn","ipa":"/bɜːn/","m":"đốt, cháy, bỏng","c":"lifestyle"},
+  {"w":"burst","ipa":"/bɜːst/","m":"nổ tung, bùng phát","c":"advanced"},
+  {"w":"bury","ipa":"/ˈberi/","m":"chôn cất, giấu kỹ","c":"lifestyle"},
+  {"w":"bus","ipa":"/bʌs/","m":"xe buýt","c":"lifestyle"},
+  {"w":"business","ipa":"/ˈbɪznəs/","m":"kinh doanh, doanh nghiệp","c":"business"},
+  {"w":"busy","ipa":"/ˈbɪzi/","m":"bận rộn","c":"basic"},
+  {"w":"but","ipa":"/bʌt/","m":"nhưng, ngoại trừ","c":"basic"},
+  {"w":"butter","ipa":"/ˈbʌtər/","m":"bơ","c":"lifestyle"},
+  {"w":"button","ipa":"/ˈbʌtən/","m":"cái nút, nút bấm","c":"tech"},
+  {"w":"buy","ipa":"/baɪ/","m":"mua","c":"basic"},
+  {"w":"buyer","ipa":"/ˈbaɪər/","m":"người mua","c":"business"},
+  {"w":"by","ipa":"/baɪ/","m":"bởi, bên cạnh, trước","c":"basic"},
+  {"w":"byte","ipa":"/baɪt/","m":"byte (8 bit)","c":"tech"},
+  {"w":"cable","ipa":"/ˈkeɪbəl/","m":"dây cáp","c":"tech"},
+  {"w":"cache","ipa":"/kæʃ/","m":"bộ nhớ đệm","c":"tech"},
+  {"w":"cafe","ipa":"/ˈkæfeɪ/","m":"quán cà phê","c":"lifestyle"},
+  {"w":"cake","ipa":"/keɪk/","m":"bánh ngọt","c":"lifestyle"},
+  {"w":"calculate","ipa":"/ˈkælkjuleɪt/","m":"tính toán","c":"tech"},
+  {"w":"call","ipa":"/kɔːl/","m":"gọi, cuộc gọi","c":"basic"},
+  {"w":"calm","ipa":"/kɑːm/","m":"bình tĩnh, yên ả","c":"basic"},
+  {"w":"camera","ipa":"/ˈkæmərə/","m":"máy ảnh, camera","c":"lifestyle"},
+  {"w":"camp","ipa":"/kæmp/","m":"cắm trại, trại","c":"lifestyle"},
+  {"w":"campaign","ipa":"/kæmˈpeɪn/","m":"chiến dịch","c":"business"},
+  {"w":"campus","ipa":"/ˈkæmpəs/","m":"khuôn viên trường","c":"advanced"},
+  {"w":"can","ipa":"/kæn/","m":"có thể, lon/hộp","c":"basic"},
+  {"w":"cancel","ipa":"/ˈkænsəl/","m":"hủy bỏ","c":"business"},
+  {"w":"cancer","ipa":"/ˈkænsər/","m":"bệnh ung thư","c":"lifestyle"},
+  {"w":"candidate","ipa":"/ˈkændɪdət/","m":"ứng viên, thí sinh","c":"business"},
+  {"w":"cap","ipa":"/kæp/","m":"mũ lưỡi trai, nắp, giới hạn","c":"lifestyle"},
+  {"w":"capable","ipa":"/ˈkeɪpəbəl/","m":"có năng lực, có thể","c":"advanced"},
+  {"w":"capacity","ipa":"/kəˈpæsəti/","m":"sức chứa, công suất","c":"tech"},
+  {"w":"capital","ipa":"/ˈkæpɪtəl/","m":"thủ đô, vốn","c":"business"},
+  {"w":"captain","ipa":"/ˈkæptɪn/","m":"đội trưởng, thuyền trưởng","c":"lifestyle"},
+  {"w":"capture","ipa":"/ˈkæptʃər/","m":"nắm bắt, ghi lại","c":"tech"},
+  {"w":"car","ipa":"/kɑːr/","m":"xe hơi, ô tô","c":"lifestyle"},
+  {"w":"card","ipa":"/kɑːd/","m":"thẻ, tấm thiệp","c":"lifestyle"},
+  {"w":"care","ipa":"/keər/","m":"quan tâm, chăm sóc","c":"basic"},
+  {"w":"career","ipa":"/kəˈrɪər/","m":"sự nghiệp, nghề nghiệp","c":"business"},
+  {"w":"careful","ipa":"/ˈkeəfəl/","m":"cẩn thận, chu đáo","c":"basic"},
+  {"w":"careless","ipa":"/ˈkeələs/","m":"bất cẩn, cẩu thả","c":"basic"},
+  {"w":"carry","ipa":"/ˈkæri/","m":"mang, vác, chở","c":"basic"},
+  {"w":"case","ipa":"/keɪs/","m":"trường hợp, vụ việc, hộp","c":"business"},
+  {"w":"cash","ipa":"/kæʃ/","m":"tiền mặt","c":"business"},
+  {"w":"cast","ipa":"/kɑːst/","m":"tung, ném, dàn diễn viên","c":"lifestyle"},
+  {"w":"castle","ipa":"/ˈkɑːsəl/","m":"lâu đài","c":"lifestyle"},
+  {"w":"casual","ipa":"/ˈkæʒuəl/","m":"bình thường, không trang trọng","c":"basic"},
+  {"w":"cat","ipa":"/kæt/","m":"con mèo","c":"lifestyle"},
+  {"w":"catch","ipa":"/kætʃ/","m":"bắt, kịp, hiểu được","c":"basic"},
+  {"w":"category","ipa":"/ˈkætəɡəri/","m":"danh mục, loại","c":"business"},
+  {"w":"cause","ipa":"/kɔːz/","m":"nguyên nhân, gây ra","c":"basic"},
+  {"w":"ceiling","ipa":"/ˈsiːlɪŋ/","m":"trần nhà","c":"lifestyle"},
+  {"w":"celebrate","ipa":"/ˈselɪbreɪt/","m":"ăn mừng, kỷ niệm","c":"lifestyle"},
+  {"w":"cell","ipa":"/sel/","m":"tế bào, ô, pin","c":"tech"},
+  {"w":"cent","ipa":"/sent/","m":"xu (1/100 đô la)","c":"business"},
+  {"w":"central","ipa":"/ˈsentrəl/","m":"trung tâm, cốt lõi","c":"business"},
+  {"w":"centre","ipa":"/ˈsentər/","m":"trung tâm","c":"lifestyle"},
+  {"w":"century","ipa":"/ˈsentʃəri/","m":"thế kỷ","c":"lifestyle"},
+  {"w":"ceremony","ipa":"/ˈserəməni/","m":"buổi lễ, nghi thức","c":"lifestyle"},
+  {"w":"certain","ipa":"/ˈsɜːtən/","m":"chắc chắn, nhất định","c":"basic"},
+  {"w":"certainly","ipa":"/ˈsɜːtənli/","m":"chắc chắn rồi","c":"basic"},
+  {"w":"chain","ipa":"/tʃeɪn/","m":"chuỗi, xích","c":"business"},
+  {"w":"chair","ipa":"/tʃeər/","m":"cái ghế, chủ tọa","c":"lifestyle"},
+  {"w":"challenge","ipa":"/ˈtʃælɪndʒ/","m":"thử thách, thách thức","c":"business"},
+  {"w":"chamber","ipa":"/ˈtʃeɪmbər/","m":"buồng, phòng họp","c":"advanced"},
+  {"w":"champion","ipa":"/ˈtʃæmpiən/","m":"nhà vô địch","c":"lifestyle"},
+  {"w":"chance","ipa":"/tʃɑːns/","m":"cơ hội, sự tình cờ","c":"basic"},
+  {"w":"change","ipa":"/tʃeɪndʒ/","m":"thay đổi, tiền lẻ","c":"basic"},
+  {"w":"channel","ipa":"/ˈtʃænəl/","m":"kênh, luồng","c":"tech"},
+  {"w":"chapter","ipa":"/ˈtʃæptər/","m":"chương (sách)","c":"advanced"},
+  {"w":"character","ipa":"/ˈkærəktər/","m":"nhân vật, tính cách, ký tự","c":"tech"},
+  {"w":"charge","ipa":"/tʃɑːdʒ/","m":"tính phí, nạp điện, trách nhiệm","c":"business"},
+  {"w":"charity","ipa":"/ˈtʃærəti/","m":"từ thiện, tổ chức từ thiện","c":"lifestyle"},
+  {"w":"chart","ipa":"/tʃɑːt/","m":"biểu đồ, đồ thị","c":"business"},
+  {"w":"chase","ipa":"/tʃeɪs/","m":"đuổi theo, săn đuổi","c":"lifestyle"},
+  {"w":"cheap","ipa":"/tʃiːp/","m":"rẻ, giá rẻ","c":"lifestyle"},
+  {"w":"cheat","ipa":"/tʃiːt/","m":"gian lận, lừa dối","c":"basic"},
+  {"w":"check","ipa":"/tʃek/","m":"kiểm tra, séc","c":"business"},
+  {"w":"cheek","ipa":"/tʃiːk/","m":"má","c":"lifestyle"},
+  {"w":"cheer","ipa":"/tʃɪər/","m":"cổ vũ, reo hò","c":"basic"},
+  {"w":"cheese","ipa":"/tʃiːz/","m":"phô mai","c":"lifestyle"},
+  {"w":"chemical","ipa":"/ˈkemɪkəl/","m":"hóa chất, thuộc hóa học","c":"tech"},
+  {"w":"chest","ipa":"/tʃest/","m":"ngực, rương","c":"lifestyle"},
+  {"w":"chicken","ipa":"/ˈtʃɪkɪn/","m":"thịt gà, con gà","c":"lifestyle"},
+  {"w":"chief","ipa":"/tʃiːf/","m":"chính, đứng đầu, lãnh đạo","c":"business"},
+  {"w":"child","ipa":"/tʃaɪld/","m":"đứa trẻ","c":"basic"},
+  {"w":"childhood","ipa":"/ˈtʃaɪldhʊd/","m":"tuổi thơ","c":"basic"},
+  {"w":"chip","ipa":"/tʃɪp/","m":"vi mạch, khoai tây chiên, mẻ","c":"tech"},
+  {"w":"choice","ipa":"/tʃɔɪs/","m":"sự lựa chọn","c":"basic"},
+  {"w":"choose","ipa":"/tʃuːz/","m":"chọn, lựa chọn","c":"basic"},
+  {"w":"church","ipa":"/tʃɜːtʃ/","m":"nhà thờ","c":"lifestyle"},
+  {"w":"circle","ipa":"/ˈsɜːkəl/","m":"hình tròn, vòng tròn","c":"tech"},
+  {"w":"circuit","ipa":"/ˈsɜːkɪt/","m":"mạch điện, vòng đua","c":"tech"},
+  {"w":"circumstance","ipa":"/ˈsɜːkəmstəns/","m":"hoàn cảnh, tình huống","c":"advanced"},
+  {"w":"cite","ipa":"/saɪt/","m":"trích dẫn, nêu dẫn chứng","c":"advanced"},
+  {"w":"citizen","ipa":"/ˈsɪtɪzən/","m":"công dân","c":"lifestyle"},
+  {"w":"city","ipa":"/ˈsɪti/","m":"thành phố","c":"lifestyle"},
+  {"w":"civil","ipa":"/ˈsɪvəl/","m":"dân sự, lịch sự","c":"advanced"},
+  {"w":"claim","ipa":"/kleɪm/","m":"tuyên bố, yêu cầu bồi thường","c":"business"},
+  {"w":"class","ipa":"/klɑːs/","m":"lớp học, hạng, loại","c":"basic"},
+  {"w":"classic","ipa":"/ˈklæsɪk/","m":"cổ điển, kinh điển","c":"lifestyle"},
+  {"w":"classify","ipa":"/ˈklæsɪfaɪ/","m":"phân loại","c":"tech"},
+  {"w":"clean","ipa":"/kliːn/","m":"sạch sẽ, dọn dẹp","c":"basic"},
+  {"w":"clear","ipa":"/klɪər/","m":"rõ ràng, quang đãng, xóa sạch","c":"basic"},
+  {"w":"clerk","ipa":"/klɑːk/","m":"nhân viên văn phòng, thư ký","c":"business"},
+  {"w":"clever","ipa":"/ˈklevər/","m":"khôn ngoan, thông minh","c":"basic"},
+  {"w":"click","ipa":"/klɪk/","m":"nhấp chuột, tiếng lách cách","c":"tech"},
+  {"w":"client","ipa":"/ˈklaɪənt/","m":"khách hàng","c":"business"},
+  {"w":"climate","ipa":"/ˈklaɪmət/","m":"khí hậu","c":"tech"},
+  {"w":"climb","ipa":"/klaɪm/","m":"leo, trèo, tăng lên","c":"lifestyle"},
+  {"w":"clinic","ipa":"/ˈklɪnɪk/","m":"phòng khám","c":"lifestyle"},
+  {"w":"clip","ipa":"/klɪp/","m":"kẹp, đoạn video ngắn","c":"tech"},
+  {"w":"clock","ipa":"/klɒk/","m":"đồng hồ treo tường/để bàn","c":"lifestyle"},
+  {"w":"close","ipa":"/kləʊz/","m":"đóng, gần, thân thiết","c":"basic"},
+  {"w":"closet","ipa":"/ˈklɒzɪt/","m":"tủ quần áo nhỏ","c":"lifestyle"},
+  {"w":"cloth","ipa":"/klɒθ/","m":"vải, khăn lau","c":"lifestyle"},
+  {"w":"clothes","ipa":"/kləʊðz/","m":"quần áo","c":"lifestyle"},
+  {"w":"cloud","ipa":"/klaʊd/","m":"đám mây, đám mây dữ liệu","c":"tech"},
+  {"w":"club","ipa":"/klʌb/","m":"câu lạc bộ","c":"lifestyle"},
+  {"w":"clue","ipa":"/kluː/","m":"manh mối, gợi ý","c":"basic"},
+  {"w":"cluster","ipa":"/ˈklʌstər/","m":"cụm, chùm","c":"tech"},
+  {"w":"coach","ipa":"/kəʊtʃ/","m":"huấn luyện viên, xe khách","c":"business"},
+  {"w":"coal","ipa":"/kəʊl/","m":"than đá","c":"tech"},
+  {"w":"coast","ipa":"/kəʊst/","m":"bờ biển, vùng ven biển","c":"lifestyle"},
+  {"w":"coat","ipa":"/kəʊt/","m":"áo khoác, lớp phủ","c":"lifestyle"},
+  {"w":"code","ipa":"/kəʊd/","m":"mã, mã lập trình, mật mã","c":"tech"},
+  {"w":"coffee","ipa":"/ˈkɒfi/","m":"cà phê","c":"lifestyle"},
+  {"w":"coin","ipa":"/kɔɪn/","m":"tiền xu, đặt ra từ mới","c":"business"},
+  {"w":"cold","ipa":"/kəʊld/","m":"lạnh, cảm lạnh, lạnh lùng","c":"basic"},
+  {"w":"collapse","ipa":"/kəˈlæps/","m":"sụp đổ, suy sụp","c":"advanced"},
+  {"w":"colleague","ipa":"/ˈkɒliːɡ/","m":"đồng nghiệp","c":"business"},
+  {"w":"collect","ipa":"/kəˈlekt/","m":"thu thập, sưu tầm","c":"business"},
+  {"w":"collection","ipa":"/kəˈlekʃən/","m":"bộ sưu tập, sự thu thập","c":"lifestyle"},
+  {"w":"college","ipa":"/ˈkɒlɪdʒ/","m":"cao đẳng, đại học","c":"advanced"},
+  {"w":"colour","ipa":"/ˈkʌlər/","m":"màu sắc","c":"basic"},
+  {"w":"column","ipa":"/ˈkɒləm/","m":"cột, chuyên mục","c":"tech"},
+  {"w":"combine","ipa":"/kəmˈbaɪn/","m":"kết hợp, phối hợp","c":"tech"},
+  {"w":"come","ipa":"/kʌm/","m":"đến, tới","c":"basic"},
+  {"w":"comedy","ipa":"/ˈkɒmədi/","m":"hài kịch, phim hài","c":"lifestyle"},
+  {"w":"comfort","ipa":"/ˈkʌmfət/","m":"sự thoải mái, an ủi","c":"basic"},
+  {"w":"comfortable","ipa":"/ˈkʌmfətəbəl/","m":"thoải mái, dễ chịu","c":"basic"},
+  {"w":"command","ipa":"/kəˈmɑːnd/","m":"ra lệnh, câu lệnh","c":"tech"},
+  {"w":"comment","ipa":"/ˈkɒment/","m":"bình luận, nhận xét","c":"business"},
+  {"w":"commerce","ipa":"/ˈkɒmɜːs/","m":"thương mại","c":"business"},
+  {"w":"commit","ipa":"/kəˈmɪt/","m":"cam kết, phạm phải","c":"business"},
+  {"w":"committee","ipa":"/kəˈmɪti/","m":"ủy ban, ban chấp hành","c":"business"},
+  {"w":"common","ipa":"/ˈkɒmən/","m":"phổ biến, chung","c":"basic"},
+  {"w":"communicate","ipa":"/kəˈmjuːnɪkeɪt/","m":"giao tiếp, truyền đạt","c":"business"},
+  {"w":"community","ipa":"/kəˈmjuːnəti/","m":"cộng đồng","c":"lifestyle"},
+  {"w":"company","ipa":"/ˈkʌmpəni/","m":"công ty, sự đồng hành","c":"business"},
+  {"w":"compare","ipa":"/kəmˈpeər/","m":"so sánh, đối chiếu","c":"advanced"},
+  {"w":"compete","ipa":"/kəmˈpiːt/","m":"cạnh tranh, thi đấu","c":"business"},
+  {"w":"competent","ipa":"/ˈkɒmpɪtənt/","m":"có năng lực, thành thạo","c":"business"},
+  {"w":"competition","ipa":"/ˌkɒmpəˈtɪʃən/","m":"cuộc thi, sự cạnh tranh","c":"business"},
+  {"w":"compile","ipa":"/kəmˈpaɪl/","m":"biên dịch, tổng hợp","c":"tech"},
+  {"w":"complain","ipa":"/kəmˈpleɪn/","m":"phàn nàn, khiếu nại","c":"basic"},
+  {"w":"complaint","ipa":"/kəmˈpleɪnt/","m":"lời phàn nàn, khiếu nại","c":"business"},
+  {"w":"complete","ipa":"/kəmˈpliːt/","m":"hoàn thành, đầy đủ","c":"basic"},
+  {"w":"complex","ipa":"/ˈkɒmpleks/","m":"phức tạp, khu phức hợp","c":"tech"},
+  {"w":"component","ipa":"/kəmˈpəʊnənt/","m":"thành phần, linh kiện","c":"tech"},
+  {"w":"compose","ipa":"/kəmˈpəʊz/","m":"soạn thảo, cấu thành","c":"advanced"},
+  {"w":"compound","ipa":"/ˈkɒmpaʊnd/","m":"hợp chất, phức hợp","c":"tech"},
+  {"w":"comprehensive","ipa":"/ˌkɒmprɪˈhensɪv/","m":"toàn diện, bao quát","c":"advanced"},
+  {"w":"compress","ipa":"/kəmˈpres/","m":"nén lại","c":"tech"},
+  {"w":"compute","ipa":"/kəmˈpjuːt/","m":"tính toán","c":"tech"},
+  {"w":"computer","ipa":"/kəmˈpjuːtər/","m":"máy tính","c":"tech"},
+  {"w":"concept","ipa":"/ˈkɒnsept/","m":"khái niệm, ý tưởng","c":"advanced"},
+  {"w":"concern","ipa":"/kənˈsɜːn/","m":"mối quan tâm, liên quan đến","c":"business"},
+  {"w":"concert","ipa":"/ˈkɒnsət/","m":"buổi hòa nhạc","c":"lifestyle"},
+  {"w":"conclude","ipa":"/kənˈkluːd/","m":"kết luận, kết thúc","c":"advanced"},
+  {"w":"conclusion","ipa":"/kənˈkluːʒən/","m":"kết luận, phần kết","c":"advanced"},
+  {"w":"concrete","ipa":"/ˈkɒŋkriːt/","m":"bê tông, cụ thể","c":"tech"},
+  {"w":"condition","ipa":"/kənˈdɪʃən/","m":"điều kiện, tình trạng","c":"business"},
+  {"w":"conduct","ipa":"/ˈkɒndʌkt/","m":"tiến hành, hạnh kiểm, dẫn điện","c":"advanced"},
+  {"w":"conference","ipa":"/ˈkɒnfərəns/","m":"hội nghị, hội thảo","c":"business"},
+  {"w":"confess","ipa":"/kənˈfes/","m":"thú nhận, thừa nhận","c":"advanced"},
+  {"w":"confidence","ipa":"/ˈkɒnfɪdəns/","m":"sự tự tin, tin cậy","c":"basic"},
+  {"w":"confident","ipa":"/ˈkɒnfɪdənt/","m":"tự tin","c":"basic"},
+  {"w":"confirm","ipa":"/kənˈfɜːm/","m":"xác nhận","c":"business"},
+  {"w":"conflict","ipa":"/ˈkɒnflɪkt/","m":"xung đột, mâu thuẫn","c":"business"},
+  {"w":"confuse","ipa":"/kənˈfjuːz/","m":"làm bối rối, nhầm lẫn","c":"basic"},
+  {"w":"connect","ipa":"/kəˈnekt/","m":"kết nối, liên kết","c":"tech"},
+  {"w":"conscious","ipa":"/ˈkɒnʃəs/","m":"có ý thức, tỉnh táo","c":"advanced"},
+  {"w":"consensus","ipa":"/kənˈsensəs/","m":"sự đồng thuận","c":"advanced"},
+  {"w":"consequence","ipa":"/ˈkɒnsɪkwəns/","m":"hậu quả, hệ quả","c":"advanced"},
+  {"w":"conservative","ipa":"/kənˈsɜːvətɪv/","m":"bảo thủ, thận trọng","c":"advanced"},
+  {"w":"consider","ipa":"/kənˈsɪdər/","m":"cân nhắc, xem xét","c":"basic"},
+  {"w":"considerable","ipa":"/kənˈsɪdərəbəl/","m":"đáng kể, lớn","c":"advanced"},
+  {"w":"consist","ipa":"/kənˈsɪst/","m":"bao gồm, gồm có","c":"advanced"},
+  {"w":"consistent","ipa":"/kənˈsɪstənt/","m":"nhất quán, kiên định","c":"tech"},
+  {"w":"console","ipa":"/kənˈsəʊl/","m":"bảng điều khiển, an ủi","c":"tech"},
+  {"w":"constant","ipa":"/ˈkɒnstənt/","m":"không đổi, liên tục, hằng số","c":"tech"},
+  {"w":"construct","ipa":"/kənˈstrʌkt/","m":"xây dựng, dựng lên","c":"tech"},
+  {"w":"consult","ipa":"/kənˈsʌlt/","m":"tham khảo ý kiến, tư vấn","c":"business"},
+  {"w":"consume","ipa":"/kənˈsjuːm/","m":"tiêu thụ, sử dụng","c":"business"},
+  {"w":"consumer","ipa":"/kənˈsjuːmər/","m":"người tiêu dùng","c":"business"},
+  {"w":"contact","ipa":"/ˈkɒntækt/","m":"liên hệ, tiếp xúc","c":"business"},
+  {"w":"contain","ipa":"/kənˈteɪn/","m":"chứa đựng, bao gồm","c":"basic"},
+  {"w":"container","ipa":"/kənˈteɪnər/","m":"thùng chứa, container","c":"tech"},
+  {"w":"content","ipa":"/ˈkɒntent/","m":"nội dung, hài lòng","c":"business"},
+  {"w":"contest","ipa":"/ˈkɒntest/","m":"cuộc thi, tranh tài","c":"lifestyle"},
+  {"w":"context","ipa":"/ˈkɒntekst/","m":"ngữ cảnh, bối cảnh","c":"advanced"},
+  {"w":"continent","ipa":"/ˈkɒntɪnənt/","m":"châu lục","c":"lifestyle"},
+  {"w":"continue","ipa":"/kənˈtɪnjuː/","m":"tiếp tục","c":"basic"},
+  {"w":"contract","ipa":"/ˈkɒntrækt/","m":"hợp đồng, thu hẹp","c":"business"},
+  {"w":"contrast","ipa":"/ˈkɒntrɑːst/","m":"sự tương phản, đối lập","c":"advanced"},
+  {"w":"contribute","ipa":"/kənˈtrɪbjuːt/","m":"đóng góp, góp phần","c":"business"},
+  {"w":"control","ipa":"/kənˈtrəʊl/","m":"kiểm soát, điều khiển","c":"tech"},
+  {"w":"controversy","ipa":"/ˈkɒntrəvɜːsi/","m":"sự tranh cãi","c":"advanced"},
+  {"w":"convenient","ipa":"/kənˈviːniənt/","m":"thuận tiện, tiện lợi","c":"lifestyle"},
+  {"w":"convention","ipa":"/kənˈvenʃən/","m":"quy ước, hội nghị","c":"advanced"},
+  {"w":"conversation","ipa":"/ˌkɒnvəˈseɪʃən/","m":"cuộc trò chuyện","c":"basic"},
+  {"w":"convert","ipa":"/kənˈvɜːt/","m":"chuyển đổi","c":"tech"},
+  {"w":"convince","ipa":"/kənˈvɪns/","m":"thuyết phục","c":"business"},
+  {"w":"cook","ipa":"/kʊk/","m":"nấu ăn, đầu bếp","c":"lifestyle"},
+  {"w":"cookie","ipa":"/ˈkʊki/","m":"bánh quy, cookie trình duyệt","c":"tech"},
+  {"w":"cool","ipa":"/kuːl/","m":"mát mẻ, ngầu, bình tĩnh","c":"basic"},
+  {"w":"copy","ipa":"/ˈkɒpi/","m":"sao chép, bản sao","c":"tech"},
+  {"w":"core","ipa":"/kɔːr/","m":"cốt lõi, lõi","c":"tech"},
+  {"w":"corner","ipa":"/ˈkɔːnər/","m":"góc, góc đường","c":"lifestyle"},
+  {"w":"corporate","ipa":"/ˈkɔːpərət/","m":"thuộc doanh nghiệp/tập đoàn","c":"business"},
+  {"w":"correct","ipa":"/kəˈrekt/","m":"đúng, chính xác, sửa lại","c":"basic"},
+  {"w":"correspond","ipa":"/ˌkɒrɪˈspɒnd/","m":"tương ứng, trao đổi thư từ","c":"advanced"},
+  {"w":"cost","ipa":"/kɒst/","m":"chi phí, trị giá","c":"business"},
+  {"w":"cotton","ipa":"/ˈkɒtən/","m":"bông, vải cotton","c":"lifestyle"},
+  {"w":"couch","ipa":"/kaʊtʃ/","m":"ghế sofa dài","c":"lifestyle"},
+  {"w":"cough","ipa":"/kɒf/","m":"ho, tiếng ho","c":"lifestyle"},
+  {"w":"could","ipa":"/kʊd/","m":"có thể (quá khứ của can)","c":"basic"},
+  {"w":"council","ipa":"/ˈkaʊnsəl/","m":"hội đồng","c":"business"},
+  {"w":"count","ipa":"/kaʊnt/","m":"đếm, tính đến, có giá trị","c":"basic"},
+  {"w":"counter","ipa":"/ˈkaʊntər/","m":"quầy, bộ đếm, phản bác","c":"tech"},
+  {"w":"country","ipa":"/ˈkʌntri/","m":"đất nước, vùng quê","c":"lifestyle"},
+  {"w":"county","ipa":"/ˈkaʊnti/","m":"hạt, quận","c":"lifestyle"},
+  {"w":"couple","ipa":"/ˈkʌpəl/","m":"cặp, đôi, vài","c":"basic"},
+  {"w":"courage","ipa":"/ˈkʌrɪdʒ/","m":"lòng can đảm, dũng khí","c":"basic"},
+  {"w":"course","ipa":"/kɔːs/","m":"khóa học, lộ trình, món ăn","c":"lifestyle"},
+  {"w":"court","ipa":"/kɔːt/","m":"tòa án, sân chơi","c":"lifestyle"},
+  {"w":"cousin","ipa":"/ˈkʌzən/","m":"anh/chị/em họ","c":"basic"},
+  {"w":"cover","ipa":"/ˈkʌvər/","m":"che phủ, bìa, bao quát","c":"basic"},
+  {"w":"cow","ipa":"/kaʊ/","m":"con bò cái","c":"lifestyle"},
+  {"w":"crack","ipa":"/kræk/","m":"nứt, phá vỡ, tiếng răng rắc","c":"tech"},
+  {"w":"craft","ipa":"/krɑːft/","m":"thủ công, nghề thủ công, kỹ xảo","c":"lifestyle"},
+  {"w":"crash","ipa":"/kræʃ/","m":"va chạm, sập/treo hệ thống","c":"tech"},
+  {"w":"crazy","ipa":"/ˈkreɪzi/","m":"điên rồ, cuồng nhiệt","c":"basic"},
+  {"w":"cream","ipa":"/kriːm/","m":"kem, màu kem","c":"lifestyle"},
+  {"w":"create","ipa":"/kriˈeɪt/","m":"tạo ra, sáng tạo","c":"business"},
+  {"w":"creation","ipa":"/kriˈeɪʃən/","m":"sự sáng tạo, tác phẩm","c":"advanced"},
+  {"w":"creative","ipa":"/kriˈeɪtɪv/","m":"sáng tạo","c":"business"},
+  {"w":"creature","ipa":"/ˈkriːtʃər/","m":"sinh vật, tạo vật","c":"lifestyle"},
+  {"w":"credit","ipa":"/ˈkredɪt/","m":"tín dụng, tín chỉ, ghi nhận","c":"business"},
+  {"w":"crew","ipa":"/kruː/","m":"phi hành đoàn, đội ngũ","c":"lifestyle"},
+  {"w":"crime","ipa":"/kraɪm/","m":"tội ác, tội phạm","c":"lifestyle"},
+  {"w":"crisis","ipa":"/ˈkraɪsɪs/","m":"khủng hoảng","c":"business"},
+  {"w":"criterion","ipa":"/kraɪˈtɪəriən/","m":"tiêu chí, tiêu chuẩn","c":"advanced"},
+  {"w":"critic","ipa":"/ˈkrɪtɪk/","m":"nhà phê bình, người chỉ trích","c":"advanced"},
+  {"w":"critical","ipa":"/ˈkrɪtɪkəl/","m":"quan trọng, mang tính phê phán","c":"advanced"},
+  {"w":"criticism","ipa":"/ˈkrɪtɪsɪzəm/","m":"sự phê bình, chỉ trích","c":"advanced"},
+  {"w":"crop","ipa":"/krɒp/","m":"mùa màng, cây trồng, cắt xén","c":"tech"},
+  {"w":"cross","ipa":"/krɒs/","m":"băng qua, chữ thập, cáu kỉnh","c":"lifestyle"},
+  {"w":"crowd","ipa":"/kraʊd/","m":"đám đông","c":"lifestyle"},
+  {"w":"crown","ipa":"/kraʊn/","m":"vương miện","c":"lifestyle"},
+  {"w":"crucial","ipa":"/ˈkruːʃəl/","m":"then chốt, cực kỳ quan trọng","c":"advanced"},
+  {"w":"cruel","ipa":"/ˈkruːəl/","m":"tàn nhẫn, độc ác","c":"basic"},
+  {"w":"crush","ipa":"/krʌʃ/","m":"nghiền nát, cảm nắng","c":"basic"},
+  {"w":"cry","ipa":"/kraɪ/","m":"khóc, kêu lên","c":"basic"},
+  {"w":"crystal","ipa":"/ˈkrɪstəl/","m":"pha lê, tinh thể","c":"tech"},
+  {"w":"culture","ipa":"/ˈkʌltʃər/","m":"văn hóa","c":"lifestyle"},
+  {"w":"cup","ipa":"/kʌp/","m":"cái cốc, chiếc cúp","c":"lifestyle"},
+  {"w":"curious","ipa":"/ˈkjʊəriəs/","m":"tò mò, ham hiểu biết","c":"basic"},
+  {"w":"currency","ipa":"/ˈkʌrənsi/","m":"tiền tệ, lưu hành","c":"business"},
+  {"w":"current","ipa":"/ˈkʌrənt/","m":"hiện tại, dòng chảy, dòng điện","c":"tech"},
+  {"w":"curtain","ipa":"/ˈkɜːtən/","m":"rèm cửa, màn sân khấu","c":"lifestyle"},
+  {"w":"curve","ipa":"/kɜːv/","m":"đường cong, uốn cong","c":"tech"},
+  {"w":"custom","ipa":"/ˈkʌstəm/","m":"phong tục, tập quán, tùy chỉnh","c":"lifestyle"},
+  {"w":"customer","ipa":"/ˈkʌstəmər/","m":"khách hàng","c":"business"},
+  {"w":"cut","ipa":"/kʌt/","m":"cắt, giảm bớt","c":"basic"},
+  {"w":"cycle","ipa":"/ˈsaɪkəl/","m":"chu kỳ, xe đạp","c":"tech"},
+  {"w":"dad","ipa":"/dæd/","m":"bố, ba","c":"basic"},
+  {"w":"daily","ipa":"/ˈdeɪli/","m":"hàng ngày","c":"basic"},
+  {"w":"damage","ipa":"/ˈdæmɪdʒ/","m":"thiệt hại, làm hư hại","c":"business"},
+  {"w":"dance","ipa":"/dɑːns/","m":"nhảy múa, khiêu vũ","c":"lifestyle"},
+  {"w":"danger","ipa":"/ˈdeɪndʒər/","m":"mối nguy hiểm","c":"basic"},
+  {"w":"dangerous","ipa":"/ˈdeɪndʒərəs/","m":"nguy hiểm","c":"basic"},
+  {"w":"dare","ipa":"/deər/","m":"dám, thách thức","c":"basic"},
+  {"w":"dark","ipa":"/dɑːk/","m":"tối, tối tăm, sẫm màu","c":"basic"},
+  {"w":"data","ipa":"/ˈdeɪtə/","m":"dữ liệu","c":"tech"},
+  {"w":"database","ipa":"/ˈdeɪtəbeɪs/","m":"cơ sở dữ liệu","c":"tech"},
+  {"w":"date","ipa":"/deɪt/","m":"ngày tháng, hẹn hò, chà là","c":"basic"},
+  {"w":"daughter","ipa":"/ˈdɔːtər/","m":"con gái","c":"basic"},
+  {"w":"day","ipa":"/deɪ/","m":"ngày, ban ngày","c":"basic"},
+  {"w":"dead","ipa":"/ded/","m":"chết, đã tắt, hết pin","c":"basic"},
+  {"w":"deadline","ipa":"/ˈdedlaɪn/","m":"hạn chót","c":"business"},
+  {"w":"deal","ipa":"/diːl/","m":"thỏa thuận, xử lý, nhiều","c":"business"},
+  {"w":"dear","ipa":"/dɪər/","m":"thân mến, đắt đỏ","c":"basic"},
+  {"w":"death","ipa":"/deθ/","m":"cái chết, sự tử vong","c":"lifestyle"},
+  {"w":"debate","ipa":"/dɪˈbeɪt/","m":"cuộc tranh luận, tranh biện","c":"advanced"},
+  {"w":"debt","ipa":"/det/","m":"món nợ, công nợ","c":"business"},
+  {"w":"decade","ipa":"/ˈdekeɪd/","m":"thập kỷ (10 năm)","c":"lifestyle"},
+  {"w":"decent","ipa":"/ˈdiːsənt/","m":"đàng hoàng, tử tế, khá ổn","c":"basic"},
+  {"w":"decide","ipa":"/dɪˈsaɪd/","m":"quyết định","c":"basic"},
+  {"w":"decision","ipa":"/dɪˈsɪʒən/","m":"sự quyết định","c":"business"},
+  {"w":"declare","ipa":"/dɪˈkleər/","m":"tuyên bố, khai báo","c":"advanced"},
+  {"w":"decline","ipa":"/dɪˈklaɪn/","m":"từ chối, suy giảm","c":"business"},
+  {"w":"decorate","ipa":"/ˈdekəreɪt/","m":"trang trí","c":"lifestyle"},
+  {"w":"decrease","ipa":"/dɪˈkriːs/","m":"giảm, sự sụt giảm","c":"tech"},
+  {"w":"deep","ipa":"/diːp/","m":"sâu, sâu sắc","c":"basic"},
+  {"w":"deer","ipa":"/dɪər/","m":"con hươu, con nai","c":"lifestyle"},
+  {"w":"default","ipa":"/dɪˈfɔːlt/","m":"mặc định, vỡ nợ","c":"tech"},
+  {"w":"defeat","ipa":"/dɪˈfiːt/","m":"đánh bại, thất bại","c":"lifestyle"},
+  {"w":"defend","ipa":"/dɪˈfend/","m":"bảo vệ, bào chữa","c":"advanced"},
+  {"w":"define","ipa":"/dɪˈfaɪn/","m":"định nghĩa, xác định","c":"advanced"},
+  {"w":"definite","ipa":"/ˈdefɪnət/","m":"rõ ràng, dứt khoát","c":"basic"},
+  {"w":"definition","ipa":"/ˌdefɪˈnɪʃən/","m":"định nghĩa","c":"advanced"},
+  {"w":"degree","ipa":"/dɪˈɡriː/","m":"mức độ, bằng cấp, độ","c":"tech"},
+  {"w":"delay","ipa":"/dɪˈleɪ/","m":"trì hoãn, độ trễ","c":"business"},
+  {"w":"delete","ipa":"/dɪˈliːt/","m":"xóa","c":"tech"},
+  {"w":"delicate","ipa":"/ˈdelɪkət/","m":"mong manh, tinh tế","c":"advanced"},
+  {"w":"deliver","ipa":"/dɪˈlɪvər/","m":"giao hàng, phân phối, phát biểu","c":"business"},
+  {"w":"demand","ipa":"/dɪˈmɑːnd/","m":"yêu cầu, nhu cầu","c":"business"},
+  {"w":"democracy","ipa":"/dɪˈmɒkrəsi/","m":"nền dân chủ","c":"advanced"},
+  {"w":"demonstrate","ipa":"/ˈdemənstreɪt/","m":"chứng minh, minh họa, biểu tình","c":"advanced"},
+  {"w":"deny","ipa":"/dɪˈnaɪ/","m":"phủ nhận, từ chối","c":"business"},
+  {"w":"depart","ipa":"/dɪˈpɑːt/","m":"khởi hành, rời đi","c":"lifestyle"},
+  {"w":"department","ipa":"/dɪˈpɑːtmənt/","m":"phòng ban, khoa, bộ","c":"business"},
+  {"w":"depend","ipa":"/dɪˈpend/","m":"phụ thuộc, dựa vào","c":"basic"},
+  {"w":"deposit","ipa":"/dɪˈpɒzɪt/","m":"tiền đặt cọc, tiền gửi","c":"business"},
+  {"w":"depress","ipa":"/dɪˈpres/","m":"làm chán nản, suy thoái","c":"advanced"},
+  {"w":"depth","ipa":"/depθ/","m":"độ sâu, chiều sâu","c":"tech"},
+  {"w":"derive","ipa":"/dɪˈraɪv/","m":"bắt nguồn từ, rút ra","c":"advanced"},
+  {"w":"describe","ipa":"/dɪˈskraɪb/","m":"mô tả, miêu tả","c":"basic"},
+  {"w":"description","ipa":"/dɪˈskrɪpʃən/","m":"sự mô tả","c":"basic"},
+  {"w":"desert","ipa":"/ˈdezət/","m":"sa mạc, rời bỏ","c":"lifestyle"},
+  {"w":"deserve","ipa":"/dɪˈzɜːv/","m":"xứng đáng","c":"basic"},
+  {"w":"design","ipa":"/dɪˈzaɪn/","m":"thiết kế","c":"tech"},
+  {"w":"desire","ipa":"/dɪˈzaɪər/","m":"khát khao, mong muốn","c":"advanced"},
+  {"w":"desk","ipa":"/desk/","m":"bàn làm việc, bàn học","c":"business"},
+  {"w":"despite","ipa":"/dɪˈspaɪt/","m":"bất chấp, mặc dù","c":"advanced"},
+  {"w":"destroy","ipa":"/dɪˈstrɔɪ/","m":"phá hủy, hủy diệt","c":"lifestyle"},
+  {"w":"detail","ipa":"/ˈdiːteɪl/","m":"chi tiết","c":"business"},
+  {"w":"detect","ipa":"/dɪˈtekt/","m":"phát hiện, dò tìm","c":"tech"},
+  {"w":"determine","ipa":"/dɪˈtɜːmɪn/","m":"xác định, quyết tâm","c":"advanced"},
+  {"w":"develop","ipa":"/dɪˈveləp/","m":"phát triển","c":"business"},
+  {"w":"device","ipa":"/dɪˈvaɪs/","m":"thiết bị","c":"tech"},
+  {"w":"devote","ipa":"/dɪˈvəʊt/","m":"cống hiến, dành hết cho","c":"advanced"},
+  {"w":"diagram","ipa":"/ˈdaɪəɡræm/","m":"sơ đồ, biểu đồ","c":"tech"},
+  {"w":"dialogue","ipa":"/ˈdaɪəlɒɡ/","m":"cuộc đối thoại","c":"basic"},
+  {"w":"diamond","ipa":"/ˈdaɪəmənd/","m":"kim cương, hình thoi","c":"lifestyle"},
+  {"w":"diary","ipa":"/ˈdaɪəri/","m":"nhật ký","c":"lifestyle"},
+  {"w":"dictionary","ipa":"/ˈdɪkʃənəri/","m":"từ điển","c":"basic"},
+  {"w":"die","ipa":"/daɪ/","m":"chết, qua đời","c":"basic"},
+  {"w":"diet","ipa":"/ˈdaɪət/","m":"chế độ ăn uống","c":"lifestyle"},
+  {"w":"differ","ipa":"/ˈdɪfər/","m":"khác nhau, bất đồng","c":"basic"},
+  {"w":"difference","ipa":"/ˈdɪfərəns/","m":"sự khác biệt","c":"basic"},
+  {"w":"different","ipa":"/ˈdɪfərənt/","m":"khác nhau","c":"basic"},
+  {"w":"difficult","ipa":"/ˈdɪfɪkəlt/","m":"khó, khó khăn","c":"basic"},
+  {"w":"dig","ipa":"/dɪɡ/","m":"đào, bới","c":"lifestyle"},
+  {"w":"digital","ipa":"/ˈdɪdʒɪtəl/","m":"kỹ thuật số","c":"tech"},
+  {"w":"dilemma","ipa":"/daɪˈlemə/","m":"thế tiến thoái lưỡng nan","c":"advanced"},
+  {"w":"dimension","ipa":"/daɪˈmenʃən/","m":"chiều, kích thước","c":"tech"},
+  {"w":"dinner","ipa":"/ˈdɪnər/","m":"bữa tối","c":"lifestyle"},
+  {"w":"direct","ipa":"/dəˈrekt/","m":"trực tiếp, chỉ đạo, hướng dẫn","c":"business"},
+  {"w":"direction","ipa":"/dəˈrekʃən/","m":"hướng, phương hướng","c":"lifestyle"},
+  {"w":"director","ipa":"/dəˈrektər/","m":"giám đốc, đạo diễn","c":"business"},
+  {"w":"dirt","ipa":"/dɜːt/","m":"đất bẩn, bụi bẩn","c":"lifestyle"},
+  {"w":"disagree","ipa":"/ˌdɪsəˈɡriː/","m":"không đồng ý, bất đồng","c":"basic"},
+  {"w":"disappear","ipa":"/ˌdɪsəˈpɪər/","m":"biến mất","c":"basic"},
+  {"w":"disappoint","ipa":"/ˌdɪsəˈpɔɪnt/","m":"làm thất vọng","c":"basic"},
+  {"w":"disaster","ipa":"/dɪˈzɑːstər/","m":"thảm họa","c":"lifestyle"},
+  {"w":"disc","ipa":"/dɪsk/","m":"đĩa (quang/lưu trữ)","c":"tech"},
+  {"w":"discharge","ipa":"/dɪsˈtʃɑːdʒ/","m":"xả ra, xuất viện, phóng điện","c":"tech"},
+  {"w":"discipline","ipa":"/ˈdɪsəplɪn/","m":"kỷ luật, ngành học","c":"advanced"},
+  {"w":"disclose","ipa":"/dɪsˈkləʊz/","m":"tiết lộ, công bố","c":"business"},
+  {"w":"discount","ipa":"/ˈdɪskaʊnt/","m":"giảm giá, chiết khấu","c":"business"},
+  {"w":"discover","ipa":"/dɪˈskʌvər/","m":"khám phá, phát hiện","c":"tech"},
+  {"w":"discuss","ipa":"/dɪˈskʌs/","m":"thảo luận, bàn bạc","c":"business"},
+  {"w":"disease","ipa":"/dɪˈziːz/","m":"bệnh tật, dịch bệnh","c":"lifestyle"},
+  {"w":"dish","ipa":"/dɪʃ/","m":"món ăn, cái đĩa","c":"lifestyle"},
+  {"w":"disk","ipa":"/dɪsk/","m":"ổ đĩa, đĩa từ","c":"tech"},
+  {"w":"dismiss","ipa":"/dɪsˈmɪs/","m":"sa thải, gạt bỏ","c":"business"},
+  {"w":"display","ipa":"/dɪˈspleɪ/","m":"hiển thị, trưng bày","c":"tech"},
+  {"w":"dispute","ipa":"/dɪˈspjuːt/","m":"tranh chấp, tranh cãi","c":"business"},
+  {"w":"distance","ipa":"/ˈdɪstəns/","m":"khoảng cách","c":"lifestyle"},
+  {"w":"distinct","ipa":"/dɪˈstɪŋkt/","m":"riêng biệt, rõ ràng","c":"advanced"},
+  {"w":"distinguish","ipa":"/dɪˈstɪŋɡwɪʃ/","m":"phân biệt","c":"advanced"},
+  {"w":"distribute","ipa":"/dɪˈstrɪbjuːt/","m":"phân phối, phân phát","c":"business"},
+  {"w":"district","ipa":"/ˈdɪstrɪkt/","m":"quận, huyện, khu vực","c":"lifestyle"},
+  {"w":"disturb","ipa":"/dɪˈstɜːb/","m":"làm phiền, làm xáo trộn","c":"basic"},
+  {"w":"dive","ipa":"/daɪv/","m":"lặn, lao xuống","c":"lifestyle"},
+  {"w":"diverse","ipa":"/daɪˈvɜːs/","m":"đa dạng, phong phú","c":"advanced"},
+  {"w":"divide","ipa":"/dɪˈvaɪd/","m":"chia, phân chia","c":"tech"},
+  {"w":"divorce","ipa":"/dɪˈvɔːs/","m":"ly hôn","c":"lifestyle"},
+  {"w":"doctor","ipa":"/ˈdɒktər/","m":"bác sĩ, tiến sĩ","c":"lifestyle"},
+  {"w":"document","ipa":"/ˈdɒkjument/","m":"tài liệu, văn bản","c":"business"},
+  {"w":"dog","ipa":"/dɒɡ/","m":"con chó","c":"lifestyle"},
+  {"w":"dollar","ipa":"/ˈdɒlər/","m":"đô la","c":"business"},
+  {"w":"domain","ipa":"/dəʊˈmeɪn/","m":"lĩnh vực, tên miền","c":"tech"},
+  {"w":"domestic","ipa":"/dəˈmestɪk/","m":"nội địa, trong nước, gia đình","c":"business"},
+  {"w":"dominant","ipa":"/ˈdɒmɪnənt/","m":"chi phối, chiếm ưu thế","c":"advanced"},
+  {"w":"donate","ipa":"/dəʊˈneɪt/","m":"quyên góp, hiến tặng","c":"lifestyle"},
+  {"w":"door","ipa":"/dɔːr/","m":"cửa ra vào","c":"lifestyle"},
+  {"w":"double","ipa":"/ˈdʌbəl/","m":"gấp đôi, đôi","c":"basic"},
+  {"w":"doubt","ipa":"/daʊt/","m":"sự nghi ngờ, nghi ngờ","c":"basic"},
+  {"w":"down","ipa":"/daʊn/","m":"xuống, phía dưới","c":"basic"},
+  {"w":"download","ipa":"/ˌdaʊnˈləʊd/","m":"tải xuống","c":"tech"},
+  {"w":"downstairs","ipa":"/ˌdaʊnˈsteəz/","m":"ở tầng dưới, xuống cầu thang","c":"lifestyle"},
+  {"w":"dozen","ipa":"/ˈdʌzən/","m":"một tá (12 cái)","c":"business"},
+  {"w":"draft","ipa":"/drɑːft/","m":"bản nháp, phác thảo","c":"business"},
+  {"w":"drag","ipa":"/dræɡ/","m":"kéo, kéo lê","c":"tech"},
+  {"w":"drama","ipa":"/ˈdrɑːmə/","m":"kịch, phim truyền hình","c":"lifestyle"},
+  {"w":"draw","ipa":"/drɔː/","m":"vẽ, kéo, rút ra","c":"basic"},
+  {"w":"drawer","ipa":"/drɔːr/","m":"ngăn kéo","c":"lifestyle"},
+  {"w":"dream","ipa":"/driːm/","m":"giấc mơ, mơ ước","c":"basic"},
+  {"w":"dress","ipa":"/dres/","m":"váy, trang phục, mặc đồ","c":"lifestyle"},
+  {"w":"drink","ipa":"/drɪŋk/","m":"uống, đồ uống","c":"lifestyle"},
+  {"w":"drive","ipa":"/draɪv/","m":"lái xe, thúc đẩy","c":"lifestyle"},
+  {"w":"driver","ipa":"/ˈdraɪvər/","m":"tài xế, người lái xe, trình điều khiển","c":"tech"},
+  {"w":"drop","ipa":"/drɒp/","m":"rơi, thả, giảm","c":"basic"},
+  {"w":"drug","ipa":"/drʌɡ/","m":"thuốc, dược phẩm, ma túy","c":"lifestyle"},
+  {"w":"drum","ipa":"/drʌm/","m":"cái trống","c":"lifestyle"},
+  {"w":"dry","ipa":"/draɪ/","m":"khô, làm khô","c":"basic"},
+  {"w":"due","ipa":"/djuː/","m":"đến hạn, do bởi","c":"business"},
+  {"w":"dull","ipa":"/dʌl/","m":"buồn tẻ, cùn, mờ đục","c":"basic"},
+  {"w":"dump","ipa":"/dʌmp/","m":"đổ rác, xả dữ liệu","c":"tech"},
+  {"w":"during","ipa":"/ˈdjʊərɪŋ/","m":"trong suốt, trong khoảng thời gian","c":"basic"},
+  {"w":"dust","ipa":"/dʌst/","m":"bụi, phủi bụi","c":"lifestyle"},
+  {"w":"duty","ipa":"/ˈdjuːti/","m":"nhiệm vụ, nghĩa vụ, thuế","c":"business"},
+  {"w":"dynamic","ipa":"/daɪˈnæmɪk/","m":"năng động, động lực","c":"tech"},
+  {"w":"each","ipa":"/iːtʃ/","m":"mỗi","c":"basic"},
+  {"w":"ear","ipa":"/ɪə/","m":"tai","c":"lifestyle"},
+  {"w":"early","ipa":"/ˈɜːli/","m":"sớm","c":"basic"},
+  {"w":"earn","ipa":"/ɜːn/","m":"kiếm được","c":"business"},
+  {"w":"earth","ipa":"/ɜːθ/","m":"trái đất","c":"lifestyle"},
+  {"w":"east","ipa":"/iːst/","m":"phía đông","c":"lifestyle"},
+  {"w":"eastern","ipa":"/ˈiːstən/","m":"thuộc phía đông","c":"lifestyle"},
+  {"w":"easy","ipa":"/ˈiːzi/","m":"dễ dàng","c":"basic"},
+  {"w":"eat","ipa":"/iːt/","m":"ăn","c":"lifestyle"},
+  {"w":"economic","ipa":"/ˌiːkəˈnɒmɪk/","m":"thuộc kinh tế","c":"business"},
+  {"w":"economy","ipa":"/ɪˈkɒnəmi/","m":"nền kinh tế","c":"business"},
+  {"w":"edge","ipa":"/edʒ/","m":"cạnh, rìa","c":"basic"},
+  {"w":"edit","ipa":"/ˈedɪt/","m":"chỉnh sửa","c":"tech"},
+  {"w":"edition","ipa":"/ɪˈdɪʃn/","m":"ấn bản","c":"advanced"},
+  {"w":"editor","ipa":"/ˈedɪtə/","m":"biên tập viên","c":"business"},
+  {"w":"education","ipa":"/ˌedʒuˈkeɪʃn/","m":"giáo dục","c":"advanced"},
+  {"w":"educate","ipa":"/ˈedʒukeɪt/","m":"giáo dục, đào tạo","c":"advanced"},
+  {"w":"effect","ipa":"/ɪˈfekt/","m":"hiệu ứng, tác động","c":"advanced"},
+  {"w":"effective","ipa":"/ɪˈfektɪv/","m":"hiệu quả","c":"business"},
+  {"w":"effort","ipa":"/ˈefət/","m":"nỗ lực","c":"basic"},
+  {"w":"egg","ipa":"/eɡ/","m":"quả trứng","c":"lifestyle"},
+  {"w":"eight","ipa":"/eɪt/","m":"số tám","c":"basic"},
+  {"w":"eighteen","ipa":"/ˌeɪˈtiːn/","m":"mười tám","c":"basic"},
+  {"w":"eighty","ipa":"/ˈeɪti/","m":"tám mươi","c":"basic"},
+  {"w":"either","ipa":"/ˈaɪðə/","m":"hoặc, cũng không","c":"basic"},
+  {"w":"elbow","ipa":"/ˈelbəʊ/","m":"khuỷu tay","c":"lifestyle"},
+  {"w":"elderly","ipa":"/ˈeldəli/","m":"cao tuổi","c":"lifestyle"},
+  {"w":"elect","ipa":"/ɪˈlekt/","m":"bầu chọn","c":"advanced"},
+  {"w":"election","ipa":"/ɪˈlekʃn/","m":"cuộc bầu cử","c":"advanced"},
+  {"w":"electric","ipa":"/ɪˈlektrɪk/","m":"chạy bằng điện","c":"tech"},
+  {"w":"electrical","ipa":"/ɪˈlektrɪkl/","m":"thuộc điện","c":"tech"},
+  {"w":"electricity","ipa":"/ɪˌlekˈtrɪsəti/","m":"điện","c":"tech"},
+  {"w":"electronic","ipa":"/ɪˌlekˈtrɒnɪk/","m":"điện tử","c":"tech"},
+  {"w":"element","ipa":"/ˈelɪmənt/","m":"yếu tố, nguyên tố","c":"advanced"},
+  {"w":"elephant","ipa":"/ˈelɪfənt/","m":"con voi","c":"lifestyle"},
+  {"w":"eleven","ipa":"/ɪˈlevn/","m":"mười một","c":"basic"},
+  {"w":"else","ipa":"/els/","m":"khác, nữa","c":"basic"},
+  {"w":"email","ipa":"/ˈiːmeɪl/","m":"thư điện tử","c":"tech"},
+  {"w":"embarrass","ipa":"/ɪmˈbærəs/","m":"làm xấu hổ","c":"lifestyle"},
+  {"w":"emergency","ipa":"/ɪˈmɜːdʒənsi/","m":"tình huống khẩn cấp","c":"lifestyle"},
+  {"w":"emotion","ipa":"/ɪˈməʊʃn/","m":"cảm xúc","c":"lifestyle"},
+  {"w":"emotional","ipa":"/ɪˈməʊʃənl/","m":"thuộc cảm xúc","c":"lifestyle"},
+  {"w":"emphasis","ipa":"/ˈemfəsɪs/","m":"sự nhấn mạnh","c":"advanced"},
+  {"w":"employ","ipa":"/ɪmˈplɔɪ/","m":"thuê, tuyển dụng","c":"business"},
+  {"w":"employee","ipa":"/ɪmˈplɔɪiː/","m":"nhân viên","c":"business"},
+  {"w":"employer","ipa":"/ɪmˈplɔɪə/","m":"nhà tuyển dụng","c":"business"},
+  {"w":"employment","ipa":"/ɪmˈplɔɪmənt/","m":"việc làm","c":"business"},
+  {"w":"empty","ipa":"/ˈempti/","m":"trống rỗng","c":"basic"},
+  {"w":"enable","ipa":"/ɪˈneɪbl/","m":"cho phép, giúp có thể","c":"advanced"},
+  {"w":"encourage","ipa":"/ɪnˈkʌrɪdʒ/","m":"khuyến khích","c":"basic"},
+  {"w":"end","ipa":"/end/","m":"kết thúc","c":"basic"},
+  {"w":"ending","ipa":"/ˈendɪŋ/","m":"phần kết","c":"basic"},
+  {"w":"enemy","ipa":"/ˈenəmi/","m":"kẻ thù","c":"lifestyle"},
+  {"w":"energy","ipa":"/ˈenədʒi/","m":"năng lượng","c":"lifestyle"},
+  {"w":"engage","ipa":"/ɪnˈɡeɪdʒ/","m":"thu hút, tham gia","c":"advanced"},
+  {"w":"engine","ipa":"/ˈendʒɪn/","m":"động cơ","c":"tech"},
+  {"w":"engineer","ipa":"/ˌendʒɪˈnɪə/","m":"kỹ sư","c":"tech"},
+  {"w":"engineering","ipa":"/ˌendʒɪˈnɪərɪŋ/","m":"ngành kỹ thuật","c":"tech"},
+  {"w":"enjoy","ipa":"/ɪnˈdʒɔɪ/","m":"tận hưởng","c":"lifestyle"},
+  {"w":"enormous","ipa":"/ɪˈnɔːməs/","m":"khổng lồ","c":"advanced"},
+  {"w":"enough","ipa":"/ɪˈnʌf/","m":"đủ","c":"basic"},
+  {"w":"ensure","ipa":"/ɪnˈʃʊə/","m":"đảm bảo","c":"advanced"},
+  {"w":"enter","ipa":"/ˈentə/","m":"đi vào, nhập vào","c":"basic"},
+  {"w":"entertain","ipa":"/ˌentəˈteɪn/","m":"giải trí","c":"lifestyle"},
+  {"w":"entertainment","ipa":"/ˌentəˈteɪnmənt/","m":"sự giải trí","c":"lifestyle"},
+  {"w":"enthusiasm","ipa":"/ɪnˈθjuːziæzəm/","m":"sự nhiệt tình","c":"advanced"},
+  {"w":"entire","ipa":"/ɪnˈtaɪə/","m":"toàn bộ","c":"advanced"},
+  {"w":"entirely","ipa":"/ɪnˈtaɪəli/","m":"hoàn toàn","c":"advanced"},
+  {"w":"entrance","ipa":"/ˈentrəns/","m":"lối vào","c":"lifestyle"},
+  {"w":"environment","ipa":"/ɪnˈvaɪrənmənt/","m":"môi trường","c":"lifestyle"},
+  {"w":"environmental","ipa":"/ɪnˌvaɪrənˈmentl/","m":"thuộc môi trường","c":"advanced"},
+  {"w":"equal","ipa":"/ˈiːkwəl/","m":"bằng nhau","c":"advanced"},
+  {"w":"equally","ipa":"/ˈiːkwəli/","m":"một cách bằng nhau","c":"advanced"},
+  {"w":"equipment","ipa":"/ɪˈkwɪpmənt/","m":"trang thiết bị","c":"tech"},
+  {"w":"error","ipa":"/ˈerə/","m":"lỗi","c":"tech"},
+  {"w":"escape","ipa":"/ɪˈskeɪp/","m":"trốn thoát","c":"basic"},
+  {"w":"especially","ipa":"/ɪˈspeʃəli/","m":"đặc biệt là","c":"basic"},
+  {"w":"essay","ipa":"/ˈeseɪ/","m":"bài luận","c":"advanced"},
+  {"w":"essential","ipa":"/ɪˈsenʃl/","m":"thiết yếu","c":"advanced"},
+  {"w":"estate","ipa":"/ɪˈsteɪt/","m":"bất động sản, tài sản","c":"business"},
+  {"w":"estimate","ipa":"/ˈestɪmeɪt/","m":"ước tính","c":"business"},
+  {"w":"even","ipa":"/ˈiːvn/","m":"thậm chí","c":"basic"},
+  {"w":"evening","ipa":"/ˈiːvnɪŋ/","m":"buổi tối","c":"basic"},
+  {"w":"event","ipa":"/ɪˈvent/","m":"sự kiện","c":"basic"},
+  {"w":"eventually","ipa":"/ɪˈventʃuəli/","m":"cuối cùng thì","c":"basic"},
+  {"w":"ever","ipa":"/ˈevə/","m":"từng, bao giờ","c":"basic"},
+  {"w":"every","ipa":"/ˈevri/","m":"mỗi, mọi","c":"basic"},
+  {"w":"everybody","ipa":"/ˈevribɒdi/","m":"mọi người","c":"basic"},
+  {"w":"everyday","ipa":"/ˈevrideɪ/","m":"hàng ngày","c":"basic"},
+  {"w":"everyone","ipa":"/ˈevriwʌn/","m":"mọi người","c":"basic"},
+  {"w":"everything","ipa":"/ˈevriθɪŋ/","m":"mọi thứ","c":"basic"},
+  {"w":"everywhere","ipa":"/ˈevriweə/","m":"mọi nơi","c":"basic"},
+  {"w":"evidence","ipa":"/ˈevɪdəns/","m":"bằng chứng","c":"advanced"},
+  {"w":"evil","ipa":"/ˈiːvl/","m":"xấu xa","c":"advanced"},
+  {"w":"exact","ipa":"/ɪɡˈzækt/","m":"chính xác","c":"basic"},
+  {"w":"exactly","ipa":"/ɪɡˈzæktli/","m":"chính xác là","c":"basic"},
+  {"w":"exam","ipa":"/ɪɡˈzæm/","m":"kỳ thi","c":"advanced"},
+  {"w":"examination","ipa":"/ɪɡˌzæmɪˈneɪʃn/","m":"sự kiểm tra, kỳ thi","c":"advanced"},
+  {"w":"examine","ipa":"/ɪɡˈzæmɪn/","m":"kiểm tra","c":"advanced"},
+  {"w":"example","ipa":"/ɪɡˈzɑːmpl/","m":"ví dụ","c":"basic"},
+  {"w":"excellent","ipa":"/ˈeksələnt/","m":"xuất sắc","c":"basic"},
+  {"w":"except","ipa":"/ɪkˈsept/","m":"ngoại trừ","c":"basic"},
+  {"w":"exchange","ipa":"/ɪksˈtʃeɪndʒ/","m":"trao đổi","c":"business"},
+  {"w":"excited","ipa":"/ɪkˈsaɪtɪd/","m":"hào hứng","c":"basic"},
+  {"w":"excitement","ipa":"/ɪkˈsaɪtmənt/","m":"sự phấn khích","c":"lifestyle"},
+  {"w":"exciting","ipa":"/ɪkˈsaɪtɪŋ/","m":"thú vị, gây phấn khích","c":"basic"},
+  {"w":"excuse","ipa":"/ɪkˈskjuːs/","m":"lời bào chữa; xin lỗi","c":"basic"},
+  {"w":"executive","ipa":"/ɪɡˈzekjətɪv/","m":"giám đốc điều hành","c":"business"},
+  {"w":"exercise","ipa":"/ˈeksəsaɪz/","m":"bài tập, tập thể dục","c":"lifestyle"},
+  {"w":"exhibit","ipa":"/ɪɡˈzɪbɪt/","m":"trưng bày","c":"lifestyle"},
+  {"w":"exhibition","ipa":"/ˌeksɪˈbɪʃn/","m":"cuộc triển lãm","c":"lifestyle"},
+  {"w":"exist","ipa":"/ɪɡˈzɪst/","m":"tồn tại","c":"advanced"},
+  {"w":"existence","ipa":"/ɪɡˈzɪstəns/","m":"sự tồn tại","c":"advanced"},
+  {"w":"exit","ipa":"/ˈeksɪt/","m":"lối ra","c":"lifestyle"},
+  {"w":"expand","ipa":"/ɪkˈspænd/","m":"mở rộng","c":"business"},
+  {"w":"expect","ipa":"/ɪkˈspekt/","m":"mong đợi","c":"basic"},
+  {"w":"expectation","ipa":"/ˌekspekˈteɪʃn/","m":"sự kỳ vọng","c":"advanced"},
+  {"w":"expense","ipa":"/ɪkˈspens/","m":"chi phí","c":"business"},
+  {"w":"expensive","ipa":"/ɪkˈspensɪv/","m":"đắt đỏ","c":"basic"},
+  {"w":"experience","ipa":"/ɪkˈspɪəriəns/","m":"kinh nghiệm","c":"business"},
+  {"w":"experiment","ipa":"/ɪkˈsperɪmənt/","m":"thí nghiệm","c":"tech"},
+  {"w":"expert","ipa":"/ˈekspɜːt/","m":"chuyên gia","c":"business"},
+  {"w":"explain","ipa":"/ɪkˈspleɪn/","m":"giải thích","c":"basic"},
+  {"w":"explanation","ipa":"/ˌekspləˈneɪʃn/","m":"lời giải thích","c":"basic"},
+  {"w":"explore","ipa":"/ɪkˈsplɔː/","m":"khám phá","c":"lifestyle"},
+  {"w":"export","ipa":"/ɪkˈspɔːt/","m":"xuất khẩu","c":"business"},
+  {"w":"express","ipa":"/ɪkˈspres/","m":"bày tỏ","c":"basic"},
+  {"w":"expression","ipa":"/ɪkˈspreʃn/","m":"biểu hiện, cách diễn đạt","c":"basic"},
+  {"w":"extend","ipa":"/ɪkˈstend/","m":"kéo dài, mở rộng","c":"advanced"},
+  {"w":"extent","ipa":"/ɪkˈstent/","m":"mức độ","c":"advanced"},
+  {"w":"external","ipa":"/ɪkˈstɜːnl/","m":"bên ngoài","c":"advanced"},
+  {"w":"extra","ipa":"/ˈekstrə/","m":"thêm","c":"basic"},
+  {"w":"extreme","ipa":"/ɪkˈstriːm/","m":"cực đoan, cực độ","c":"advanced"},
+  {"w":"extremely","ipa":"/ɪkˈstriːmli/","m":"cực kỳ","c":"basic"},
+  {"w":"eye","ipa":"/aɪ/","m":"mắt","c":"lifestyle"},
+  {"w":"face","ipa":"/feɪs/","m":"khuôn mặt","c":"lifestyle"},
+  {"w":"facility","ipa":"/fəˈsɪləti/","m":"cơ sở vật chất","c":"business"},
+  {"w":"fact","ipa":"/fækt/","m":"sự thật","c":"basic"},
+  {"w":"factor","ipa":"/ˈfæktə/","m":"yếu tố","c":"advanced"},
+  {"w":"factory","ipa":"/ˈfæktri/","m":"nhà máy","c":"business"},
+  {"w":"fail","ipa":"/feɪl/","m":"thất bại","c":"basic"},
+  {"w":"failure","ipa":"/ˈfeɪljə/","m":"sự thất bại","c":"basic"},
+  {"w":"fair","ipa":"/feə/","m":"công bằng; hội chợ","c":"basic"},
+  {"w":"fairly","ipa":"/ˈfeəli/","m":"khá, công bằng","c":"basic"},
+  {"w":"faith","ipa":"/feɪθ/","m":"niềm tin","c":"advanced"},
+  {"w":"fall","ipa":"/fɔːl/","m":"rơi, ngã; mùa thu","c":"basic"},
+  {"w":"false","ipa":"/fɔːls/","m":"sai, giả","c":"basic"},
+  {"w":"familiar","ipa":"/fəˈmɪliə/","m":"quen thuộc","c":"basic"},
+  {"w":"family","ipa":"/ˈfæməli/","m":"gia đình","c":"lifestyle"},
+  {"w":"famous","ipa":"/ˈfeɪməs/","m":"nổi tiếng","c":"basic"},
+  {"w":"fan","ipa":"/fæn/","m":"người hâm mộ; cái quạt","c":"lifestyle"},
+  {"w":"fancy","ipa":"/ˈfænsi/","m":"sang trọng, ưa thích","c":"lifestyle"},
+  {"w":"far","ipa":"/fɑː/","m":"xa","c":"basic"},
+  {"w":"farm","ipa":"/fɑːm/","m":"nông trại","c":"lifestyle"},
+  {"w":"farmer","ipa":"/ˈfɑːmə/","m":"nông dân","c":"lifestyle"},
+  {"w":"fashion","ipa":"/ˈfæʃn/","m":"thời trang","c":"lifestyle"},
+  {"w":"fast","ipa":"/fɑːst/","m":"nhanh","c":"basic"},
+  {"w":"fat","ipa":"/fæt/","m":"béo; chất béo","c":"lifestyle"},
+  {"w":"father","ipa":"/ˈfɑːðə/","m":"bố","c":"lifestyle"},
+  {"w":"fault","ipa":"/fɔːlt/","m":"lỗi, khuyết điểm","c":"basic"},
+  {"w":"favorite","ipa":"/ˈfeɪvərɪt/","m":"yêu thích","c":"basic"},
+  {"w":"fear","ipa":"/fɪə/","m":"nỗi sợ","c":"lifestyle"},
+  {"w":"feature","ipa":"/ˈfiːtʃə/","m":"tính năng, đặc điểm","c":"tech"},
+  {"w":"february","ipa":"/ˈfebruəri/","m":"tháng hai","c":"basic"},
+  {"w":"federal","ipa":"/ˈfedərəl/","m":"thuộc liên bang","c":"advanced"},
+  {"w":"fee","ipa":"/fiː/","m":"phí","c":"business"},
+  {"w":"feed","ipa":"/fiːd/","m":"cho ăn","c":"lifestyle"},
+  {"w":"feel","ipa":"/fiːl/","m":"cảm thấy","c":"basic"},
+  {"w":"feeling","ipa":"/ˈfiːlɪŋ/","m":"cảm giác","c":"basic"},
+  {"w":"fellow","ipa":"/ˈfeləʊ/","m":"bạn, đồng nghiệp","c":"basic"},
+  {"w":"female","ipa":"/ˈfiːmeɪl/","m":"nữ, giống cái","c":"lifestyle"},
+  {"w":"fence","ipa":"/fens/","m":"hàng rào","c":"lifestyle"},
+  {"w":"festival","ipa":"/ˈfestɪvl/","m":"lễ hội","c":"lifestyle"},
+  {"w":"fever","ipa":"/ˈfiːvə/","m":"cơn sốt","c":"lifestyle"},
+  {"w":"few","ipa":"/fjuː/","m":"một vài","c":"basic"},
+  {"w":"field","ipa":"/fiːld/","m":"cánh đồng, lĩnh vực","c":"basic"},
+  {"w":"fifteen","ipa":"/ˌfɪfˈtiːn/","m":"mười lăm","c":"basic"},
+  {"w":"fifth","ipa":"/fɪfθ/","m":"thứ năm","c":"basic"},
+  {"w":"fifty","ipa":"/ˈfɪfti/","m":"năm mươi","c":"basic"},
+  {"w":"fight","ipa":"/faɪt/","m":"chiến đấu, đánh nhau","c":"basic"},
+  {"w":"figure","ipa":"/ˈfɪɡə/","m":"con số, hình dáng","c":"business"},
+  {"w":"file","ipa":"/faɪl/","m":"tập tin, hồ sơ","c":"tech"},
+  {"w":"fill","ipa":"/fɪl/","m":"làm đầy","c":"basic"},
+  {"w":"film","ipa":"/fɪlm/","m":"bộ phim","c":"lifestyle"},
+  {"w":"final","ipa":"/ˈfaɪnl/","m":"cuối cùng","c":"basic"},
+  {"w":"finally","ipa":"/ˈfaɪnəli/","m":"cuối cùng thì","c":"basic"},
+  {"w":"finance","ipa":"/ˈfaɪnæns/","m":"tài chính","c":"business"},
+  {"w":"financial","ipa":"/faɪˈnænʃl/","m":"thuộc tài chính","c":"business"},
+  {"w":"find","ipa":"/faɪnd/","m":"tìm thấy","c":"basic"},
+  {"w":"fine","ipa":"/faɪn/","m":"tốt, ổn; tiền phạt","c":"basic"},
+  {"w":"finger","ipa":"/ˈfɪŋɡə/","m":"ngón tay","c":"lifestyle"},
+  {"w":"finish","ipa":"/ˈfɪnɪʃ/","m":"hoàn thành","c":"basic"},
+  {"w":"fire","ipa":"/ˈfaɪə/","m":"lửa, đám cháy","c":"lifestyle"},
+  {"w":"firm","ipa":"/fɜːm/","m":"công ty; vững chắc","c":"business"},
+  {"w":"first","ipa":"/fɜːst/","m":"đầu tiên","c":"basic"},
+  {"w":"fish","ipa":"/fɪʃ/","m":"con cá","c":"lifestyle"},
+  {"w":"fishing","ipa":"/ˈfɪʃɪŋ/","m":"việc câu cá","c":"lifestyle"},
+  {"w":"fit","ipa":"/fɪt/","m":"vừa vặn; khỏe mạnh","c":"lifestyle"},
+  {"w":"five","ipa":"/faɪv/","m":"số năm","c":"basic"},
+  {"w":"fix","ipa":"/fɪks/","m":"sửa chữa","c":"basic"},
+  {"w":"flag","ipa":"/flæɡ/","m":"lá cờ","c":"lifestyle"},
+  {"w":"flat","ipa":"/flæt/","m":"căn hộ; phẳng","c":"lifestyle"},
+  {"w":"flight","ipa":"/flaɪt/","m":"chuyến bay","c":"lifestyle"},
+  {"w":"floor","ipa":"/flɔː/","m":"sàn nhà, tầng","c":"lifestyle"},
+  {"w":"flour","ipa":"/ˈflaʊə/","m":"bột mì","c":"lifestyle"},
+  {"w":"flow","ipa":"/fləʊ/","m":"dòng chảy","c":"advanced"},
+  {"w":"flower","ipa":"/ˈflaʊə/","m":"bông hoa","c":"lifestyle"},
+  {"w":"fly","ipa":"/flaɪ/","m":"bay; con ruồi","c":"basic"},
+  {"w":"focus","ipa":"/ˈfəʊkəs/","m":"tập trung","c":"advanced"},
+  {"w":"fold","ipa":"/fəʊld/","m":"gấp","c":"basic"},
+  {"w":"folk","ipa":"/fəʊk/","m":"người dân; dân gian","c":"lifestyle"},
+  {"w":"follow","ipa":"/ˈfɒləʊ/","m":"đi theo, làm theo","c":"basic"},
+  {"w":"following","ipa":"/ˈfɒləʊɪŋ/","m":"tiếp theo","c":"basic"},
+  {"w":"food","ipa":"/fuːd/","m":"thức ăn","c":"lifestyle"},
+  {"w":"fool","ipa":"/fuːl/","m":"kẻ ngốc","c":"lifestyle"},
+  {"w":"foot","ipa":"/fʊt/","m":"bàn chân","c":"lifestyle"},
+  {"w":"football","ipa":"/ˈfʊtbɔːl/","m":"bóng đá","c":"lifestyle"},
+  {"w":"for","ipa":"/fɔː/","m":"cho, vì","c":"basic"},
+  {"w":"force","ipa":"/fɔːs/","m":"lực; buộc","c":"advanced"},
+  {"w":"foreign","ipa":"/ˈfɒrən/","m":"nước ngoài","c":"lifestyle"},
+  {"w":"forest","ipa":"/ˈfɒrɪst/","m":"khu rừng","c":"lifestyle"},
+  {"w":"forever","ipa":"/fərˈevə/","m":"mãi mãi","c":"basic"},
+  {"w":"forget","ipa":"/fəˈɡet/","m":"quên","c":"basic"},
+  {"w":"forgive","ipa":"/fəˈɡɪv/","m":"tha thứ","c":"lifestyle"},
+  {"w":"fork","ipa":"/fɔːk/","m":"cái nĩa","c":"lifestyle"},
+  {"w":"form","ipa":"/fɔːm/","m":"hình thức; mẫu đơn","c":"basic"},
+  {"w":"formal","ipa":"/ˈfɔːml/","m":"trang trọng","c":"advanced"},
+  {"w":"former","ipa":"/ˈfɔːmə/","m":"trước đây","c":"advanced"},
+  {"w":"forward","ipa":"/ˈfɔːwəd/","m":"về phía trước","c":"basic"},
+  {"w":"found","ipa":"/faʊnd/","m":"thành lập","c":"business"},
+  {"w":"foundation","ipa":"/faʊnˈdeɪʃn/","m":"nền tảng","c":"advanced"},
+  {"w":"four","ipa":"/fɔː/","m":"số bốn","c":"basic"},
+  {"w":"fourteen","ipa":"/ˌfɔːˈtiːn/","m":"mười bốn","c":"basic"},
+  {"w":"fourth","ipa":"/fɔːθ/","m":"thứ tư","c":"basic"},
+  {"w":"frame","ipa":"/freɪm/","m":"khung","c":"basic"},
+  {"w":"free","ipa":"/friː/","m":"miễn phí, tự do","c":"basic"},
+  {"w":"freedom","ipa":"/ˈfriːdəm/","m":"sự tự do","c":"advanced"},
+  {"w":"freeze","ipa":"/friːz/","m":"đóng băng","c":"lifestyle"},
+  {"w":"frequent","ipa":"/ˈfriːkwənt/","m":"thường xuyên","c":"advanced"},
+  {"w":"frequently","ipa":"/ˈfriːkwəntli/","m":"thường xuyên","c":"advanced"},
+  {"w":"fresh","ipa":"/freʃ/","m":"tươi","c":"lifestyle"},
+  {"w":"friday","ipa":"/ˈfraɪdeɪ/","m":"thứ sáu","c":"basic"},
+  {"w":"fridge","ipa":"/frɪdʒ/","m":"tủ lạnh","c":"lifestyle"},
+  {"w":"friend","ipa":"/frend/","m":"bạn bè","c":"basic"},
+  {"w":"friendly","ipa":"/ˈfrendli/","m":"thân thiện","c":"basic"},
+  {"w":"friendship","ipa":"/ˈfrendʃɪp/","m":"tình bạn","c":"lifestyle"},
+  {"w":"frighten","ipa":"/ˈfraɪtn/","m":"làm sợ hãi","c":"lifestyle"},
+  {"w":"from","ipa":"/frɒm/","m":"từ","c":"basic"},
+  {"w":"front","ipa":"/frʌnt/","m":"phía trước","c":"basic"},
+  {"w":"fruit","ipa":"/fruːt/","m":"trái cây","c":"lifestyle"},
+  {"w":"fuel","ipa":"/ˈfjuːəl/","m":"nhiên liệu","c":"tech"},
+  {"w":"full","ipa":"/fʊl/","m":"đầy","c":"basic"},
+  {"w":"fun","ipa":"/fʌn/","m":"vui","c":"lifestyle"},
+  {"w":"function","ipa":"/ˈfʌŋkʃn/","m":"chức năng","c":"tech"},
+  {"w":"fund","ipa":"/fʌnd/","m":"quỹ","c":"business"},
+  {"w":"fundamental","ipa":"/ˌfʌndəˈmentl/","m":"cơ bản","c":"advanced"},
+  {"w":"funny","ipa":"/ˈfʌni/","m":"hài hước","c":"lifestyle"},
+  {"w":"fur","ipa":"/fɜː/","m":"bộ lông","c":"lifestyle"},
+  {"w":"furniture","ipa":"/ˈfɜːnɪtʃə/","m":"đồ nội thất","c":"lifestyle"},
+  {"w":"further","ipa":"/ˈfɜːðə/","m":"xa hơn","c":"advanced"},
+  {"w":"future","ipa":"/ˈfjuːtʃə/","m":"tương lai","c":"basic"},
+  {"w":"gain","ipa":"/ɡeɪn/","m":"đạt được, tăng","c":"business"},
+  {"w":"gallery","ipa":"/ˈɡæləri/","m":"phòng trưng bày","c":"lifestyle"},
+  {"w":"game","ipa":"/ɡeɪm/","m":"trò chơi","c":"lifestyle"},
+  {"w":"gap","ipa":"/ɡæp/","m":"khoảng trống","c":"advanced"},
+  {"w":"garage","ipa":"/ˈɡærɑːʒ/","m":"nhà để xe","c":"lifestyle"},
+  {"w":"garden","ipa":"/ˈɡɑːdn/","m":"khu vườn","c":"lifestyle"},
+  {"w":"garlic","ipa":"/ˈɡɑːlɪk/","m":"tỏi","c":"lifestyle"},
+  {"w":"gas","ipa":"/ɡæs/","m":"khí ga, xăng","c":"tech"},
+  {"w":"gate","ipa":"/ɡeɪt/","m":"cổng","c":"lifestyle"},
+  {"w":"gather","ipa":"/ˈɡæðə/","m":"tụ tập, thu thập","c":"basic"},
+  {"w":"general","ipa":"/ˈdʒenrəl/","m":"chung, tổng quát","c":"basic"},
+  {"w":"generally","ipa":"/ˈdʒenrəli/","m":"nói chung","c":"basic"},
+  {"w":"generate","ipa":"/ˈdʒenəreɪt/","m":"tạo ra","c":"advanced"},
+  {"w":"generation","ipa":"/ˌdʒenəˈreɪʃn/","m":"thế hệ","c":"advanced"},
+  {"w":"generous","ipa":"/ˈdʒenərəs/","m":"hào phóng","c":"lifestyle"},
+  {"w":"gentle","ipa":"/ˈdʒentl/","m":"dịu dàng","c":"lifestyle"},
+  {"w":"gentleman","ipa":"/ˈdʒentlmən/","m":"quý ông","c":"lifestyle"},
+  {"w":"genuine","ipa":"/ˈdʒenjuɪn/","m":"thật, chân thành","c":"advanced"},
+  {"w":"geography","ipa":"/dʒiˈɒɡrəfi/","m":"địa lý","c":"advanced"},
+  {"w":"gesture","ipa":"/ˈdʒestʃə/","m":"cử chỉ","c":"lifestyle"},
+  {"w":"get","ipa":"/ɡet/","m":"nhận được, trở nên","c":"basic"},
+  {"w":"ghost","ipa":"/ɡəʊst/","m":"con ma","c":"lifestyle"},
+  {"w":"giant","ipa":"/ˈdʒaɪənt/","m":"khổng lồ","c":"lifestyle"},
+  {"w":"gift","ipa":"/ɡɪft/","m":"món quà","c":"lifestyle"},
+  {"w":"girl","ipa":"/ɡɜːl/","m":"cô gái","c":"lifestyle"},
+  {"w":"give","ipa":"/ɡɪv/","m":"cho, tặng","c":"basic"},
+  {"w":"glad","ipa":"/ɡlæd/","m":"vui mừng","c":"basic"},
+  {"w":"glass","ipa":"/ɡlɑːs/","m":"thủy tinh; ly","c":"lifestyle"},
+  {"w":"global","ipa":"/ˈɡləʊbl/","m":"toàn cầu","c":"advanced"},
+  {"w":"globe","ipa":"/ɡləʊb/","m":"quả địa cầu","c":"advanced"},
+  {"w":"glove","ipa":"/ɡlʌv/","m":"găng tay","c":"lifestyle"},
+  {"w":"go","ipa":"/ɡəʊ/","m":"đi","c":"basic"},
+  {"w":"goal","ipa":"/ɡəʊl/","m":"mục tiêu; bàn thắng","c":"business"},
+  {"w":"god","ipa":"/ɡɒd/","m":"thượng đế","c":"advanced"},
+  {"w":"gold","ipa":"/ɡəʊld/","m":"vàng","c":"lifestyle"},
+  {"w":"golden","ipa":"/ˈɡəʊldən/","m":"bằng vàng","c":"lifestyle"},
+  {"w":"golf","ipa":"/ɡɒlf/","m":"môn gôn","c":"lifestyle"},
+  {"w":"good","ipa":"/ɡʊd/","m":"tốt","c":"basic"},
+  {"w":"goods","ipa":"/ɡʊdz/","m":"hàng hóa","c":"business"},
+  {"w":"goodbye","ipa":"/ˌɡʊdˈbaɪ/","m":"tạm biệt","c":"basic"},
+  {"w":"govern","ipa":"/ˈɡʌvn/","m":"cai trị","c":"advanced"},
+  {"w":"government","ipa":"/ˈɡʌvənmənt/","m":"chính phủ","c":"advanced"},
+  {"w":"grab","ipa":"/ɡræb/","m":"chộp lấy","c":"basic"},
+  {"w":"grade","ipa":"/ɡreɪd/","m":"điểm số, cấp bậc","c":"advanced"},
+  {"w":"gradual","ipa":"/ˈɡrædʒuəl/","m":"dần dần","c":"advanced"},
+  {"w":"graduate","ipa":"/ˈɡrædʒuət/","m":"tốt nghiệp","c":"advanced"},
+  {"w":"grain","ipa":"/ɡreɪn/","m":"hạt ngũ cốc","c":"lifestyle"},
+  {"w":"grammar","ipa":"/ˈɡræmə/","m":"ngữ pháp","c":"advanced"},
+  {"w":"grand","ipa":"/ɡrænd/","m":"hoành tráng","c":"advanced"},
+  {"w":"grandfather","ipa":"/ˈɡrænfɑːðə/","m":"ông","c":"lifestyle"},
+  {"w":"grandmother","ipa":"/ˈɡrænmʌðə/","m":"bà","c":"lifestyle"},
+  {"w":"grandparent","ipa":"/ˈɡrænpeərənt/","m":"ông bà","c":"lifestyle"},
+  {"w":"grape","ipa":"/ɡreɪp/","m":"quả nho","c":"lifestyle"},
+  {"w":"grass","ipa":"/ɡrɑːs/","m":"cỏ","c":"lifestyle"},
+  {"w":"grateful","ipa":"/ˈɡreɪtfl/","m":"biết ơn","c":"lifestyle"},
+  {"w":"gray","ipa":"/ɡreɪ/","m":"màu xám","c":"lifestyle"},
+  {"w":"great","ipa":"/ɡreɪt/","m":"tuyệt vời","c":"basic"},
+  {"w":"green","ipa":"/ɡriːn/","m":"màu xanh lá","c":"lifestyle"},
+  {"w":"greet","ipa":"/ɡriːt/","m":"chào hỏi","c":"lifestyle"},
+  {"w":"grocery","ipa":"/ˈɡrəʊsəri/","m":"cửa hàng tạp hóa","c":"lifestyle"},
+  {"w":"ground","ipa":"/ɡraʊnd/","m":"mặt đất","c":"basic"},
+  {"w":"group","ipa":"/ɡruːp/","m":"nhóm","c":"basic"},
+  {"w":"grow","ipa":"/ɡrəʊ/","m":"lớn lên, trồng","c":"basic"},
+  {"w":"growth","ipa":"/ɡrəʊθ/","m":"sự tăng trưởng","c":"business"},
+  {"w":"guarantee","ipa":"/ˌɡærənˈtiː/","m":"bảo đảm","c":"business"},
+  {"w":"guard","ipa":"/ɡɑːd/","m":"bảo vệ","c":"lifestyle"},
+  {"w":"guess","ipa":"/ɡes/","m":"đoán","c":"basic"},
+  {"w":"guest","ipa":"/ɡest/","m":"khách mời","c":"lifestyle"},
+  {"w":"guide","ipa":"/ɡaɪd/","m":"hướng dẫn","c":"lifestyle"},
+  {"w":"guilty","ipa":"/ˈɡɪlti/","m":"có tội","c":"advanced"},
+  {"w":"guitar","ipa":"/ɡɪˈtɑː/","m":"đàn ghi-ta","c":"lifestyle"},
+  {"w":"gun","ipa":"/ɡʌn/","m":"khẩu súng","c":"lifestyle"},
+  {"w":"gym","ipa":"/dʒɪm/","m":"phòng tập","c":"lifestyle"},
+  {"w":"amazing","ipa":"/əˈmeɪzɪŋ/","m":"tuyệt vời, kinh ngạc","c":"basic"},
+  {"w":"app","ipa":"/æp/","m":"ứng dụng","c":"tech"},
+  {"w":"bandwidth","ipa":"/ˈbændwɪdθ/","m":"băng thông","c":"tech"},
+  {"w":"broadband","ipa":"/ˈbrɔːdbænd/","m":"băng thông rộng","c":"tech"},
+  {"w":"gadget","ipa":"/ˈɡædʒɪt/","m":"thiết bị nhỏ","c":"tech"},
+  {"w":"gigabyte","ipa":"/ˈɡɪɡəbaɪt/","m":"gigabyte","c":"tech"},
+  {"w":"graphics","ipa":"/ˈɡræfɪks/","m":"đồ họa","c":"tech"},
+  {"w":"hacker","ipa":"/ˈhækə/","m":"tin tặc","c":"tech"},
+  {"w":"headphones","ipa":"/ˈhedfəʊnz/","m":"tai nghe","c":"tech"},
+  {"w":"icon","ipa":"/ˈaɪkɒn/","m":"biểu tượng","c":"tech"},
+  {"w":"input","ipa":"/ˈɪnpʊt/","m":"đầu vào, dữ liệu nhập","c":"tech"},
+  {"w":"interface","ipa":"/ˈɪntəfeɪs/","m":"giao diện","c":"tech"},
+  {"w":"login","ipa":"/ˈlɒɡɪn/","m":"đăng nhập","c":"tech"},
+  {"w":"malware","ipa":"/ˈmælweə/","m":"phần mềm độc hại","c":"tech"},
+  {"w":"microphone","ipa":"/ˈmaɪkrəfəʊn/","m":"micro","c":"tech"},
+  {"w":"microscope","ipa":"/ˈmaɪkrəskəʊp/","m":"kính hiển vi","c":"tech"},
+  {"w":"navigation","ipa":"/ˌnævɪˈɡeɪʃn/","m":"điều hướng","c":"tech"},
+  {"w":"notification","ipa":"/ˌnəʊtɪfɪˈkeɪʃn/","m":"thông báo","c":"tech"},
+  {"w":"offline","ipa":"/ˌɒfˈlaɪn/","m":"ngoại tuyến","c":"tech"},
+  {"w":"pixel","ipa":"/ˈpɪksl/","m":"điểm ảnh","c":"tech"},
+  {"w":"podcast","ipa":"/ˈpɒdkɑːst/","m":"chương trình podcast","c":"tech"},
+  {"w":"processor","ipa":"/ˈprəʊsesə/","m":"bộ xử lý","c":"tech"},
+  {"w":"programmer","ipa":"/ˈprəʊɡræmə/","m":"lập trình viên","c":"tech"},
+  {"w":"programming","ipa":"/ˈprəʊɡræmɪŋ/","m":"lập trình","c":"tech"},
+  {"w":"protocol","ipa":"/ˈprəʊtəkɒl/","m":"giao thức","c":"tech"},
+  {"w":"robot","ipa":"/ˈrəʊbɒt/","m":"người máy","c":"tech"},
+  {"w":"router","ipa":"/ˈruːtə/","m":"bộ định tuyến","c":"tech"},
+  {"w":"satellite","ipa":"/ˈsætəlaɪt/","m":"vệ tinh","c":"tech"},
+  {"w":"scanner","ipa":"/ˈskænə/","m":"máy quét","c":"tech"},
+  {"w":"sensor","ipa":"/ˈsensə/","m":"cảm biến","c":"tech"},
+  {"w":"server","ipa":"/ˈsɜːvə/","m":"máy chủ","c":"tech"},
+  {"w":"smartphone","ipa":"/ˈsmɑːtfəʊn/","m":"điện thoại thông minh","c":"tech"},
+  {"w":"spreadsheet","ipa":"/ˈspredʃiːt/","m":"bảng tính","c":"tech"},
+  {"w":"storage","ipa":"/ˈstɔːrɪdʒ/","m":"kho lưu trữ","c":"tech"},
+  {"w":"streaming","ipa":"/ˈstriːmɪŋ/","m":"phát trực tuyến","c":"tech"},
+  {"w":"telescope","ipa":"/ˈtelɪskəʊp/","m":"kính thiên văn","c":"tech"},
+  {"w":"template","ipa":"/ˈtempleɪt/","m":"mẫu có sẵn","c":"tech"},
+  {"w":"terminal","ipa":"/ˈtɜːmɪnl/","m":"thiết bị đầu cuối; nhà ga","c":"tech"},
+  {"w":"username","ipa":"/ˈjuːzəneɪm/","m":"tên người dùng","c":"tech"},
+  {"w":"voltage","ipa":"/ˈvəʊltɪdʒ/","m":"điện áp","c":"tech"},
+  {"w":"webcam","ipa":"/ˈwebkæm/","m":"camera máy tính","c":"tech"},
+  {"w":"widget","ipa":"/ˈwɪdʒɪt/","m":"tiện ích nhỏ","c":"tech"},
+  {"w":"password","ipa":"/ˈpɑːswɜːd/","m":"mật khẩu","c":"tech"},
+  {"w":"privacy","ipa":"/ˈprɪvəsi/","m":"quyền riêng tư","c":"tech"},
+  {"w":"upload","ipa":"/ˌʌpˈləʊd/","m":"tải lên","c":"tech"},
+  {"w":"innovation","ipa":"/ˌɪnəˈveɪʃn/","m":"sự đổi mới sáng tạo","c":"tech"},
+  {"w":"intelligence","ipa":"/ɪnˈtelɪdʒəns/","m":"trí tuệ","c":"tech"},
+  {"w":"laser","ipa":"/ˈleɪzə/","m":"tia laser","c":"tech"},
+  {"w":"magnet","ipa":"/ˈmæɡnət/","m":"nam châm","c":"tech"},
+  {"w":"microwave","ipa":"/ˈmaɪkrəweɪv/","m":"lò vi sóng","c":"tech"},
+  {"w":"projector","ipa":"/prəˈdʒektə/","m":"máy chiếu","c":"tech"},
+  {"w":"bankruptcy","ipa":"/ˈbæŋkrʌptsi/","m":"sự phá sản","c":"business"},
+  {"w":"entrepreneur","ipa":"/ˌɒntrəprəˈnɜː/","m":"doanh nhân khởi nghiệp","c":"business"},
+  {"w":"evaluate","ipa":"/ɪˈvæljueɪt/","m":"đánh giá","c":"business"},
+  {"w":"efficient","ipa":"/ɪˈfɪʃnt/","m":"hiệu quả, năng suất","c":"business"},
+  {"w":"invoice","ipa":"/ˈɪnvɔɪs/","m":"hóa đơn","c":"business"},
+  {"w":"negotiate","ipa":"/nɪˈɡəʊʃieɪt/","m":"đàm phán","c":"business"},
+  {"w":"negotiation","ipa":"/nɪˌɡəʊʃiˈeɪʃn/","m":"cuộc đàm phán","c":"business"},
+  {"w":"overseas","ipa":"/ˌəʊvəˈsiːz/","m":"ở nước ngoài","c":"business"},
+  {"w":"paperwork","ipa":"/ˈpeɪpəwɜːk/","m":"giấy tờ, thủ tục","c":"business"},
+  {"w":"partnership","ipa":"/ˈpɑːtnəʃɪp/","m":"quan hệ đối tác","c":"business"},
+  {"w":"pension","ipa":"/ˈpenʃn/","m":"lương hưu","c":"business"},
+  {"w":"personnel","ipa":"/ˌpɜːsəˈnel/","m":"nhân sự","c":"business"},
+  {"w":"productivity","ipa":"/ˌprɒdʌkˈtɪvəti/","m":"năng suất","c":"business"},
+  {"w":"recruit","ipa":"/rɪˈkruːt/","m":"tuyển dụng","c":"business"},
+  {"w":"resign","ipa":"/rɪˈzaɪn/","m":"từ chức","c":"business"},
+  {"w":"shareholder","ipa":"/ˈʃeəhəʊldə/","m":"cổ đông","c":"business"},
+  {"w":"startup","ipa":"/ˈstɑːtʌp/","m":"công ty khởi nghiệp","c":"business"},
+  {"w":"supplier","ipa":"/səˈplaɪə/","m":"nhà cung cấp","c":"business"},
+  {"w":"trademark","ipa":"/ˈtreɪdmɑːk/","m":"nhãn hiệu","c":"business"},
+  {"w":"turnover","ipa":"/ˈtɜːnəʊvə/","m":"doanh thu; tỷ lệ nghỉ việc","c":"business"},
+  {"w":"wholesale","ipa":"/ˈhəʊlseɪl/","m":"bán buôn","c":"business"},
+  {"w":"workforce","ipa":"/ˈwɜːkfɔːs/","m":"lực lượng lao động","c":"business"},
+  {"w":"workplace","ipa":"/ˈwɜːkpleɪs/","m":"nơi làm việc","c":"business"},
+  {"w":"workshop","ipa":"/ˈwɜːkʃɒp/","m":"hội thảo thực hành","c":"business"},
+  {"w":"encounter","ipa":"/ɪnˈkaʊntə/","m":"gặp phải","c":"advanced"},
+  {"w":"enhance","ipa":"/ɪnˈhɑːns/","m":"nâng cao","c":"advanced"},
+  {"w":"emerge","ipa":"/ɪˈmɜːdʒ/","m":"nổi lên","c":"advanced"},
+  {"w":"emphasize","ipa":"/ˈemfəsaɪz/","m":"nhấn mạnh","c":"advanced"},
+  {"w":"evolve","ipa":"/ɪˈvɒlv/","m":"tiến hóa","c":"advanced"},
+  {"w":"flexible","ipa":"/ˈfleksəbl/","m":"linh hoạt","c":"advanced"},
+  {"w":"hypothesis","ipa":"/haɪˈpɒθəsɪs/","m":"giả thuyết","c":"advanced"},
+  {"w":"inevitable","ipa":"/ɪnˈevɪtəbl/","m":"không thể tránh khỏi","c":"advanced"},
+  {"w":"initiative","ipa":"/ɪˈnɪʃətɪv/","m":"sáng kiến","c":"advanced"},
+  {"w":"insight","ipa":"/ˈɪnsaɪt/","m":"sự thấu hiểu sâu sắc","c":"advanced"},
+  {"w":"integrate","ipa":"/ˈɪntɪɡreɪt/","m":"tích hợp","c":"advanced"},
+  {"w":"mechanism","ipa":"/ˈmekənɪzəm/","m":"cơ chế","c":"advanced"},
+  {"w":"perceive","ipa":"/pəˈsiːv/","m":"nhận thức","c":"advanced"},
+  {"w":"perspective","ipa":"/pəˈspektɪv/","m":"góc nhìn","c":"advanced"},
+  {"w":"phenomenon","ipa":"/fəˈnɒmɪnən/","m":"hiện tượng","c":"advanced"},
+  {"w":"sustainable","ipa":"/səˈsteɪnəbl/","m":"bền vững","c":"advanced"},
+  {"w":"resolve","ipa":"/rɪˈzɒlv/","m":"giải quyết","c":"advanced"},
+  {"w":"utilize","ipa":"/ˈjuːtəlaɪz/","m":"tận dụng","c":"advanced"},
+  {"w":"anticipate","ipa":"/ænˈtɪsɪpeɪt/","m":"dự đoán","c":"advanced"},
+  {"w":"eliminate","ipa":"/ɪˈlɪmɪneɪt/","m":"loại bỏ","c":"advanced"},
+  {"w":"fulfil","ipa":"/fʊlˈfɪl/","m":"hoàn thành, đáp ứng","c":"advanced"},
+  {"w":"glance","ipa":"/ɡlɑːns/","m":"liếc nhìn","c":"basic"},
+  {"w":"harvest","ipa":"/ˈhɑːvɪst/","m":"thu hoạch","c":"lifestyle"},
+  {"w":"inquiry","ipa":"/ɪnˈkwaɪəri/","m":"câu hỏi, cuộc điều tra","c":"advanced"},
+  {"w":"lifestyle","ipa":"/ˈlaɪfstaɪl/","m":"lối sống","c":"lifestyle"},
+  {"w":"mature","ipa":"/məˈtjʊə/","m":"trưởng thành","c":"advanced"},
+  {"w":"outstanding","ipa":"/aʊtˈstændɪŋ/","m":"xuất sắc","c":"advanced"},
+  {"w":"reasonably","ipa":"/ˈriːznəbli/","m":"một cách hợp lý","c":"advanced"},
+  {"w":"tendency","ipa":"/ˈtendənsi/","m":"xu hướng","c":"advanced"},
+  {"w":"voluntary","ipa":"/ˈvɒləntri/","m":"tự nguyện","c":"advanced"},
+  {"w":"habit","ipa":"/ˈhæbɪt/","m":"thói quen","c":"basic"},
+  {"w":"hair","ipa":"/heə/","m":"tóc","c":"lifestyle"},
+  {"w":"haircut","ipa":"/ˈheəkʌt/","m":"kiểu tóc","c":"lifestyle"},
+  {"w":"half","ipa":"/hɑːf/","m":"một nửa","c":"basic"},
+  {"w":"hall","ipa":"/hɔːl/","m":"hội trường, sảnh","c":"lifestyle"},
+  {"w":"hammer","ipa":"/ˈhæmə/","m":"cái búa","c":"lifestyle"},
+  {"w":"hand","ipa":"/hænd/","m":"bàn tay","c":"lifestyle"},
+  {"w":"handle","ipa":"/ˈhændl/","m":"xử lý, tay cầm","c":"basic"},
+  {"w":"hang","ipa":"/hæŋ/","m":"treo","c":"basic"},
+  {"w":"happen","ipa":"/ˈhæpən/","m":"xảy ra","c":"basic"},
+  {"w":"happiness","ipa":"/ˈhæpinəs/","m":"hạnh phúc","c":"lifestyle"},
+  {"w":"happy","ipa":"/ˈhæpi/","m":"vui vẻ","c":"basic"},
+  {"w":"hard","ipa":"/hɑːd/","m":"khó; cứng","c":"basic"},
+  {"w":"hardly","ipa":"/ˈhɑːdli/","m":"hầu như không","c":"basic"},
+  {"w":"hardware","ipa":"/ˈhɑːdweə/","m":"phần cứng","c":"tech"},
+  {"w":"harm","ipa":"/hɑːm/","m":"tổn hại","c":"advanced"},
+  {"w":"hat","ipa":"/hæt/","m":"cái mũ","c":"lifestyle"},
+  {"w":"hate","ipa":"/heɪt/","m":"ghét","c":"lifestyle"},
+  {"w":"have","ipa":"/hæv/","m":"có","c":"basic"},
+  {"w":"he","ipa":"/hiː/","m":"anh ấy","c":"basic"},
+  {"w":"head","ipa":"/hed/","m":"cái đầu","c":"lifestyle"},
+  {"w":"headache","ipa":"/ˈhedeɪk/","m":"chứng đau đầu","c":"lifestyle"},
+  {"w":"headline","ipa":"/ˈhedlaɪn/","m":"tiêu đề tin","c":"lifestyle"},
+  {"w":"health","ipa":"/helθ/","m":"sức khỏe","c":"lifestyle"},
+  {"w":"healthy","ipa":"/ˈhelθi/","m":"khỏe mạnh","c":"lifestyle"},
+  {"w":"hear","ipa":"/hɪə/","m":"nghe","c":"basic"},
+  {"w":"heart","ipa":"/hɑːt/","m":"trái tim","c":"lifestyle"},
+  {"w":"heat","ipa":"/hiːt/","m":"nhiệt, sức nóng","c":"lifestyle"},
+  {"w":"heavy","ipa":"/ˈhevi/","m":"nặng","c":"basic"},
+  {"w":"height","ipa":"/haɪt/","m":"chiều cao","c":"lifestyle"},
+  {"w":"hello","ipa":"/həˈləʊ/","m":"xin chào","c":"basic"},
+  {"w":"help","ipa":"/help/","m":"giúp đỡ","c":"basic"},
+  {"w":"helpful","ipa":"/ˈhelpfl/","m":"hữu ích","c":"basic"},
+  {"w":"hence","ipa":"/hens/","m":"do đó","c":"advanced"},
+  {"w":"her","ipa":"/hɜː/","m":"cô ấy, của cô ấy","c":"basic"},
+  {"w":"here","ipa":"/hɪə/","m":"ở đây","c":"basic"},
+  {"w":"hero","ipa":"/ˈhɪərəʊ/","m":"anh hùng","c":"lifestyle"},
+  {"w":"herself","ipa":"/həˈself/","m":"chính cô ấy","c":"basic"},
+  {"w":"hesitate","ipa":"/ˈhezɪteɪt/","m":"do dự","c":"advanced"},
+  {"w":"hide","ipa":"/haɪd/","m":"giấu, trốn","c":"basic"},
+  {"w":"high","ipa":"/haɪ/","m":"cao","c":"basic"},
+  {"w":"highlight","ipa":"/ˈhaɪlaɪt/","m":"làm nổi bật","c":"advanced"},
+  {"w":"highly","ipa":"/ˈhaɪli/","m":"rất, cao","c":"advanced"},
+  {"w":"highway","ipa":"/ˈhaɪweɪ/","m":"đường cao tốc","c":"lifestyle"},
+  {"w":"hill","ipa":"/hɪl/","m":"ngọn đồi","c":"lifestyle"},
+  {"w":"him","ipa":"/hɪm/","m":"anh ấy (tân ngữ)","c":"basic"},
+  {"w":"himself","ipa":"/hɪmˈself/","m":"chính anh ấy","c":"basic"},
+  {"w":"hint","ipa":"/hɪnt/","m":"gợi ý","c":"basic"},
+  {"w":"hire","ipa":"/ˈhaɪə/","m":"thuê, tuyển","c":"business"},
+  {"w":"his","ipa":"/hɪz/","m":"của anh ấy","c":"basic"},
+  {"w":"historic","ipa":"/hɪˈstɒrɪk/","m":"có ý nghĩa lịch sử","c":"advanced"},
+  {"w":"history","ipa":"/ˈhɪstri/","m":"lịch sử","c":"advanced"},
+  {"w":"hit","ipa":"/hɪt/","m":"đánh, va","c":"basic"},
+  {"w":"hobby","ipa":"/ˈhɒbi/","m":"sở thích","c":"lifestyle"},
+  {"w":"hold","ipa":"/həʊld/","m":"giữ, cầm","c":"basic"},
+  {"w":"hole","ipa":"/həʊl/","m":"cái lỗ","c":"basic"},
+  {"w":"holiday","ipa":"/ˈhɒlədeɪ/","m":"kỳ nghỉ","c":"lifestyle"},
+  {"w":"home","ipa":"/həʊm/","m":"nhà","c":"lifestyle"},
+  {"w":"homework","ipa":"/ˈhəʊmwɜːk/","m":"bài tập về nhà","c":"advanced"},
+  {"w":"honest","ipa":"/ˈɒnɪst/","m":"trung thực","c":"basic"},
+  {"w":"honey","ipa":"/ˈhʌni/","m":"mật ong","c":"lifestyle"},
+  {"w":"hope","ipa":"/həʊp/","m":"hy vọng","c":"basic"},
+  {"w":"horizon","ipa":"/həˈraɪzn/","m":"đường chân trời","c":"advanced"},
+  {"w":"horrible","ipa":"/ˈhɒrəbl/","m":"kinh khủng","c":"basic"},
+  {"w":"horse","ipa":"/hɔːs/","m":"con ngựa","c":"lifestyle"},
+  {"w":"hospital","ipa":"/ˈhɒspɪtl/","m":"bệnh viện","c":"lifestyle"},
+  {"w":"host","ipa":"/həʊst/","m":"chủ nhà, dẫn chương trình","c":"lifestyle"},
+  {"w":"hot","ipa":"/hɒt/","m":"nóng","c":"basic"},
+  {"w":"hotel","ipa":"/həʊˈtel/","m":"khách sạn","c":"lifestyle"},
+  {"w":"hour","ipa":"/ˈaʊə/","m":"giờ","c":"basic"},
+  {"w":"house","ipa":"/haʊs/","m":"ngôi nhà","c":"lifestyle"},
+  {"w":"household","ipa":"/ˈhaʊshəʊld/","m":"hộ gia đình","c":"lifestyle"},
+  {"w":"housing","ipa":"/ˈhaʊzɪŋ/","m":"nhà ở","c":"lifestyle"},
+  {"w":"how","ipa":"/haʊ/","m":"như thế nào","c":"basic"},
+  {"w":"however","ipa":"/haʊˈevə/","m":"tuy nhiên","c":"basic"},
+  {"w":"huge","ipa":"/hjuːdʒ/","m":"to lớn","c":"basic"},
+  {"w":"human","ipa":"/ˈhjuːmən/","m":"con người","c":"basic"},
+  {"w":"humble","ipa":"/ˈhʌmbl/","m":"khiêm tốn","c":"advanced"},
+  {"w":"hundred","ipa":"/ˈhʌndrəd/","m":"một trăm","c":"basic"},
+  {"w":"hungry","ipa":"/ˈhʌŋɡri/","m":"đói","c":"lifestyle"},
+  {"w":"hunt","ipa":"/hʌnt/","m":"săn bắt","c":"lifestyle"},
+  {"w":"hurry","ipa":"/ˈhʌri/","m":"vội vàng","c":"basic"},
+  {"w":"hurt","ipa":"/hɜːt/","m":"làm đau","c":"lifestyle"},
+  {"w":"husband","ipa":"/ˈhʌzbənd/","m":"chồng","c":"lifestyle"},
+  {"w":"ice","ipa":"/aɪs/","m":"băng, đá","c":"lifestyle"},
+  {"w":"idea","ipa":"/aɪˈdɪə/","m":"ý tưởng","c":"basic"},
+  {"w":"ideal","ipa":"/aɪˈdɪəl/","m":"lý tưởng","c":"advanced"},
+  {"w":"identify","ipa":"/aɪˈdentɪfaɪ/","m":"nhận ra, xác định","c":"advanced"},
+  {"w":"identity","ipa":"/aɪˈdentəti/","m":"danh tính","c":"advanced"},
+  {"w":"if","ipa":"/ɪf/","m":"nếu","c":"basic"},
+  {"w":"ignore","ipa":"/ɪɡˈnɔː/","m":"phớt lờ","c":"basic"},
+  {"w":"ill","ipa":"/ɪl/","m":"ốm","c":"lifestyle"},
+  {"w":"illegal","ipa":"/ɪˈliːɡl/","m":"bất hợp pháp","c":"advanced"},
+  {"w":"illness","ipa":"/ˈɪlnəs/","m":"bệnh tật","c":"lifestyle"},
+  {"w":"illustrate","ipa":"/ˈɪləstreɪt/","m":"minh họa","c":"advanced"},
+  {"w":"image","ipa":"/ˈɪmɪdʒ/","m":"hình ảnh","c":"tech"},
+  {"w":"imagination","ipa":"/ɪˌmædʒɪˈneɪʃn/","m":"trí tưởng tượng","c":"advanced"},
+  {"w":"imagine","ipa":"/ɪˈmædʒɪn/","m":"tưởng tượng","c":"basic"},
+  {"w":"immediate","ipa":"/ɪˈmiːdiət/","m":"ngay lập tức","c":"advanced"},
+  {"w":"immediately","ipa":"/ɪˈmiːdiətli/","m":"ngay lập tức","c":"basic"},
+  {"w":"immigrant","ipa":"/ˈɪmɪɡrənt/","m":"người nhập cư","c":"advanced"},
+  {"w":"impact","ipa":"/ˈɪmpækt/","m":"tác động","c":"advanced"},
+  {"w":"import","ipa":"/ɪmˈpɔːt/","m":"nhập khẩu","c":"business"},
+  {"w":"importance","ipa":"/ɪmˈpɔːtns/","m":"tầm quan trọng","c":"basic"},
+  {"w":"important","ipa":"/ɪmˈpɔːtnt/","m":"quan trọng","c":"basic"},
+  {"w":"impossible","ipa":"/ɪmˈpɒsəbl/","m":"không thể","c":"basic"},
+  {"w":"impress","ipa":"/ɪmˈpres/","m":"gây ấn tượng","c":"basic"},
+  {"w":"impression","ipa":"/ɪmˈpreʃn/","m":"ấn tượng","c":"basic"},
+  {"w":"impressive","ipa":"/ɪmˈpresɪv/","m":"ấn tượng","c":"basic"},
+  {"w":"improve","ipa":"/ɪmˈpruːv/","m":"cải thiện","c":"basic"},
+  {"w":"improvement","ipa":"/ɪmˈpruːvmənt/","m":"sự cải thiện","c":"basic"},
+  {"w":"in","ipa":"/ɪn/","m":"trong","c":"basic"},
+  {"w":"inch","ipa":"/ɪntʃ/","m":"đơn vị inch","c":"basic"},
+  {"w":"include","ipa":"/ɪnˈkluːd/","m":"bao gồm","c":"basic"},
+  {"w":"including","ipa":"/ɪnˈkluːdɪŋ/","m":"bao gồm cả","c":"basic"},
+  {"w":"income","ipa":"/ˈɪnkʌm/","m":"thu nhập","c":"business"},
+  {"w":"increase","ipa":"/ɪnˈkriːs/","m":"tăng","c":"business"},
+  {"w":"incredible","ipa":"/ɪnˈkredəbl/","m":"không thể tin được","c":"basic"},
+  {"w":"indeed","ipa":"/ɪnˈdiːd/","m":"thật vậy","c":"basic"},
+  {"w":"independent","ipa":"/ˌɪndɪˈpendənt/","m":"độc lập","c":"advanced"},
+  {"w":"index","ipa":"/ˈɪndeks/","m":"chỉ số, mục lục","c":"advanced"},
+  {"w":"indicate","ipa":"/ˈɪndɪkeɪt/","m":"chỉ ra","c":"advanced"},
+  {"w":"individual","ipa":"/ˌɪndɪˈvɪdʒuəl/","m":"cá nhân","c":"advanced"},
+  {"w":"industrial","ipa":"/ɪnˈdʌstriəl/","m":"thuộc công nghiệp","c":"business"},
+  {"w":"industry","ipa":"/ˈɪndəstri/","m":"ngành công nghiệp","c":"business"},
+  {"w":"infant","ipa":"/ˈɪnfənt/","m":"trẻ sơ sinh","c":"lifestyle"},
+  {"w":"infection","ipa":"/ɪnˈfekʃn/","m":"sự nhiễm trùng","c":"lifestyle"},
+  {"w":"influence","ipa":"/ˈɪnfluəns/","m":"ảnh hưởng","c":"advanced"},
+  {"w":"inform","ipa":"/ɪnˈfɔːm/","m":"thông báo","c":"basic"},
+  {"w":"informal","ipa":"/ɪnˈfɔːml/","m":"thân mật","c":"advanced"},
+  {"w":"information","ipa":"/ˌɪnfəˈmeɪʃn/","m":"thông tin","c":"tech"},
+  {"w":"ingredient","ipa":"/ɪnˈɡriːdiənt/","m":"nguyên liệu","c":"lifestyle"},
+  {"w":"initial","ipa":"/ɪˈnɪʃl/","m":"ban đầu","c":"advanced"},
+  {"w":"injure","ipa":"/ˈɪndʒə/","m":"làm bị thương","c":"lifestyle"},
+  {"w":"injury","ipa":"/ˈɪndʒəri/","m":"chấn thương","c":"lifestyle"},
+  {"w":"ink","ipa":"/ɪŋk/","m":"mực","c":"lifestyle"},
+  {"w":"inner","ipa":"/ˈɪnə/","m":"bên trong","c":"advanced"},
+  {"w":"innocent","ipa":"/ˈɪnəsnt/","m":"vô tội","c":"advanced"},
+  {"w":"insect","ipa":"/ˈɪnsekt/","m":"côn trùng","c":"lifestyle"},
+  {"w":"inside","ipa":"/ˌɪnˈsaɪd/","m":"bên trong","c":"basic"},
+  {"w":"insist","ipa":"/ɪnˈsɪst/","m":"khăng khăng","c":"advanced"},
+  {"w":"inspire","ipa":"/ɪnˈspaɪə/","m":"truyền cảm hứng","c":"advanced"},
+  {"w":"install","ipa":"/ɪnˈstɔːl/","m":"cài đặt","c":"tech"},
+  {"w":"instance","ipa":"/ˈɪnstəns/","m":"trường hợp","c":"advanced"},
+  {"w":"instant","ipa":"/ˈɪnstənt/","m":"tức thì","c":"advanced"},
+  {"w":"instead","ipa":"/ɪnˈsted/","m":"thay vào đó","c":"basic"},
+  {"w":"institute","ipa":"/ˈɪnstɪtjuːt/","m":"viện, học viện","c":"advanced"},
+  {"w":"instruction","ipa":"/ɪnˈstrʌkʃn/","m":"hướng dẫn","c":"basic"},
+  {"w":"instrument","ipa":"/ˈɪnstrəmənt/","m":"nhạc cụ, dụng cụ","c":"lifestyle"},
+  {"w":"insurance","ipa":"/ɪnˈʃʊərəns/","m":"bảo hiểm","c":"business"},
+  {"w":"intelligent","ipa":"/ɪnˈtelɪdʒənt/","m":"thông minh","c":"basic"},
+  {"w":"intend","ipa":"/ɪnˈtend/","m":"dự định","c":"advanced"},
+  {"w":"intention","ipa":"/ɪnˈtenʃn/","m":"ý định","c":"advanced"},
+  {"w":"interest","ipa":"/ˈɪntrəst/","m":"sự quan tâm","c":"basic"},
+  {"w":"interested","ipa":"/ˈɪntrəstɪd/","m":"quan tâm","c":"basic"},
+  {"w":"interesting","ipa":"/ˈɪntrəstɪŋ/","m":"thú vị","c":"basic"},
+  {"w":"internal","ipa":"/ɪnˈtɜːnl/","m":"bên trong","c":"advanced"},
+  {"w":"international","ipa":"/ˌɪntəˈnæʃnəl/","m":"quốc tế","c":"advanced"},
+  {"w":"internet","ipa":"/ˈɪntənet/","m":"mạng internet","c":"tech"},
+  {"w":"interpret","ipa":"/ɪnˈtɜːprɪt/","m":"diễn giải","c":"advanced"},
+  {"w":"interrupt","ipa":"/ˌɪntəˈrʌpt/","m":"ngắt lời","c":"basic"},
+  {"w":"interview","ipa":"/ˈɪntəvjuː/","m":"phỏng vấn","c":"business"},
+  {"w":"into","ipa":"/ˈɪntuː/","m":"vào trong","c":"basic"},
+  {"w":"introduce","ipa":"/ˌɪntrəˈdjuːs/","m":"giới thiệu","c":"basic"},
+  {"w":"introduction","ipa":"/ˌɪntrəˈdʌkʃn/","m":"lời giới thiệu","c":"basic"},
+  {"w":"invent","ipa":"/ɪnˈvent/","m":"phát minh","c":"tech"},
+  {"w":"invention","ipa":"/ɪnˈvenʃn/","m":"phát minh","c":"tech"},
+  {"w":"invest","ipa":"/ɪnˈvest/","m":"đầu tư","c":"business"},
+  {"w":"investigate","ipa":"/ɪnˈvestɪɡeɪt/","m":"điều tra","c":"advanced"},
+  {"w":"investment","ipa":"/ɪnˈvestmənt/","m":"khoản đầu tư","c":"business"},
+  {"w":"invite","ipa":"/ɪnˈvaɪt/","m":"mời","c":"basic"},
+  {"w":"involve","ipa":"/ɪnˈvɒlv/","m":"liên quan, bao gồm","c":"advanced"},
+  {"w":"iron","ipa":"/ˈaɪən/","m":"sắt; bàn ủi","c":"lifestyle"},
+  {"w":"island","ipa":"/ˈaɪlənd/","m":"hòn đảo","c":"lifestyle"},
+  {"w":"issue","ipa":"/ˈɪʃuː/","m":"vấn đề","c":"advanced"},
+  {"w":"it","ipa":"/ɪt/","m":"nó","c":"basic"},
+  {"w":"item","ipa":"/ˈaɪtəm/","m":"món đồ","c":"basic"},
+  {"w":"its","ipa":"/ɪts/","m":"của nó","c":"basic"},
+  {"w":"itself","ipa":"/ɪtˈself/","m":"chính nó","c":"basic"},
+  {"w":"jacket","ipa":"/ˈdʒækɪt/","m":"áo khoác","c":"lifestyle"},
+  {"w":"january","ipa":"/ˈdʒænjuəri/","m":"tháng một","c":"basic"},
+  {"w":"jar","ipa":"/dʒɑː/","m":"cái lọ","c":"lifestyle"},
+  {"w":"jealous","ipa":"/ˈdʒeləs/","m":"ghen tị","c":"lifestyle"},
+  {"w":"jeans","ipa":"/dʒiːnz/","m":"quần jean","c":"lifestyle"},
+  {"w":"jewelry","ipa":"/ˈdʒuːəlri/","m":"đồ trang sức","c":"lifestyle"},
+  {"w":"job","ipa":"/dʒɒb/","m":"công việc","c":"business"},
+  {"w":"join","ipa":"/dʒɔɪn/","m":"tham gia","c":"basic"},
+  {"w":"joint","ipa":"/dʒɔɪnt/","m":"chung; khớp","c":"advanced"},
+  {"w":"joke","ipa":"/dʒəʊk/","m":"trò đùa","c":"lifestyle"},
+  {"w":"journal","ipa":"/ˈdʒɜːnl/","m":"tạp chí, nhật ký","c":"advanced"},
+  {"w":"journalist","ipa":"/ˈdʒɜːnəlɪst/","m":"nhà báo","c":"business"},
+  {"w":"journey","ipa":"/ˈdʒɜːni/","m":"hành trình","c":"lifestyle"},
+  {"w":"joy","ipa":"/dʒɔɪ/","m":"niềm vui","c":"lifestyle"},
+  {"w":"judge","ipa":"/dʒʌdʒ/","m":"thẩm phán; đánh giá","c":"advanced"},
+  {"w":"juice","ipa":"/dʒuːs/","m":"nước ép","c":"lifestyle"},
+  {"w":"july","ipa":"/dʒuˈlaɪ/","m":"tháng bảy","c":"basic"},
+  {"w":"jump","ipa":"/dʒʌmp/","m":"nhảy","c":"basic"},
+  {"w":"june","ipa":"/dʒuːn/","m":"tháng sáu","c":"basic"},
+  {"w":"junior","ipa":"/ˈdʒuːniə/","m":"cấp dưới, trẻ hơn","c":"business"},
+  {"w":"just","ipa":"/dʒʌst/","m":"vừa mới, chỉ","c":"basic"},
+  {"w":"justice","ipa":"/ˈdʒʌstɪs/","m":"công lý","c":"advanced"},
+  {"w":"justify","ipa":"/ˈdʒʌstɪfaɪ/","m":"biện minh","c":"advanced"},
+  {"w":"keen","ipa":"/kiːn/","m":"háo hức","c":"advanced"},
+  {"w":"keep","ipa":"/kiːp/","m":"giữ","c":"basic"},
+  {"w":"key","ipa":"/kiː/","m":"chìa khóa, then chốt","c":"basic"},
+  {"w":"keyboard","ipa":"/ˈkiːbɔːd/","m":"bàn phím","c":"tech"},
+  {"w":"kick","ipa":"/kɪk/","m":"đá","c":"lifestyle"},
+  {"w":"kid","ipa":"/kɪd/","m":"đứa trẻ","c":"lifestyle"},
+  {"w":"kill","ipa":"/kɪl/","m":"giết","c":"basic"},
+  {"w":"kilometer","ipa":"/ˈkɪləmiːtə/","m":"ki-lô-mét","c":"basic"},
+  {"w":"kind","ipa":"/kaɪnd/","m":"tốt bụng; loại","c":"basic"},
+  {"w":"king","ipa":"/kɪŋ/","m":"nhà vua","c":"lifestyle"},
+  {"w":"kiss","ipa":"/kɪs/","m":"nụ hôn","c":"lifestyle"},
+  {"w":"kitchen","ipa":"/ˈkɪtʃɪn/","m":"nhà bếp","c":"lifestyle"},
+  {"w":"knee","ipa":"/niː/","m":"đầu gối","c":"lifestyle"},
+  {"w":"knife","ipa":"/naɪf/","m":"con dao","c":"lifestyle"},
+  {"w":"knock","ipa":"/nɒk/","m":"gõ cửa","c":"basic"},
+  {"w":"know","ipa":"/nəʊ/","m":"biết","c":"basic"},
+  {"w":"knowledge","ipa":"/ˈnɒlɪdʒ/","m":"kiến thức","c":"advanced"},
+  {"w":"label","ipa":"/ˈleɪbl/","m":"nhãn","c":"basic"},
+  {"w":"labor","ipa":"/ˈleɪbə/","m":"lao động","c":"business"},
+  {"w":"lack","ipa":"/læk/","m":"thiếu","c":"advanced"},
+  {"w":"lady","ipa":"/ˈleɪdi/","m":"quý bà","c":"lifestyle"},
+  {"w":"lake","ipa":"/leɪk/","m":"hồ","c":"lifestyle"},
+  {"w":"lamp","ipa":"/læmp/","m":"đèn","c":"lifestyle"},
+  {"w":"land","ipa":"/lænd/","m":"đất, hạ cánh","c":"lifestyle"},
+  {"w":"landscape","ipa":"/ˈlændskeɪp/","m":"phong cảnh","c":"lifestyle"},
+  {"w":"lane","ipa":"/leɪn/","m":"làn đường","c":"lifestyle"},
+  {"w":"language","ipa":"/ˈlæŋɡwɪdʒ/","m":"ngôn ngữ","c":"basic"},
+  {"w":"laptop","ipa":"/ˈlæptɒp/","m":"máy tính xách tay","c":"tech"},
+  {"w":"large","ipa":"/lɑːdʒ/","m":"lớn","c":"basic"},
+  {"w":"last","ipa":"/lɑːst/","m":"cuối cùng; kéo dài","c":"basic"},
+  {"w":"late","ipa":"/leɪt/","m":"muộn","c":"basic"},
+  {"w":"lately","ipa":"/ˈleɪtli/","m":"gần đây","c":"basic"},
+  {"w":"later","ipa":"/ˈleɪtə/","m":"sau đó","c":"basic"},
+  {"w":"latest","ipa":"/ˈleɪtɪst/","m":"mới nhất","c":"basic"},
+  {"w":"laugh","ipa":"/lɑːf/","m":"cười","c":"lifestyle"},
+  {"w":"launch","ipa":"/lɔːntʃ/","m":"ra mắt","c":"business"},
+  {"w":"law","ipa":"/lɔː/","m":"luật","c":"advanced"},
+  {"w":"lawyer","ipa":"/ˈlɔɪə/","m":"luật sư","c":"business"},
+  {"w":"lay","ipa":"/leɪ/","m":"đặt, để","c":"basic"},
+  {"w":"layer","ipa":"/ˈleɪə/","m":"lớp","c":"advanced"},
+  {"w":"lazy","ipa":"/ˈleɪzi/","m":"lười biếng","c":"lifestyle"},
+  {"w":"lead","ipa":"/liːd/","m":"dẫn dắt","c":"business"},
+  {"w":"leader","ipa":"/ˈliːdə/","m":"người lãnh đạo","c":"business"},
+  {"w":"leaf","ipa":"/liːf/","m":"chiếc lá","c":"lifestyle"},
+  {"w":"league","ipa":"/liːɡ/","m":"liên đoàn","c":"lifestyle"},
+  {"w":"learn","ipa":"/lɜːn/","m":"học","c":"basic"},
+  {"w":"least","ipa":"/liːst/","m":"ít nhất","c":"basic"},
+  {"w":"leather","ipa":"/ˈleðə/","m":"da thuộc","c":"lifestyle"},
+  {"w":"leave","ipa":"/liːv/","m":"rời đi","c":"basic"},
+  {"w":"lecture","ipa":"/ˈlektʃə/","m":"bài giảng","c":"advanced"},
+  {"w":"left","ipa":"/left/","m":"bên trái","c":"basic"},
+  {"w":"leg","ipa":"/leɡ/","m":"cái chân","c":"lifestyle"},
+  {"w":"legal","ipa":"/ˈliːɡl/","m":"hợp pháp","c":"advanced"},
+  {"w":"lemon","ipa":"/ˈlemən/","m":"quả chanh","c":"lifestyle"},
+  {"w":"lend","ipa":"/lend/","m":"cho mượn","c":"basic"},
+  {"w":"length","ipa":"/leŋθ/","m":"chiều dài","c":"basic"},
+  {"w":"less","ipa":"/les/","m":"ít hơn","c":"basic"},
+  {"w":"lesson","ipa":"/ˈlesn/","m":"bài học","c":"basic"},
+  {"w":"let","ipa":"/let/","m":"để cho","c":"basic"},
+  {"w":"letter","ipa":"/ˈletə/","m":"lá thư, chữ cái","c":"basic"},
+  {"w":"level","ipa":"/ˈlevl/","m":"mức độ","c":"basic"},
+  {"w":"library","ipa":"/ˈlaɪbrəri/","m":"thư viện","c":"lifestyle"},
+  {"w":"license","ipa":"/ˈlaɪsns/","m":"giấy phép","c":"advanced"},
+  {"w":"lid","ipa":"/lɪd/","m":"nắp","c":"lifestyle"},
+  {"w":"lie","ipa":"/laɪ/","m":"nói dối; nằm","c":"basic"},
+  {"w":"life","ipa":"/laɪf/","m":"cuộc sống","c":"basic"},
+  {"w":"lift","ipa":"/lɪft/","m":"nâng lên","c":"basic"},
+  {"w":"light","ipa":"/laɪt/","m":"ánh sáng; nhẹ","c":"basic"},
+  {"w":"like","ipa":"/laɪk/","m":"thích; giống","c":"basic"},
+  {"w":"likely","ipa":"/ˈlaɪkli/","m":"có thể xảy ra","c":"basic"},
+  {"w":"limit","ipa":"/ˈlɪmɪt/","m":"giới hạn","c":"advanced"},
+  {"w":"line","ipa":"/laɪn/","m":"đường kẻ, hàng","c":"basic"},
+  {"w":"link","ipa":"/lɪŋk/","m":"liên kết","c":"tech"},
+  {"w":"lion","ipa":"/ˈlaɪən/","m":"sư tử","c":"lifestyle"},
+  {"w":"lip","ipa":"/lɪp/","m":"môi","c":"lifestyle"},
+  {"w":"liquid","ipa":"/ˈlɪkwɪd/","m":"chất lỏng","c":"tech"},
+  {"w":"list","ipa":"/lɪst/","m":"danh sách","c":"basic"},
+  {"w":"listen","ipa":"/ˈlɪsn/","m":"lắng nghe","c":"basic"},
+  {"w":"literature","ipa":"/ˈlɪtrətʃə/","m":"văn học","c":"advanced"},
+  {"w":"little","ipa":"/ˈlɪtl/","m":"nhỏ, một chút","c":"basic"},
+  {"w":"live","ipa":"/lɪv/","m":"sống","c":"basic"},
+  {"w":"lively","ipa":"/ˈlaɪvli/","m":"sôi động","c":"lifestyle"},
+  {"w":"living","ipa":"/ˈlɪvɪŋ/","m":"sinh sống","c":"lifestyle"},
+  {"w":"load","ipa":"/ləʊd/","m":"tải, gánh nặng","c":"tech"},
+  {"w":"loan","ipa":"/ləʊn/","m":"khoản vay","c":"business"},
+  {"w":"local","ipa":"/ˈləʊkl/","m":"địa phương","c":"lifestyle"},
+  {"w":"lock","ipa":"/lɒk/","m":"khóa","c":"basic"},
+  {"w":"logic","ipa":"/ˈlɒdʒɪk/","m":"logic","c":"advanced"},
+  {"w":"lonely","ipa":"/ˈləʊnli/","m":"cô đơn","c":"lifestyle"},
+  {"w":"long","ipa":"/lɒŋ/","m":"dài","c":"basic"},
+  {"w":"look","ipa":"/lʊk/","m":"nhìn","c":"basic"},
+  {"w":"loose","ipa":"/luːs/","m":"lỏng","c":"basic"},
+  {"w":"lose","ipa":"/luːz/","m":"mất, thua","c":"basic"},
+  {"w":"loss","ipa":"/lɒs/","m":"sự mất mát","c":"basic"},
+  {"w":"lost","ipa":"/lɒst/","m":"bị lạc","c":"basic"},
+  {"w":"lot","ipa":"/lɒt/","m":"nhiều","c":"basic"},
+  {"w":"loud","ipa":"/laʊd/","m":"ồn ào","c":"basic"},
+  {"w":"love","ipa":"/lʌv/","m":"yêu","c":"lifestyle"},
+  {"w":"lovely","ipa":"/ˈlʌvli/","m":"đáng yêu","c":"lifestyle"},
+  {"w":"low","ipa":"/ləʊ/","m":"thấp","c":"basic"},
+  {"w":"luck","ipa":"/lʌk/","m":"may mắn","c":"lifestyle"},
+  {"w":"lucky","ipa":"/ˈlʌki/","m":"may mắn","c":"lifestyle"},
+  {"w":"luggage","ipa":"/ˈlʌɡɪdʒ/","m":"hành lý","c":"lifestyle"},
+  {"w":"lunch","ipa":"/lʌntʃ/","m":"bữa trưa","c":"lifestyle"},
+  {"w":"machine","ipa":"/məˈʃiːn/","m":"máy móc","c":"tech"},
+  {"w":"mad","ipa":"/mæd/","m":"điên, tức giận","c":"lifestyle"},
+  {"w":"magazine","ipa":"/ˌmæɡəˈziːn/","m":"tạp chí","c":"lifestyle"},
+  {"w":"magic","ipa":"/ˈmædʒɪk/","m":"phép thuật","c":"lifestyle"},
+  {"w":"mail","ipa":"/meɪl/","m":"thư","c":"basic"},
+  {"w":"main","ipa":"/meɪn/","m":"chính","c":"basic"},
+  {"w":"mainly","ipa":"/ˈmeɪnli/","m":"chủ yếu","c":"basic"},
+  {"w":"maintain","ipa":"/meɪnˈteɪn/","m":"duy trì","c":"advanced"},
+  {"w":"major","ipa":"/ˈmeɪdʒə/","m":"chính, lớn","c":"advanced"},
+  {"w":"majority","ipa":"/məˈdʒɒrəti/","m":"đa số","c":"advanced"},
+  {"w":"make","ipa":"/meɪk/","m":"làm, tạo ra","c":"basic"},
+  {"w":"male","ipa":"/meɪl/","m":"nam, giống đực","c":"lifestyle"},
+  {"w":"mall","ipa":"/mɔːl/","m":"trung tâm thương mại","c":"lifestyle"},
+  {"w":"man","ipa":"/mæn/","m":"đàn ông","c":"basic"},
+  {"w":"manage","ipa":"/ˈmænɪdʒ/","m":"quản lý","c":"business"},
+  {"w":"management","ipa":"/ˈmænɪdʒmənt/","m":"sự quản lý","c":"business"},
+  {"w":"manager","ipa":"/ˈmænɪdʒə/","m":"người quản lý","c":"business"},
+  {"w":"manner","ipa":"/ˈmænə/","m":"cách thức; cách cư xử","c":"advanced"},
+  {"w":"many","ipa":"/ˈmeni/","m":"nhiều","c":"basic"},
+  {"w":"map","ipa":"/mæp/","m":"bản đồ","c":"lifestyle"},
+  {"w":"march","ipa":"/mɑːtʃ/","m":"tháng ba; diễu hành","c":"basic"},
+  {"w":"mark","ipa":"/mɑːk/","m":"dấu, điểm số","c":"basic"},
+  {"w":"market","ipa":"/ˈmɑːkɪt/","m":"chợ, thị trường","c":"business"},
+  {"w":"marketing","ipa":"/ˈmɑːkɪtɪŋ/","m":"tiếp thị","c":"business"},
+  {"w":"marriage","ipa":"/ˈmærɪdʒ/","m":"hôn nhân","c":"lifestyle"},
+  {"w":"married","ipa":"/ˈmærid/","m":"đã kết hôn","c":"lifestyle"},
+  {"w":"marry","ipa":"/ˈmæri/","m":"kết hôn","c":"lifestyle"},
+  {"w":"mass","ipa":"/mæs/","m":"khối lượng, đại chúng","c":"advanced"},
+  {"w":"master","ipa":"/ˈmɑːstə/","m":"bậc thầy","c":"advanced"},
+  {"w":"match","ipa":"/mætʃ/","m":"trận đấu; phù hợp","c":"lifestyle"},
+  {"w":"material","ipa":"/məˈtɪəriəl/","m":"vật liệu, tài liệu","c":"advanced"},
+  {"w":"math","ipa":"/mæθ/","m":"toán học","c":"advanced"},
+  {"w":"matter","ipa":"/ˈmætə/","m":"vấn đề; quan trọng","c":"basic"},
+  {"w":"may","ipa":"/meɪ/","m":"có thể; tháng năm","c":"basic"},
+  {"w":"maybe","ipa":"/ˈmeɪbi/","m":"có lẽ","c":"basic"},
+  {"w":"mayor","ipa":"/meə/","m":"thị trưởng","c":"advanced"},
+  {"w":"me","ipa":"/miː/","m":"tôi (tân ngữ)","c":"basic"},
+  {"w":"meal","ipa":"/miːl/","m":"bữa ăn","c":"lifestyle"},
+  {"w":"mean","ipa":"/miːn/","m":"có nghĩa là","c":"basic"},
+  {"w":"meaning","ipa":"/ˈmiːnɪŋ/","m":"ý nghĩa","c":"basic"},
+  {"w":"means","ipa":"/miːnz/","m":"phương tiện","c":"advanced"},
+  {"w":"measure","ipa":"/ˈmeʒə/","m":"đo lường","c":"advanced"},
+  {"w":"meat","ipa":"/miːt/","m":"thịt","c":"lifestyle"},
+  {"w":"media","ipa":"/ˈmiːdiə/","m":"truyền thông","c":"tech"},
+  {"w":"medical","ipa":"/ˈmedɪkl/","m":"thuộc y tế","c":"lifestyle"},
+  {"w":"medicine","ipa":"/ˈmedsn/","m":"thuốc, y học","c":"lifestyle"},
+  {"w":"medium","ipa":"/ˈmiːdiəm/","m":"trung bình","c":"basic"},
+  {"w":"meet","ipa":"/miːt/","m":"gặp","c":"basic"},
+  {"w":"meeting","ipa":"/ˈmiːtɪŋ/","m":"cuộc họp","c":"business"},
+  {"w":"member","ipa":"/ˈmembə/","m":"thành viên","c":"basic"},
+  {"w":"memory","ipa":"/ˈmeməri/","m":"trí nhớ, kỷ niệm","c":"basic"},
+  {"w":"mental","ipa":"/ˈmentl/","m":"thuộc tinh thần","c":"advanced"},
+  {"w":"mention","ipa":"/ˈmenʃn/","m":"đề cập","c":"basic"},
+  {"w":"menu","ipa":"/ˈmenjuː/","m":"thực đơn","c":"lifestyle"},
+  {"w":"mess","ipa":"/mes/","m":"sự bừa bộn","c":"lifestyle"},
+  {"w":"message","ipa":"/ˈmesɪdʒ/","m":"tin nhắn","c":"basic"},
+  {"w":"metal","ipa":"/ˈmetl/","m":"kim loại","c":"tech"},
+  {"w":"method","ipa":"/ˈmeθəd/","m":"phương pháp","c":"advanced"},
+  {"w":"meter","ipa":"/ˈmiːtə/","m":"mét","c":"basic"},
+  {"w":"middle","ipa":"/ˈmɪdl/","m":"ở giữa","c":"basic"},
+  {"w":"midnight","ipa":"/ˈmɪdnaɪt/","m":"nửa đêm","c":"basic"},
+  {"w":"might","ipa":"/maɪt/","m":"có thể","c":"basic"},
+  {"w":"mild","ipa":"/maɪld/","m":"nhẹ, ôn hòa","c":"lifestyle"},
+  {"w":"mile","ipa":"/maɪl/","m":"dặm","c":"basic"},
+  {"w":"military","ipa":"/ˈmɪlətri/","m":"quân sự","c":"advanced"},
+  {"w":"milk","ipa":"/mɪlk/","m":"sữa","c":"lifestyle"},
+  {"w":"mind","ipa":"/maɪnd/","m":"tâm trí; phiền","c":"basic"},
+  {"w":"mine","ipa":"/maɪn/","m":"của tôi; mỏ","c":"basic"},
+  {"w":"minimum","ipa":"/ˈmɪnɪməm/","m":"tối thiểu","c":"advanced"},
+  {"w":"minister","ipa":"/ˈmɪnɪstə/","m":"bộ trưởng","c":"advanced"},
+  {"w":"minor","ipa":"/ˈmaɪnə/","m":"nhỏ, thứ yếu","c":"advanced"},
+  {"w":"minority","ipa":"/maɪˈnɒrəti/","m":"thiểu số","c":"advanced"},
+  {"w":"minute","ipa":"/ˈmɪnɪt/","m":"phút","c":"basic"},
+  {"w":"mirror","ipa":"/ˈmɪrə/","m":"cái gương","c":"lifestyle"},
+  {"w":"miss","ipa":"/mɪs/","m":"nhớ; bỏ lỡ","c":"basic"},
+  {"w":"missing","ipa":"/ˈmɪsɪŋ/","m":"bị mất tích","c":"basic"},
+  {"w":"mission","ipa":"/ˈmɪʃn/","m":"nhiệm vụ","c":"advanced"},
+  {"w":"mistake","ipa":"/mɪˈsteɪk/","m":"lỗi lầm","c":"basic"},
+  {"w":"mix","ipa":"/mɪks/","m":"trộn","c":"basic"},
+  {"w":"mobile","ipa":"/ˈməʊbaɪl/","m":"di động","c":"tech"},
+  {"w":"model","ipa":"/ˈmɒdl/","m":"mô hình, người mẫu","c":"basic"},
+  {"w":"modern","ipa":"/ˈmɒdn/","m":"hiện đại","c":"basic"},
+  {"w":"moment","ipa":"/ˈməʊmənt/","m":"khoảnh khắc","c":"basic"},
+  {"w":"monday","ipa":"/ˈmʌndeɪ/","m":"thứ hai","c":"basic"},
+  {"w":"money","ipa":"/ˈmʌni/","m":"tiền","c":"business"},
+  {"w":"monitor","ipa":"/ˈmɒnɪtə/","m":"giám sát; màn hình","c":"tech"},
+  {"w":"month","ipa":"/mʌnθ/","m":"tháng","c":"basic"},
+  {"w":"monthly","ipa":"/ˈmʌnθli/","m":"hàng tháng","c":"basic"},
+  {"w":"mood","ipa":"/muːd/","m":"tâm trạng","c":"lifestyle"},
+  {"w":"moon","ipa":"/muːn/","m":"mặt trăng","c":"lifestyle"},
+  {"w":"moral","ipa":"/ˈmɒrəl/","m":"đạo đức","c":"advanced"},
+  {"w":"more","ipa":"/mɔː/","m":"nhiều hơn","c":"basic"},
+  {"w":"morning","ipa":"/ˈmɔːnɪŋ/","m":"buổi sáng","c":"basic"},
+  {"w":"most","ipa":"/məʊst/","m":"nhiều nhất","c":"basic"},
+  {"w":"mostly","ipa":"/ˈməʊstli/","m":"chủ yếu","c":"basic"},
+  {"w":"mother","ipa":"/ˈmʌðə/","m":"mẹ","c":"lifestyle"},
+  {"w":"motion","ipa":"/ˈməʊʃn/","m":"chuyển động","c":"advanced"},
+  {"w":"motivate","ipa":"/ˈməʊtɪveɪt/","m":"thúc đẩy","c":"advanced"},
+  {"w":"motor","ipa":"/ˈməʊtə/","m":"động cơ","c":"tech"},
+  {"w":"mountain","ipa":"/ˈmaʊntən/","m":"ngọn núi","c":"lifestyle"},
+  {"w":"mouse","ipa":"/maʊs/","m":"con chuột","c":"tech"},
+  {"w":"mouth","ipa":"/maʊθ/","m":"cái miệng","c":"lifestyle"},
+  {"w":"move","ipa":"/muːv/","m":"di chuyển","c":"basic"},
+  {"w":"movement","ipa":"/ˈmuːvmənt/","m":"sự chuyển động","c":"basic"},
+  {"w":"movie","ipa":"/ˈmuːvi/","m":"bộ phim","c":"lifestyle"},
+  {"w":"much","ipa":"/mʌtʃ/","m":"nhiều","c":"basic"},
+  {"w":"multiple","ipa":"/ˈmʌltɪpl/","m":"nhiều","c":"advanced"},
+  {"w":"murder","ipa":"/ˈmɜːdə/","m":"vụ giết người","c":"advanced"},
+  {"w":"muscle","ipa":"/ˈmʌsl/","m":"cơ bắp","c":"lifestyle"},
+  {"w":"museum","ipa":"/mjuˈziːəm/","m":"bảo tàng","c":"lifestyle"},
+  {"w":"music","ipa":"/ˈmjuːzɪk/","m":"âm nhạc","c":"lifestyle"},
+  {"w":"musical","ipa":"/ˈmjuːzɪkl/","m":"thuộc âm nhạc","c":"lifestyle"},
+  {"w":"musician","ipa":"/mjuˈzɪʃn/","m":"nhạc sĩ","c":"lifestyle"},
+  {"w":"must","ipa":"/mʌst/","m":"phải","c":"basic"},
+  {"w":"my","ipa":"/maɪ/","m":"của tôi","c":"basic"},
+  {"w":"myself","ipa":"/maɪˈself/","m":"chính tôi","c":"basic"},
+  {"w":"mystery","ipa":"/ˈmɪstri/","m":"bí ẩn","c":"lifestyle"},
+  {"w":"nail","ipa":"/neɪl/","m":"móng tay, đinh","c":"lifestyle"},
+  {"w":"name","ipa":"/neɪm/","m":"tên","c":"basic"},
+  {"w":"narrow","ipa":"/ˈnærəʊ/","m":"hẹp","c":"basic"},
+  {"w":"nation","ipa":"/ˈneɪʃn/","m":"quốc gia","c":"advanced"},
+  {"w":"national","ipa":"/ˈnæʃnəl/","m":"thuộc quốc gia","c":"advanced"},
+  {"w":"native","ipa":"/ˈneɪtɪv/","m":"bản địa","c":"advanced"},
+  {"w":"natural","ipa":"/ˈnætʃrəl/","m":"tự nhiên","c":"lifestyle"},
+  {"w":"nature","ipa":"/ˈneɪtʃə/","m":"thiên nhiên","c":"lifestyle"},
+  {"w":"navy","ipa":"/ˈneɪvi/","m":"hải quân; xanh navy","c":"advanced"},
+  {"w":"near","ipa":"/nɪə/","m":"gần","c":"basic"},
+  {"w":"nearby","ipa":"/ˌnɪəˈbaɪ/","m":"gần đó","c":"basic"},
+  {"w":"nearly","ipa":"/ˈnɪəli/","m":"gần như","c":"basic"},
+  {"w":"neat","ipa":"/niːt/","m":"gọn gàng","c":"lifestyle"},
+  {"w":"necessary","ipa":"/ˈnesəsəri/","m":"cần thiết","c":"basic"},
+  {"w":"neck","ipa":"/nek/","m":"cái cổ","c":"lifestyle"},
+  {"w":"need","ipa":"/niːd/","m":"cần","c":"basic"},
+  {"w":"needle","ipa":"/ˈniːdl/","m":"cây kim","c":"lifestyle"},
+  {"w":"negative","ipa":"/ˈneɡətɪv/","m":"tiêu cực","c":"basic"},
+  {"w":"neighbor","ipa":"/ˈneɪbə/","m":"hàng xóm","c":"lifestyle"},
+  {"w":"neighborhood","ipa":"/ˈneɪbəhʊd/","m":"khu phố","c":"lifestyle"},
+  {"w":"neither","ipa":"/ˈnaɪðə/","m":"không cái nào","c":"basic"},
+  {"w":"nephew","ipa":"/ˈnefjuː/","m":"cháu trai","c":"lifestyle"},
+  {"w":"nerve","ipa":"/nɜːv/","m":"dây thần kinh","c":"lifestyle"},
+  {"w":"nervous","ipa":"/ˈnɜːvəs/","m":"lo lắng","c":"lifestyle"},
+  {"w":"nest","ipa":"/nest/","m":"tổ chim","c":"lifestyle"},
+  {"w":"net","ipa":"/net/","m":"lưới","c":"tech"},
+  {"w":"network","ipa":"/ˈnetwɜːk/","m":"mạng lưới","c":"tech"},
+  {"w":"never","ipa":"/ˈnevə/","m":"không bao giờ","c":"basic"},
+  {"w":"nevertheless","ipa":"/ˌnevəðəˈles/","m":"tuy nhiên","c":"advanced"},
+  {"w":"new","ipa":"/njuː/","m":"mới","c":"basic"},
+  {"w":"news","ipa":"/njuːz/","m":"tin tức","c":"basic"},
+  {"w":"newspaper","ipa":"/ˈnjuːzpeɪpə/","m":"tờ báo","c":"lifestyle"},
+  {"w":"next","ipa":"/nekst/","m":"tiếp theo","c":"basic"},
+  {"w":"nice","ipa":"/naɪs/","m":"tốt, dễ chịu","c":"basic"},
+  {"w":"niece","ipa":"/niːs/","m":"cháu gái","c":"lifestyle"},
+  {"w":"night","ipa":"/naɪt/","m":"đêm","c":"basic"},
+  {"w":"nine","ipa":"/naɪn/","m":"số chín","c":"basic"},
+  {"w":"nineteen","ipa":"/ˌnaɪnˈtiːn/","m":"mười chín","c":"basic"},
+  {"w":"ninety","ipa":"/ˈnaɪnti/","m":"chín mươi","c":"basic"},
+  {"w":"no","ipa":"/nəʊ/","m":"không","c":"basic"},
+  {"w":"nobody","ipa":"/ˈnəʊbədi/","m":"không ai","c":"basic"},
+  {"w":"nod","ipa":"/nɒd/","m":"gật đầu","c":"basic"},
+  {"w":"noise","ipa":"/nɔɪz/","m":"tiếng ồn","c":"lifestyle"},
+  {"w":"noisy","ipa":"/ˈnɔɪzi/","m":"ồn ào","c":"lifestyle"},
+  {"w":"none","ipa":"/nʌn/","m":"không ai, không cái nào","c":"basic"},
+  {"w":"nonsense","ipa":"/ˈnɒnsns/","m":"điều vô lý","c":"basic"},
+  {"w":"noon","ipa":"/nuːn/","m":"buổi trưa","c":"basic"},
+  {"w":"nor","ipa":"/nɔː/","m":"cũng không","c":"basic"},
+  {"w":"normal","ipa":"/ˈnɔːml/","m":"bình thường","c":"basic"},
+  {"w":"normally","ipa":"/ˈnɔːməli/","m":"thông thường","c":"basic"},
+  {"w":"north","ipa":"/nɔːθ/","m":"phía bắc","c":"lifestyle"},
+  {"w":"northern","ipa":"/ˈnɔːðən/","m":"thuộc phía bắc","c":"lifestyle"},
+  {"w":"nose","ipa":"/nəʊz/","m":"cái mũi","c":"lifestyle"},
+  {"w":"not","ipa":"/nɒt/","m":"không","c":"basic"},
+  {"w":"note","ipa":"/nəʊt/","m":"ghi chú","c":"basic"},
+  {"w":"notebook","ipa":"/ˈnəʊtbʊk/","m":"quyển vở","c":"lifestyle"},
+  {"w":"nothing","ipa":"/ˈnʌθɪŋ/","m":"không gì cả","c":"basic"},
+  {"w":"notice","ipa":"/ˈnəʊtɪs/","m":"nhận thấy","c":"basic"},
+  {"w":"novel","ipa":"/ˈnɒvl/","m":"tiểu thuyết","c":"lifestyle"},
+  {"w":"november","ipa":"/nəʊˈvembə/","m":"tháng mười một","c":"basic"},
+  {"w":"now","ipa":"/naʊ/","m":"bây giờ","c":"basic"},
+  {"w":"nowhere","ipa":"/ˈnəʊweə/","m":"không nơi nào","c":"basic"},
+  {"w":"nuclear","ipa":"/ˈnjuːkliə/","m":"hạt nhân","c":"tech"},
+  {"w":"number","ipa":"/ˈnʌmbə/","m":"số","c":"basic"},
+  {"w":"nurse","ipa":"/nɜːs/","m":"y tá","c":"lifestyle"},
+  {"w":"nut","ipa":"/nʌt/","m":"hạt, quả hạch","c":"lifestyle"},
+  {"w":"obey","ipa":"/əˈbeɪ/","m":"tuân theo","c":"advanced"},
+  {"w":"object","ipa":"/ˈɒbdʒɪkt/","m":"vật thể","c":"basic"},
+  {"w":"objective","ipa":"/əbˈdʒektɪv/","m":"mục tiêu","c":"advanced"},
+  {"w":"observe","ipa":"/əbˈzɜːv/","m":"quan sát","c":"advanced"},
+  {"w":"obtain","ipa":"/əbˈteɪn/","m":"đạt được","c":"advanced"},
+  {"w":"obvious","ipa":"/ˈɒbviəs/","m":"hiển nhiên","c":"advanced"},
+  {"w":"obviously","ipa":"/ˈɒbviəsli/","m":"rõ ràng là","c":"advanced"},
+  {"w":"occasion","ipa":"/əˈkeɪʒn/","m":"dịp","c":"basic"},
+  {"w":"occasionally","ipa":"/əˈkeɪʒnəli/","m":"thỉnh thoảng","c":"basic"},
+  {"w":"occupation","ipa":"/ˌɒkjuˈpeɪʃn/","m":"nghề nghiệp","c":"business"},
+  {"w":"occupy","ipa":"/ˈɒkjupaɪ/","m":"chiếm giữ","c":"advanced"},
+  {"w":"occur","ipa":"/əˈkɜː/","m":"xảy ra","c":"advanced"},
+  {"w":"ocean","ipa":"/ˈəʊʃn/","m":"đại dương","c":"lifestyle"},
+  {"w":"october","ipa":"/ɒkˈtəʊbə/","m":"tháng mười","c":"basic"},
+  {"w":"odd","ipa":"/ɒd/","m":"kỳ lạ; lẻ","c":"basic"},
+  {"w":"of","ipa":"/ɒv/","m":"của","c":"basic"},
+  {"w":"off","ipa":"/ɒf/","m":"tắt; rời khỏi","c":"basic"},
+  {"w":"offend","ipa":"/əˈfend/","m":"xúc phạm","c":"advanced"},
+  {"w":"offer","ipa":"/ˈɒfə/","m":"đề nghị","c":"business"},
+  {"w":"office","ipa":"/ˈɒfɪs/","m":"văn phòng","c":"business"},
+  {"w":"officer","ipa":"/ˈɒfɪsə/","m":"sĩ quan, viên chức","c":"business"},
+  {"w":"official","ipa":"/əˈfɪʃl/","m":"chính thức","c":"advanced"},
+  {"w":"often","ipa":"/ˈɒfn/","m":"thường xuyên","c":"basic"},
+  {"w":"oil","ipa":"/ɔɪl/","m":"dầu","c":"lifestyle"},
+  {"w":"okay","ipa":"/ˌəʊˈkeɪ/","m":"được, ổn","c":"basic"},
+  {"w":"old","ipa":"/əʊld/","m":"già, cũ","c":"basic"},
+  {"w":"olive","ipa":"/ˈɒlɪv/","m":"ô liu","c":"lifestyle"},
+  {"w":"on","ipa":"/ɒn/","m":"trên","c":"basic"},
+  {"w":"once","ipa":"/wʌns/","m":"một lần","c":"basic"},
+  {"w":"one","ipa":"/wʌn/","m":"số một","c":"basic"},
+  {"w":"onion","ipa":"/ˈʌnjən/","m":"củ hành","c":"lifestyle"},
+  {"w":"online","ipa":"/ˌɒnˈlaɪn/","m":"trực tuyến","c":"tech"},
+  {"w":"only","ipa":"/ˈəʊnli/","m":"chỉ","c":"basic"},
+  {"w":"onto","ipa":"/ˈɒntuː/","m":"lên trên","c":"basic"},
+  {"w":"open","ipa":"/ˈəʊpən/","m":"mở","c":"basic"},
+  {"w":"opening","ipa":"/ˈəʊpnɪŋ/","m":"sự mở đầu","c":"basic"},
+  {"w":"operate","ipa":"/ˈɒpəreɪt/","m":"vận hành","c":"business"},
+  {"w":"operation","ipa":"/ˌɒpəˈreɪʃn/","m":"hoạt động, ca phẫu thuật","c":"business"},
+  {"w":"opinion","ipa":"/əˈpɪnjən/","m":"ý kiến","c":"basic"},
+  {"w":"opportunity","ipa":"/ˌɒpəˈtjuːnəti/","m":"cơ hội","c":"business"},
+  {"w":"oppose","ipa":"/əˈpəʊz/","m":"phản đối","c":"advanced"},
+  {"w":"opposite","ipa":"/ˈɒpəzɪt/","m":"đối diện, ngược lại","c":"basic"},
+  {"w":"option","ipa":"/ˈɒpʃn/","m":"lựa chọn","c":"basic"},
+  {"w":"or","ipa":"/ɔː/","m":"hoặc","c":"basic"},
+  {"w":"orange","ipa":"/ˈɒrɪndʒ/","m":"quả cam; màu cam","c":"lifestyle"},
+  {"w":"order","ipa":"/ˈɔːdə/","m":"thứ tự; đặt hàng","c":"basic"},
+  {"w":"ordinary","ipa":"/ˈɔːdnri/","m":"bình thường","c":"basic"},
+  {"w":"organ","ipa":"/ˈɔːɡən/","m":"cơ quan, đàn organ","c":"lifestyle"},
+  {"w":"organize","ipa":"/ˈɔːɡənaɪz/","m":"tổ chức","c":"business"},
+  {"w":"organization","ipa":"/ˌɔːɡənaɪˈzeɪʃn/","m":"tổ chức","c":"business"},
+  {"w":"origin","ipa":"/ˈɒrɪdʒɪn/","m":"nguồn gốc","c":"advanced"},
+  {"w":"original","ipa":"/əˈrɪdʒənl/","m":"nguyên bản","c":"advanced"},
+  {"w":"other","ipa":"/ˈʌðə/","m":"khác","c":"basic"},
+  {"w":"otherwise","ipa":"/ˈʌðəwaɪz/","m":"nếu không thì","c":"basic"},
+  {"w":"ought","ipa":"/ɔːt/","m":"nên","c":"basic"},
+  {"w":"our","ipa":"/ˈaʊə/","m":"của chúng tôi","c":"basic"},
+  {"w":"ours","ipa":"/ˈaʊəz/","m":"của chúng ta","c":"basic"},
+  {"w":"ourselves","ipa":"/aʊəˈselvz/","m":"chính chúng ta","c":"basic"},
+  {"w":"out","ipa":"/aʊt/","m":"ngoài","c":"basic"},
+  {"w":"outcome","ipa":"/ˈaʊtkʌm/","m":"kết quả","c":"advanced"},
+  {"w":"outdoor","ipa":"/ˈaʊtdɔː/","m":"ngoài trời","c":"lifestyle"},
+  {"w":"outer","ipa":"/ˈaʊtə/","m":"bên ngoài","c":"advanced"},
+  {"w":"outline","ipa":"/ˈaʊtlaɪn/","m":"dàn ý","c":"advanced"},
+  {"w":"output","ipa":"/ˈaʊtpʊt/","m":"đầu ra, sản lượng","c":"tech"},
+  {"w":"outside","ipa":"/ˌaʊtˈsaɪd/","m":"bên ngoài","c":"basic"},
+  {"w":"oven","ipa":"/ˈʌvn/","m":"lò nướng","c":"lifestyle"},
+  {"w":"over","ipa":"/ˈəʊvə/","m":"trên; kết thúc","c":"basic"},
+  {"w":"overall","ipa":"/ˌəʊvərˈɔːl/","m":"nhìn chung","c":"advanced"},
+  {"w":"overcome","ipa":"/ˌəʊvəˈkʌm/","m":"vượt qua","c":"advanced"},
+  {"w":"owe","ipa":"/əʊ/","m":"nợ","c":"business"},
+  {"w":"own","ipa":"/əʊn/","m":"sở hữu; riêng","c":"basic"},
+  {"w":"owner","ipa":"/ˈəʊnə/","m":"chủ sở hữu","c":"business"},
+  {"w":"oxygen","ipa":"/ˈɒksɪdʒən/","m":"khí oxy","c":"tech"},
+  {"w":"pace","ipa":"/peɪs/","m":"tốc độ","c":"basic"},
+  {"w":"pack","ipa":"/pæk/","m":"đóng gói","c":"lifestyle"},
+  {"w":"package","ipa":"/ˈpækɪdʒ/","m":"gói hàng","c":"business"},
+  {"w":"page","ipa":"/peɪdʒ/","m":"trang","c":"basic"},
+  {"w":"pain","ipa":"/peɪn/","m":"cơn đau","c":"lifestyle"},
+  {"w":"painful","ipa":"/ˈpeɪnfl/","m":"đau đớn","c":"lifestyle"},
+  {"w":"paint","ipa":"/peɪnt/","m":"sơn; vẽ","c":"lifestyle"},
+  {"w":"painter","ipa":"/ˈpeɪntə/","m":"họa sĩ","c":"lifestyle"},
+  {"w":"painting","ipa":"/ˈpeɪntɪŋ/","m":"bức tranh","c":"lifestyle"},
+  {"w":"pair","ipa":"/peə/","m":"cặp, đôi","c":"basic"},
+  {"w":"palace","ipa":"/ˈpæləs/","m":"cung điện","c":"lifestyle"},
+  {"w":"pale","ipa":"/peɪl/","m":"nhợt nhạt","c":"lifestyle"},
+  {"w":"pan","ipa":"/pæn/","m":"cái chảo","c":"lifestyle"},
+  {"w":"panel","ipa":"/ˈpænl/","m":"bảng điều khiển; ban hội thẩm","c":"advanced"},
+  {"w":"pants","ipa":"/pænts/","m":"quần dài","c":"lifestyle"},
+  {"w":"paper","ipa":"/ˈpeɪpə/","m":"giấy","c":"basic"},
+  {"w":"parent","ipa":"/ˈpeərənt/","m":"cha mẹ","c":"lifestyle"},
+  {"w":"park","ipa":"/pɑːk/","m":"công viên; đỗ xe","c":"lifestyle"},
+  {"w":"parking","ipa":"/ˈpɑːkɪŋ/","m":"bãi đỗ xe","c":"lifestyle"},
+  {"w":"parliament","ipa":"/ˈpɑːləmənt/","m":"quốc hội","c":"advanced"},
+  {"w":"part","ipa":"/pɑːt/","m":"phần","c":"basic"},
+  {"w":"participate","ipa":"/pɑːˈtɪsɪpeɪt/","m":"tham gia","c":"advanced"},
+  {"w":"particular","ipa":"/pəˈtɪkjələ/","m":"cụ thể, đặc biệt","c":"advanced"},
+  {"w":"particularly","ipa":"/pəˈtɪkjələli/","m":"đặc biệt là","c":"advanced"},
+  {"w":"partner","ipa":"/ˈpɑːtnə/","m":"đối tác","c":"business"},
+  {"w":"party","ipa":"/ˈpɑːti/","m":"bữa tiệc; đảng","c":"lifestyle"},
+  {"w":"pass","ipa":"/pɑːs/","m":"đi qua; đỗ","c":"basic"},
+  {"w":"passage","ipa":"/ˈpæsɪdʒ/","m":"đoạn văn; lối đi","c":"advanced"},
+  {"w":"passenger","ipa":"/ˈpæsɪndʒə/","m":"hành khách","c":"lifestyle"},
+  {"w":"passion","ipa":"/ˈpæʃn/","m":"đam mê","c":"lifestyle"},
+  {"w":"passport","ipa":"/ˈpɑːspɔːt/","m":"hộ chiếu","c":"lifestyle"},
+  {"w":"past","ipa":"/pɑːst/","m":"quá khứ","c":"basic"},
+  {"w":"pasta","ipa":"/ˈpæstə/","m":"mì ống","c":"lifestyle"},
+  {"w":"path","ipa":"/pɑːθ/","m":"con đường mòn","c":"lifestyle"},
+  {"w":"patient","ipa":"/ˈpeɪʃnt/","m":"bệnh nhân; kiên nhẫn","c":"lifestyle"},
+  {"w":"pattern","ipa":"/ˈpætn/","m":"mẫu, hoa văn","c":"advanced"},
+  {"w":"pause","ipa":"/pɔːz/","m":"tạm dừng","c":"basic"},
+  {"w":"pay","ipa":"/peɪ/","m":"trả tiền","c":"business"},
+  {"w":"payment","ipa":"/ˈpeɪmənt/","m":"sự thanh toán","c":"business"},
+  {"w":"peace","ipa":"/piːs/","m":"hòa bình","c":"lifestyle"},
+  {"w":"peaceful","ipa":"/ˈpiːsfl/","m":"yên bình","c":"lifestyle"},
+  {"w":"peak","ipa":"/piːk/","m":"đỉnh","c":"advanced"},
+  {"w":"pen","ipa":"/pen/","m":"cây bút","c":"lifestyle"},
+  {"w":"pencil","ipa":"/ˈpensl/","m":"bút chì","c":"lifestyle"},
+  {"w":"penny","ipa":"/ˈpeni/","m":"đồng xu nhỏ","c":"business"},
+  {"w":"people","ipa":"/ˈpiːpl/","m":"mọi người","c":"basic"},
+  {"w":"pepper","ipa":"/ˈpepə/","m":"hạt tiêu","c":"lifestyle"},
+  {"w":"per","ipa":"/pɜː/","m":"mỗi","c":"basic"},
+  {"w":"percent","ipa":"/pəˈsent/","m":"phần trăm","c":"business"},
+  {"w":"percentage","ipa":"/pəˈsentɪdʒ/","m":"tỷ lệ phần trăm","c":"business"},
+  {"w":"perfect","ipa":"/ˈpɜːfɪkt/","m":"hoàn hảo","c":"basic"},
+  {"w":"perform","ipa":"/pəˈfɔːm/","m":"thực hiện, biểu diễn","c":"business"},
+  {"w":"performance","ipa":"/pəˈfɔːməns/","m":"buổi biểu diễn; hiệu suất","c":"business"},
+  {"w":"perhaps","ipa":"/pəˈhæps/","m":"có lẽ","c":"basic"},
+  {"w":"period","ipa":"/ˈpɪəriəd/","m":"giai đoạn","c":"advanced"},
+  {"w":"permanent","ipa":"/ˈpɜːmənənt/","m":"vĩnh viễn","c":"advanced"},
+  {"w":"permission","ipa":"/pəˈmɪʃn/","m":"sự cho phép","c":"basic"},
+  {"w":"permit","ipa":"/pəˈmɪt/","m":"cho phép","c":"advanced"},
+  {"w":"person","ipa":"/ˈpɜːsn/","m":"người","c":"basic"},
+  {"w":"personal","ipa":"/ˈpɜːsənl/","m":"cá nhân","c":"basic"},
+  {"w":"personality","ipa":"/ˌpɜːsəˈnæləti/","m":"tính cách","c":"lifestyle"},
+  {"w":"persuade","ipa":"/pəˈsweɪd/","m":"thuyết phục","c":"advanced"},
+  {"w":"pet","ipa":"/pet/","m":"thú cưng","c":"lifestyle"},
+  {"w":"phase","ipa":"/feɪz/","m":"giai đoạn","c":"advanced"},
+  {"w":"philosophy","ipa":"/fəˈlɒsəfi/","m":"triết học","c":"advanced"},
+  {"w":"phone","ipa":"/fəʊn/","m":"điện thoại","c":"tech"},
+  {"w":"photo","ipa":"/ˈfəʊtəʊ/","m":"bức ảnh","c":"lifestyle"},
+  {"w":"photograph","ipa":"/ˈfəʊtəɡrɑːf/","m":"bức ảnh","c":"lifestyle"},
+  {"w":"photographer","ipa":"/fəˈtɒɡrəfə/","m":"nhiếp ảnh gia","c":"lifestyle"},
+  {"w":"phrase","ipa":"/freɪz/","m":"cụm từ","c":"advanced"},
+  {"w":"physical","ipa":"/ˈfɪzɪkl/","m":"thuộc thể chất","c":"advanced"},
+  {"w":"physics","ipa":"/ˈfɪzɪks/","m":"vật lý","c":"advanced"},
+  {"w":"piano","ipa":"/piˈænəʊ/","m":"đàn piano","c":"lifestyle"},
+  {"w":"pick","ipa":"/pɪk/","m":"chọn, hái","c":"basic"},
+  {"w":"picture","ipa":"/ˈpɪktʃə/","m":"bức tranh, ảnh","c":"basic"},
+  {"w":"piece","ipa":"/piːs/","m":"mảnh, miếng","c":"basic"},
+  {"w":"pig","ipa":"/pɪɡ/","m":"con heo","c":"lifestyle"},
+  {"w":"pile","ipa":"/paɪl/","m":"đống","c":"basic"},
+  {"w":"pill","ipa":"/pɪl/","m":"viên thuốc","c":"lifestyle"},
+  {"w":"pilot","ipa":"/ˈpaɪlət/","m":"phi công","c":"business"},
+  {"w":"pin","ipa":"/pɪn/","m":"ghim","c":"lifestyle"},
+  {"w":"pink","ipa":"/pɪŋk/","m":"màu hồng","c":"lifestyle"},
+  {"w":"pipe","ipa":"/paɪp/","m":"ống dẫn","c":"tech"},
+  {"w":"pitch","ipa":"/pɪtʃ/","m":"sân bóng; cao độ","c":"lifestyle"},
+  {"w":"pity","ipa":"/ˈpɪti/","m":"lòng thương hại","c":"lifestyle"},
+  {"w":"pizza","ipa":"/ˈpiːtsə/","m":"bánh pizza","c":"lifestyle"},
+  {"w":"place","ipa":"/pleɪs/","m":"nơi chốn","c":"basic"},
+  {"w":"plain","ipa":"/pleɪn/","m":"đơn giản, trơn","c":"basic"},
+  {"w":"plan","ipa":"/plæn/","m":"kế hoạch","c":"business"},
+  {"w":"plane","ipa":"/pleɪn/","m":"máy bay","c":"lifestyle"},
+  {"w":"planet","ipa":"/ˈplænɪt/","m":"hành tinh","c":"tech"},
+  {"w":"planning","ipa":"/ˈplænɪŋ/","m":"việc lập kế hoạch","c":"business"},
+  {"w":"plant","ipa":"/plɑːnt/","m":"cây trồng; nhà máy","c":"lifestyle"},
+  {"w":"plastic","ipa":"/ˈplæstɪk/","m":"nhựa","c":"tech"},
+  {"w":"plate","ipa":"/pleɪt/","m":"cái đĩa","c":"lifestyle"},
+  {"w":"platform","ipa":"/ˈplætfɔːm/","m":"nền tảng","c":"tech"},
+  {"w":"play","ipa":"/pleɪ/","m":"chơi; vở kịch","c":"lifestyle"},
+  {"w":"player","ipa":"/ˈpleɪə/","m":"người chơi","c":"lifestyle"},
+  {"w":"pleasant","ipa":"/ˈpleznt/","m":"dễ chịu","c":"basic"},
+  {"w":"please","ipa":"/pliːz/","m":"làm ơn","c":"basic"},
+  {"w":"pleased","ipa":"/pliːzd/","m":"hài lòng","c":"basic"},
+  {"w":"pleasure","ipa":"/ˈpleʒə/","m":"niềm vui","c":"lifestyle"},
+  {"w":"plenty","ipa":"/ˈplenti/","m":"nhiều","c":"basic"},
+  {"w":"plot","ipa":"/plɒt/","m":"cốt truyện","c":"advanced"},
+  {"w":"plus","ipa":"/plʌs/","m":"cộng thêm","c":"basic"},
+  {"w":"pocket","ipa":"/ˈpɒkɪt/","m":"cái túi","c":"lifestyle"},
+  {"w":"poem","ipa":"/ˈpəʊɪm/","m":"bài thơ","c":"lifestyle"},
+  {"w":"poet","ipa":"/ˈpəʊɪt/","m":"nhà thơ","c":"lifestyle"},
+  {"w":"poetry","ipa":"/ˈpəʊɪtri/","m":"thơ ca","c":"lifestyle"},
+  {"w":"point","ipa":"/pɔɪnt/","m":"điểm; chỉ","c":"basic"},
+  {"w":"poison","ipa":"/ˈpɔɪzn/","m":"chất độc","c":"lifestyle"},
+  {"w":"police","ipa":"/pəˈliːs/","m":"cảnh sát","c":"lifestyle"},
+  {"w":"policy","ipa":"/ˈpɒləsi/","m":"chính sách","c":"business"},
+  {"w":"polite","ipa":"/pəˈlaɪt/","m":"lịch sự","c":"basic"},
+  {"w":"political","ipa":"/pəˈlɪtɪkl/","m":"thuộc chính trị","c":"advanced"},
+  {"w":"politician","ipa":"/ˌpɒləˈtɪʃn/","m":"chính trị gia","c":"advanced"},
+  {"w":"politics","ipa":"/ˈpɒlətɪks/","m":"chính trị","c":"advanced"},
+  {"w":"pollution","ipa":"/pəˈluːʃn/","m":"ô nhiễm","c":"lifestyle"},
+  {"w":"pond","ipa":"/pɒnd/","m":"ao","c":"lifestyle"},
+  {"w":"pool","ipa":"/puːl/","m":"hồ bơi","c":"lifestyle"},
+  {"w":"poor","ipa":"/pɔː/","m":"nghèo","c":"basic"},
+  {"w":"pop","ipa":"/pɒp/","m":"nhạc pop; nổ","c":"lifestyle"},
+  {"w":"popular","ipa":"/ˈpɒpjələ/","m":"phổ biến","c":"basic"},
+  {"w":"population","ipa":"/ˌpɒpjuˈleɪʃn/","m":"dân số","c":"advanced"},
+  {"w":"port","ipa":"/pɔːt/","m":"cảng","c":"business"},
+  {"w":"pork","ipa":"/pɔːk/","m":"thịt heo","c":"lifestyle"},
+  {"w":"position","ipa":"/pəˈzɪʃn/","m":"vị trí","c":"basic"},
+  {"w":"positive","ipa":"/ˈpɒzətɪv/","m":"tích cực","c":"basic"},
+  {"w":"possibility","ipa":"/ˌpɒsəˈbɪləti/","m":"khả năng","c":"advanced"},
+  {"w":"possible","ipa":"/ˈpɒsəbl/","m":"có thể","c":"basic"},
+  {"w":"possibly","ipa":"/ˈpɒsəbli/","m":"có lẽ","c":"basic"},
+  {"w":"post","ipa":"/pəʊst/","m":"bưu điện; đăng bài","c":"tech"},
+  {"w":"pot","ipa":"/pɒt/","m":"cái nồi, chậu","c":"lifestyle"},
+  {"w":"potato","ipa":"/pəˈteɪtəʊ/","m":"khoai tây","c":"lifestyle"},
+  {"w":"potential","ipa":"/pəˈtenʃl/","m":"tiềm năng","c":"advanced"},
+  {"w":"pound","ipa":"/paʊnd/","m":"đồng bảng; cân Anh","c":"business"},
+  {"w":"pour","ipa":"/pɔː/","m":"rót","c":"lifestyle"},
+  {"w":"poverty","ipa":"/ˈpɒvəti/","m":"sự nghèo đói","c":"advanced"},
+  {"w":"powder","ipa":"/ˈpaʊdə/","m":"bột","c":"lifestyle"},
+  {"w":"power","ipa":"/ˈpaʊə/","m":"sức mạnh, quyền lực","c":"advanced"},
+  {"w":"powerful","ipa":"/ˈpaʊəfl/","m":"mạnh mẽ","c":"advanced"},
+  {"w":"practical","ipa":"/ˈpræktɪkl/","m":"thực tế","c":"advanced"},
+  {"w":"practice","ipa":"/ˈpræktɪs/","m":"luyện tập","c":"basic"},
+  {"w":"praise","ipa":"/preɪz/","m":"khen ngợi","c":"basic"},
+  {"w":"pray","ipa":"/preɪ/","m":"cầu nguyện","c":"lifestyle"},
+  {"w":"precious","ipa":"/ˈpreʃəs/","m":"quý giá","c":"lifestyle"},
+  {"w":"precise","ipa":"/prɪˈsaɪs/","m":"chính xác","c":"advanced"},
+  {"w":"predict","ipa":"/prɪˈdɪkt/","m":"dự đoán","c":"advanced"},
+  {"w":"prefer","ipa":"/prɪˈfɜː/","m":"thích hơn","c":"basic"},
+  {"w":"pregnant","ipa":"/ˈpreɡnənt/","m":"có thai","c":"lifestyle"},
+  {"w":"preparation","ipa":"/ˌprepəˈreɪʃn/","m":"sự chuẩn bị","c":"basic"},
+  {"w":"prepare","ipa":"/prɪˈpeə/","m":"chuẩn bị","c":"basic"},
+  {"w":"presence","ipa":"/ˈprezns/","m":"sự có mặt","c":"advanced"},
+  {"w":"present","ipa":"/ˈpreznt/","m":"món quà; hiện tại","c":"basic"},
+  {"w":"presentation","ipa":"/ˌpreznˈteɪʃn/","m":"bài thuyết trình","c":"business"},
+  {"w":"president","ipa":"/ˈprezɪdənt/","m":"tổng thống, chủ tịch","c":"advanced"},
+  {"w":"press","ipa":"/pres/","m":"báo chí; ấn","c":"advanced"},
+  {"w":"pressure","ipa":"/ˈpreʃə/","m":"áp lực","c":"advanced"},
+  {"w":"pretend","ipa":"/prɪˈtend/","m":"giả vờ","c":"basic"},
+  {"w":"pretty","ipa":"/ˈprɪti/","m":"xinh; khá","c":"basic"},
+  {"w":"prevent","ipa":"/prɪˈvent/","m":"ngăn chặn","c":"advanced"},
+  {"w":"previous","ipa":"/ˈpriːviəs/","m":"trước đó","c":"advanced"},
+  {"w":"price","ipa":"/praɪs/","m":"giá cả","c":"business"},
+  {"w":"pride","ipa":"/praɪd/","m":"niềm tự hào","c":"lifestyle"},
+  {"w":"primary","ipa":"/ˈpraɪməri/","m":"chính, sơ cấp","c":"advanced"},
+  {"w":"prime","ipa":"/praɪm/","m":"chính, hàng đầu","c":"advanced"},
+  {"w":"prince","ipa":"/prɪns/","m":"hoàng tử","c":"lifestyle"},
+  {"w":"principal","ipa":"/ˈprɪnsəpl/","m":"hiệu trưởng; chính","c":"advanced"},
+  {"w":"principle","ipa":"/ˈprɪnsəpl/","m":"nguyên tắc","c":"advanced"},
+  {"w":"print","ipa":"/prɪnt/","m":"in","c":"tech"},
+  {"w":"printer","ipa":"/ˈprɪntə/","m":"máy in","c":"tech"},
+  {"w":"priority","ipa":"/praɪˈɒrəti/","m":"sự ưu tiên","c":"advanced"},
+  {"w":"prison","ipa":"/ˈprɪzn/","m":"nhà tù","c":"advanced"},
+  {"w":"private","ipa":"/ˈpraɪvət/","m":"riêng tư","c":"basic"},
+  {"w":"prize","ipa":"/praɪz/","m":"giải thưởng","c":"lifestyle"},
+  {"w":"probably","ipa":"/ˈprɒbəbli/","m":"có lẽ","c":"basic"},
+  {"w":"problem","ipa":"/ˈprɒbləm/","m":"vấn đề","c":"basic"},
+  {"w":"procedure","ipa":"/prəˈsiːdʒə/","m":"quy trình","c":"advanced"},
+  {"w":"process","ipa":"/ˈprəʊses/","m":"quá trình","c":"tech"},
+  {"w":"produce","ipa":"/prəˈdjuːs/","m":"sản xuất","c":"business"},
+  {"w":"producer","ipa":"/prəˈdjuːsə/","m":"nhà sản xuất","c":"business"},
+  {"w":"product","ipa":"/ˈprɒdʌkt/","m":"sản phẩm","c":"business"},
+  {"w":"production","ipa":"/prəˈdʌkʃn/","m":"sự sản xuất","c":"business"},
+  {"w":"profession","ipa":"/prəˈfeʃn/","m":"nghề nghiệp","c":"business"},
+  {"w":"professional","ipa":"/prəˈfeʃənl/","m":"chuyên nghiệp","c":"business"},
+  {"w":"professor","ipa":"/prəˈfesə/","m":"giáo sư","c":"advanced"},
+  {"w":"profit","ipa":"/ˈprɒfɪt/","m":"lợi nhuận","c":"business"},
+  {"w":"program","ipa":"/ˈprəʊɡræm/","m":"chương trình","c":"tech"},
+  {"w":"progress","ipa":"/ˈprəʊɡres/","m":"tiến bộ","c":"advanced"},
+  {"w":"project","ipa":"/ˈprɒdʒekt/","m":"dự án","c":"business"},
+  {"w":"promise","ipa":"/ˈprɒmɪs/","m":"lời hứa","c":"basic"},
+  {"w":"promote","ipa":"/prəˈməʊt/","m":"thăng chức, quảng bá","c":"business"},
+  {"w":"promotion","ipa":"/prəˈməʊʃn/","m":"sự thăng chức, khuyến mãi","c":"business"},
+  {"w":"prompt","ipa":"/prɒmpt/","m":"nhanh chóng","c":"advanced"},
+  {"w":"proof","ipa":"/pruːf/","m":"bằng chứng","c":"advanced"},
+  {"w":"proper","ipa":"/ˈprɒpə/","m":"đúng đắn","c":"advanced"},
+  {"w":"properly","ipa":"/ˈprɒpəli/","m":"một cách đúng đắn","c":"basic"},
+  {"w":"property","ipa":"/ˈprɒpəti/","m":"tài sản","c":"business"},
+  {"w":"proposal","ipa":"/prəˈpəʊzl/","m":"bản đề xuất","c":"business"},
+  {"w":"propose","ipa":"/prəˈpəʊz/","m":"đề xuất","c":"business"},
+  {"w":"protect","ipa":"/prəˈtekt/","m":"bảo vệ","c":"basic"},
+  {"w":"protection","ipa":"/prəˈtekʃn/","m":"sự bảo vệ","c":"basic"},
+  {"w":"proud","ipa":"/praʊd/","m":"tự hào","c":"lifestyle"},
+  {"w":"prove","ipa":"/pruːv/","m":"chứng minh","c":"advanced"},
+  {"w":"provide","ipa":"/prəˈvaɪd/","m":"cung cấp","c":"business"},
+  {"w":"public","ipa":"/ˈpʌblɪk/","m":"công cộng","c":"basic"},
+  {"w":"publication","ipa":"/ˌpʌblɪˈkeɪʃn/","m":"ấn phẩm","c":"advanced"},
+  {"w":"publish","ipa":"/ˈpʌblɪʃ/","m":"xuất bản","c":"advanced"},
+  {"w":"pull","ipa":"/pʊl/","m":"kéo","c":"basic"},
+  {"w":"pump","ipa":"/pʌmp/","m":"cái bơm","c":"tech"},
+  {"w":"punish","ipa":"/ˈpʌnɪʃ/","m":"trừng phạt","c":"advanced"},
+  {"w":"pupil","ipa":"/ˈpjuːpl/","m":"học sinh","c":"advanced"},
+  {"w":"purchase","ipa":"/ˈpɜːtʃəs/","m":"mua","c":"business"},
+  {"w":"pure","ipa":"/pjʊə/","m":"nguyên chất","c":"advanced"},
+  {"w":"purple","ipa":"/ˈpɜːpl/","m":"màu tím","c":"lifestyle"},
+  {"w":"purpose","ipa":"/ˈpɜːpəs/","m":"mục đích","c":"basic"},
+  {"w":"pursue","ipa":"/pəˈsjuː/","m":"theo đuổi","c":"advanced"},
+  {"w":"push","ipa":"/pʊʃ/","m":"đẩy","c":"basic"},
+  {"w":"put","ipa":"/pʊt/","m":"đặt","c":"basic"},
+  {"w":"puzzle","ipa":"/ˈpʌzl/","m":"câu đố","c":"lifestyle"},
+  {"w":"qualification","ipa":"/ˌkwɒlɪfɪˈkeɪʃn/","m":"bằng cấp","c":"business"},
+  {"w":"qualify","ipa":"/ˈkwɒlɪfaɪ/","m":"đủ điều kiện","c":"business"},
+  {"w":"quality","ipa":"/ˈkwɒləti/","m":"chất lượng","c":"business"},
+  {"w":"quantity","ipa":"/ˈkwɒntəti/","m":"số lượng","c":"advanced"},
+  {"w":"quarter","ipa":"/ˈkwɔːtə/","m":"một phần tư","c":"basic"},
+  {"w":"queen","ipa":"/kwiːn/","m":"nữ hoàng","c":"lifestyle"},
+  {"w":"question","ipa":"/ˈkwestʃən/","m":"câu hỏi","c":"basic"},
+  {"w":"quick","ipa":"/kwɪk/","m":"nhanh","c":"basic"},
+  {"w":"quickly","ipa":"/ˈkwɪkli/","m":"một cách nhanh chóng","c":"basic"},
+  {"w":"quiet","ipa":"/ˈkwaɪət/","m":"yên tĩnh","c":"basic"},
+  {"w":"quit","ipa":"/kwɪt/","m":"bỏ, thôi","c":"basic"},
+  {"w":"quite","ipa":"/kwaɪt/","m":"khá","c":"basic"},
+  {"w":"quote","ipa":"/kwəʊt/","m":"trích dẫn","c":"advanced"},
+  {"w":"race","ipa":"/reɪs/","m":"cuộc đua; chủng tộc","c":"lifestyle"},
+  {"w":"radio","ipa":"/ˈreɪdiəʊ/","m":"đài phát thanh","c":"lifestyle"},
+  {"w":"rail","ipa":"/reɪl/","m":"đường ray","c":"lifestyle"},
+  {"w":"railway","ipa":"/ˈreɪlweɪ/","m":"đường sắt","c":"lifestyle"},
+  {"w":"rain","ipa":"/reɪn/","m":"mưa","c":"lifestyle"},
+  {"w":"rainy","ipa":"/ˈreɪni/","m":"có mưa","c":"lifestyle"},
+  {"w":"raise","ipa":"/reɪz/","m":"nâng lên; nuôi","c":"basic"},
+  {"w":"range","ipa":"/reɪndʒ/","m":"phạm vi","c":"advanced"},
+  {"w":"rank","ipa":"/ræŋk/","m":"thứ hạng","c":"advanced"},
+  {"w":"rapid","ipa":"/ˈræpɪd/","m":"nhanh chóng","c":"advanced"},
+  {"w":"rapidly","ipa":"/ˈræpɪdli/","m":"một cách nhanh chóng","c":"advanced"},
+  {"w":"rare","ipa":"/reə/","m":"hiếm","c":"basic"},
+  {"w":"rarely","ipa":"/ˈreəli/","m":"hiếm khi","c":"basic"},
+  {"w":"rate","ipa":"/reɪt/","m":"tỷ lệ, tốc độ","c":"business"},
+  {"w":"rather","ipa":"/ˈrɑːðə/","m":"khá; thà","c":"basic"},
+  {"w":"raw","ipa":"/rɔː/","m":"sống, thô","c":"lifestyle"},
+  {"w":"reach","ipa":"/riːtʃ/","m":"với tới, đến","c":"basic"},
+  {"w":"react","ipa":"/riˈækt/","m":"phản ứng","c":"advanced"},
+  {"w":"reaction","ipa":"/riˈækʃn/","m":"sự phản ứng","c":"advanced"},
+  {"w":"read","ipa":"/riːd/","m":"đọc","c":"basic"},
+  {"w":"reader","ipa":"/ˈriːdə/","m":"người đọc","c":"basic"},
+  {"w":"reading","ipa":"/ˈriːdɪŋ/","m":"việc đọc","c":"basic"},
+  {"w":"ready","ipa":"/ˈredi/","m":"sẵn sàng","c":"basic"},
+  {"w":"real","ipa":"/rɪəl/","m":"thật","c":"basic"},
+  {"w":"reality","ipa":"/riˈæləti/","m":"thực tế","c":"advanced"},
+  {"w":"realize","ipa":"/ˈrɪəlaɪz/","m":"nhận ra","c":"basic"},
+  {"w":"really","ipa":"/ˈrɪəli/","m":"thực sự","c":"basic"},
+  {"w":"reason","ipa":"/ˈriːzn/","m":"lý do","c":"basic"},
+  {"w":"reasonable","ipa":"/ˈriːznəbl/","m":"hợp lý","c":"advanced"},
+  {"w":"recall","ipa":"/rɪˈkɔːl/","m":"nhớ lại","c":"advanced"},
+  {"w":"receipt","ipa":"/rɪˈsiːt/","m":"biên lai","c":"business"},
+  {"w":"receive","ipa":"/rɪˈsiːv/","m":"nhận được","c":"basic"},
+  {"w":"recent","ipa":"/ˈriːsnt/","m":"gần đây","c":"basic"},
+  {"w":"recently","ipa":"/ˈriːsntli/","m":"gần đây","c":"basic"},
+  {"w":"reception","ipa":"/rɪˈsepʃn/","m":"lễ tân; buổi chiêu đãi","c":"business"},
+  {"w":"recipe","ipa":"/ˈresəpi/","m":"công thức nấu ăn","c":"lifestyle"},
+  {"w":"recognize","ipa":"/ˈrekəɡnaɪz/","m":"nhận ra","c":"advanced"},
+  {"w":"recommend","ipa":"/ˌrekəˈmend/","m":"đề xuất, giới thiệu","c":"basic"},
+  {"w":"record","ipa":"/ˈrekɔːd/","m":"bản ghi","c":"tech"},
+  {"w":"recover","ipa":"/rɪˈkʌvə/","m":"hồi phục","c":"lifestyle"},
+  {"w":"red","ipa":"/red/","m":"màu đỏ","c":"lifestyle"},
+  {"w":"reduce","ipa":"/rɪˈdjuːs/","m":"giảm","c":"business"},
+  {"w":"reduction","ipa":"/rɪˈdʌkʃn/","m":"sự giảm","c":"business"},
+  {"w":"refer","ipa":"/rɪˈfɜː/","m":"đề cập, tham khảo","c":"advanced"},
+  {"w":"reference","ipa":"/ˈrefrəns/","m":"sự tham khảo","c":"advanced"},
+  {"w":"reflect","ipa":"/rɪˈflekt/","m":"phản chiếu, suy ngẫm","c":"advanced"},
+  {"w":"reform","ipa":"/rɪˈfɔːm/","m":"cải cách","c":"advanced"},
+  {"w":"refrigerator","ipa":"/rɪˈfrɪdʒəreɪtə/","m":"tủ lạnh","c":"lifestyle"},
+  {"w":"refuse","ipa":"/rɪˈfjuːz/","m":"từ chối","c":"basic"},
+  {"w":"region","ipa":"/ˈriːdʒən/","m":"vùng","c":"advanced"},
+  {"w":"register","ipa":"/ˈredʒɪstə/","m":"đăng ký","c":"business"},
+  {"w":"regret","ipa":"/rɪˈɡret/","m":"hối tiếc","c":"lifestyle"},
+  {"w":"regular","ipa":"/ˈreɡjələ/","m":"đều đặn","c":"basic"},
+  {"w":"regularly","ipa":"/ˈreɡjələli/","m":"thường xuyên","c":"basic"},
+  {"w":"regulation","ipa":"/ˌreɡjuˈleɪʃn/","m":"quy định","c":"advanced"},
+  {"w":"reject","ipa":"/rɪˈdʒekt/","m":"từ chối, bác bỏ","c":"advanced"},
+  {"w":"relate","ipa":"/rɪˈleɪt/","m":"liên quan","c":"advanced"},
+  {"w":"related","ipa":"/rɪˈleɪtɪd/","m":"có liên quan","c":"advanced"},
+  {"w":"relation","ipa":"/rɪˈleɪʃn/","m":"mối quan hệ","c":"advanced"},
+  {"w":"relationship","ipa":"/rɪˈleɪʃnʃɪp/","m":"mối quan hệ","c":"lifestyle"},
+  {"w":"relative","ipa":"/ˈrelətɪv/","m":"họ hàng; tương đối","c":"lifestyle"},
+  {"w":"relax","ipa":"/rɪˈlæks/","m":"thư giãn","c":"lifestyle"},
+  {"w":"release","ipa":"/rɪˈliːs/","m":"phát hành","c":"tech"},
+  {"w":"relevant","ipa":"/ˈreləvənt/","m":"liên quan","c":"advanced"},
+  {"w":"reliable","ipa":"/rɪˈlaɪəbl/","m":"đáng tin cậy","c":"advanced"},
+  {"w":"relief","ipa":"/rɪˈliːf/","m":"sự nhẹ nhõm","c":"lifestyle"},
+  {"w":"religion","ipa":"/rɪˈlɪdʒən/","m":"tôn giáo","c":"advanced"},
+  {"w":"religious","ipa":"/rɪˈlɪdʒəs/","m":"thuộc tôn giáo","c":"advanced"},
+  {"w":"rely","ipa":"/rɪˈlaɪ/","m":"dựa vào","c":"advanced"},
+  {"w":"remain","ipa":"/rɪˈmeɪn/","m":"còn lại, giữ nguyên","c":"advanced"},
+  {"w":"remark","ipa":"/rɪˈmɑːk/","m":"nhận xét","c":"advanced"},
+  {"w":"remember","ipa":"/rɪˈmembə/","m":"nhớ","c":"basic"},
+  {"w":"remind","ipa":"/rɪˈmaɪnd/","m":"nhắc nhở","c":"basic"},
+  {"w":"remote","ipa":"/rɪˈməʊt/","m":"xa xôi; từ xa","c":"tech"},
+  {"w":"remove","ipa":"/rɪˈmuːv/","m":"loại bỏ","c":"basic"},
+  {"w":"rent","ipa":"/rent/","m":"thuê; tiền thuê","c":"business"},
+  {"w":"repair","ipa":"/rɪˈpeə/","m":"sửa chữa","c":"basic"},
+  {"w":"repeat","ipa":"/rɪˈpiːt/","m":"lặp lại","c":"basic"},
+  {"w":"replace","ipa":"/rɪˈpleɪs/","m":"thay thế","c":"basic"},
+  {"w":"reply","ipa":"/rɪˈplaɪ/","m":"trả lời","c":"basic"},
+  {"w":"report","ipa":"/rɪˈpɔːt/","m":"báo cáo","c":"business"},
+  {"w":"represent","ipa":"/ˌreprɪˈzent/","m":"đại diện","c":"advanced"},
+  {"w":"reputation","ipa":"/ˌrepjuˈteɪʃn/","m":"danh tiếng","c":"advanced"},
+  {"w":"request","ipa":"/rɪˈkwest/","m":"yêu cầu","c":"business"},
+  {"w":"require","ipa":"/rɪˈkwaɪə/","m":"đòi hỏi","c":"advanced"},
+  {"w":"requirement","ipa":"/rɪˈkwaɪəmənt/","m":"yêu cầu","c":"advanced"},
+  {"w":"rescue","ipa":"/ˈreskjuː/","m":"cứu hộ","c":"lifestyle"},
+  {"w":"research","ipa":"/rɪˈsɜːtʃ/","m":"nghiên cứu","c":"advanced"},
+  {"w":"reserve","ipa":"/rɪˈzɜːv/","m":"đặt trước","c":"lifestyle"},
+  {"w":"resident","ipa":"/ˈrezɪdənt/","m":"cư dân","c":"lifestyle"},
+  {"w":"resource","ipa":"/rɪˈsɔːs/","m":"nguồn lực","c":"business"},
+  {"w":"respect","ipa":"/rɪˈspekt/","m":"tôn trọng","c":"basic"},
+  {"w":"respond","ipa":"/rɪˈspɒnd/","m":"phản hồi","c":"basic"},
+  {"w":"response","ipa":"/rɪˈspɒns/","m":"sự phản hồi","c":"basic"},
+  {"w":"responsibility","ipa":"/rɪˌspɒnsəˈbɪləti/","m":"trách nhiệm","c":"business"},
+  {"w":"responsible","ipa":"/rɪˈspɒnsəbl/","m":"chịu trách nhiệm","c":"business"},
+  {"w":"rest","ipa":"/rest/","m":"nghỉ ngơi; phần còn lại","c":"lifestyle"},
+  {"w":"restaurant","ipa":"/ˈrestrɒnt/","m":"nhà hàng","c":"lifestyle"},
+  {"w":"result","ipa":"/rɪˈzʌlt/","m":"kết quả","c":"basic"},
+  {"w":"retire","ipa":"/rɪˈtaɪə/","m":"nghỉ hưu","c":"business"},
+  {"w":"return","ipa":"/rɪˈtɜːn/","m":"quay lại; trả lại","c":"basic"},
+  {"w":"reveal","ipa":"/rɪˈviːl/","m":"tiết lộ","c":"advanced"},
+  {"w":"revenue","ipa":"/ˈrevənjuː/","m":"doanh thu","c":"business"},
+  {"w":"review","ipa":"/rɪˈvjuː/","m":"ôn tập, đánh giá","c":"advanced"},
+  {"w":"revolution","ipa":"/ˌrevəˈluːʃn/","m":"cuộc cách mạng","c":"advanced"},
+  {"w":"reward","ipa":"/rɪˈwɔːd/","m":"phần thưởng","c":"lifestyle"},
+  {"w":"rhythm","ipa":"/ˈrɪðəm/","m":"nhịp điệu","c":"lifestyle"},
+  {"w":"rice","ipa":"/raɪs/","m":"gạo, cơm","c":"lifestyle"},
+  {"w":"rich","ipa":"/rɪtʃ/","m":"giàu","c":"basic"},
+  {"w":"ride","ipa":"/raɪd/","m":"cưỡi, đi (xe)","c":"lifestyle"},
+  {"w":"right","ipa":"/raɪt/","m":"đúng; bên phải","c":"basic"},
+  {"w":"ring","ipa":"/rɪŋ/","m":"chiếc nhẫn; reo","c":"lifestyle"},
+  {"w":"rise","ipa":"/raɪz/","m":"tăng lên","c":"basic"},
+  {"w":"risk","ipa":"/rɪsk/","m":"rủi ro","c":"business"},
+  {"w":"river","ipa":"/ˈrɪvə/","m":"con sông","c":"lifestyle"},
+  {"w":"road","ipa":"/rəʊd/","m":"con đường","c":"lifestyle"},
+  {"w":"rock","ipa":"/rɒk/","m":"đá; nhạc rock","c":"lifestyle"},
+  {"w":"role","ipa":"/rəʊl/","m":"vai trò","c":"advanced"},
+  {"w":"roll","ipa":"/rəʊl/","m":"cuộn; lăn","c":"basic"},
+  {"w":"romantic","ipa":"/rəʊˈmæntɪk/","m":"lãng mạn","c":"lifestyle"},
+  {"w":"roof","ipa":"/ruːf/","m":"mái nhà","c":"lifestyle"},
+  {"w":"room","ipa":"/ruːm/","m":"căn phòng","c":"lifestyle"},
+  {"w":"root","ipa":"/ruːt/","m":"rễ","c":"advanced"},
+  {"w":"rope","ipa":"/rəʊp/","m":"sợi dây thừng","c":"lifestyle"},
+  {"w":"rough","ipa":"/rʌf/","m":"gồ ghề, thô","c":"basic"},
+  {"w":"round","ipa":"/raʊnd/","m":"tròn; vòng","c":"basic"},
+  {"w":"route","ipa":"/ruːt/","m":"tuyến đường","c":"lifestyle"},
+  {"w":"routine","ipa":"/ruːˈtiːn/","m":"thói quen hàng ngày","c":"lifestyle"},
+  {"w":"row","ipa":"/rəʊ/","m":"hàng","c":"basic"},
+  {"w":"royal","ipa":"/ˈrɔɪəl/","m":"thuộc hoàng gia","c":"lifestyle"},
+  {"w":"rub","ipa":"/rʌb/","m":"chà xát","c":"basic"},
+  {"w":"rubber","ipa":"/ˈrʌbə/","m":"cao su","c":"tech"},
+  {"w":"rude","ipa":"/ruːd/","m":"thô lỗ","c":"basic"},
+  {"w":"rug","ipa":"/rʌɡ/","m":"tấm thảm","c":"lifestyle"},
+  {"w":"ruin","ipa":"/ˈruːɪn/","m":"phá hủy","c":"basic"},
+  {"w":"rule","ipa":"/ruːl/","m":"quy tắc","c":"basic"},
+  {"w":"ruler","ipa":"/ˈruːlə/","m":"thước kẻ; nhà cai trị","c":"lifestyle"},
+  {"w":"run","ipa":"/rʌn/","m":"chạy","c":"basic"},
+  {"w":"runner","ipa":"/ˈrʌnə/","m":"người chạy","c":"lifestyle"},
+  {"w":"rural","ipa":"/ˈrʊərəl/","m":"thuộc nông thôn","c":"lifestyle"},
+  {"w":"rush","ipa":"/rʌʃ/","m":"vội vã","c":"basic"},
+  {"w":"sad","ipa":"/sæd/","m":"buồn","c":"basic"},
+  {"w":"safe","ipa":"/seɪf/","m":"an toàn","c":"basic"},
+  {"w":"safety","ipa":"/ˈseɪfti/","m":"sự an toàn","c":"basic"},
+  {"w":"sail","ipa":"/seɪl/","m":"đi thuyền","c":"lifestyle"},
+  {"w":"salad","ipa":"/ˈsæləd/","m":"món salad","c":"lifestyle"},
+  {"w":"salary","ipa":"/ˈsæləri/","m":"tiền lương","c":"business"},
+  {"w":"sale","ipa":"/seɪl/","m":"việc bán; giảm giá","c":"business"},
+  {"w":"salt","ipa":"/sɔːlt/","m":"muối","c":"lifestyle"},
+  {"w":"same","ipa":"/seɪm/","m":"giống nhau","c":"basic"},
+  {"w":"sample","ipa":"/ˈsɑːmpl/","m":"mẫu","c":"business"},
+  {"w":"sand","ipa":"/sænd/","m":"cát","c":"lifestyle"},
+  {"w":"satisfy","ipa":"/ˈsætɪsfaɪ/","m":"làm hài lòng","c":"advanced"},
+  {"w":"saturday","ipa":"/ˈsætədeɪ/","m":"thứ bảy","c":"basic"},
+  {"w":"sauce","ipa":"/sɔːs/","m":"nước sốt","c":"lifestyle"},
+  {"w":"save","ipa":"/seɪv/","m":"tiết kiệm; cứu","c":"business"},
+  {"w":"say","ipa":"/seɪ/","m":"nói","c":"basic"},
+  {"w":"scale","ipa":"/skeɪl/","m":"quy mô; cái cân","c":"advanced"},
+  {"w":"scene","ipa":"/siːn/","m":"cảnh","c":"lifestyle"},
+  {"w":"schedule","ipa":"/ˈʃedjuːl/","m":"lịch trình","c":"business"},
+  {"w":"scheme","ipa":"/skiːm/","m":"kế hoạch","c":"advanced"},
+  {"w":"school","ipa":"/skuːl/","m":"trường học","c":"basic"},
+  {"w":"science","ipa":"/ˈsaɪəns/","m":"khoa học","c":"tech"},
+  {"w":"scientist","ipa":"/ˈsaɪəntɪst/","m":"nhà khoa học","c":"tech"},
+  {"w":"score","ipa":"/skɔː/","m":"điểm số","c":"lifestyle"},
+  {"w":"screen","ipa":"/skriːn/","m":"màn hình","c":"tech"},
+  {"w":"sea","ipa":"/siː/","m":"biển","c":"lifestyle"},
+  {"w":"search","ipa":"/sɜːtʃ/","m":"tìm kiếm","c":"tech"},
+  {"w":"season","ipa":"/ˈsiːzn/","m":"mùa","c":"lifestyle"},
+  {"w":"seat","ipa":"/siːt/","m":"chỗ ngồi","c":"lifestyle"},
+  {"w":"second","ipa":"/ˈsekənd/","m":"thứ hai; giây","c":"basic"},
+  {"w":"secret","ipa":"/ˈsiːkrət/","m":"bí mật","c":"lifestyle"},
+  {"w":"secretary","ipa":"/ˈsekrətri/","m":"thư ký","c":"business"},
+  {"w":"section","ipa":"/ˈsekʃn/","m":"phần, mục","c":"basic"},
+  {"w":"sector","ipa":"/ˈsektə/","m":"lĩnh vực","c":"business"},
+  {"w":"secure","ipa":"/sɪˈkjʊə/","m":"an toàn, bảo đảm","c":"advanced"},
+  {"w":"security","ipa":"/sɪˈkjʊərəti/","m":"an ninh, bảo mật","c":"tech"},
+  {"w":"see","ipa":"/siː/","m":"nhìn thấy","c":"basic"},
+  {"w":"seed","ipa":"/siːd/","m":"hạt giống","c":"lifestyle"},
+  {"w":"seek","ipa":"/siːk/","m":"tìm kiếm","c":"advanced"},
+  {"w":"seem","ipa":"/siːm/","m":"dường như","c":"basic"},
+  {"w":"select","ipa":"/sɪˈlekt/","m":"chọn lựa","c":"basic"},
+  {"w":"selection","ipa":"/sɪˈlekʃn/","m":"sự lựa chọn","c":"basic"},
+  {"w":"sell","ipa":"/sel/","m":"bán","c":"business"},
+  {"w":"send","ipa":"/send/","m":"gửi","c":"basic"},
+  {"w":"senior","ipa":"/ˈsiːniə/","m":"cấp cao, lớn tuổi","c":"business"},
+  {"w":"sense","ipa":"/sens/","m":"giác quan; ý nghĩa","c":"basic"},
+  {"w":"sentence","ipa":"/ˈsentəns/","m":"câu; bản án","c":"basic"},
+  {"w":"separate","ipa":"/ˈseprət/","m":"tách riêng","c":"basic"},
+  {"w":"september","ipa":"/sepˈtembə/","m":"tháng chín","c":"basic"},
+  {"w":"series","ipa":"/ˈsɪəriːz/","m":"chuỗi, loạt","c":"basic"},
+  {"w":"serious","ipa":"/ˈsɪəriəs/","m":"nghiêm túc","c":"basic"},
+  {"w":"serve","ipa":"/sɜːv/","m":"phục vụ","c":"basic"},
+  {"w":"service","ipa":"/ˈsɜːvɪs/","m":"dịch vụ","c":"business"},
+  {"w":"session","ipa":"/ˈseʃn/","m":"buổi, phiên","c":"business"},
+  {"w":"set","ipa":"/set/","m":"đặt; bộ","c":"basic"},
+  {"w":"settle","ipa":"/ˈsetl/","m":"giải quyết; định cư","c":"advanced"},
+  {"w":"seven","ipa":"/ˈsevn/","m":"số bảy","c":"basic"},
+  {"w":"several","ipa":"/ˈsevrəl/","m":"vài","c":"basic"},
+  {"w":"severe","ipa":"/sɪˈvɪə/","m":"nghiêm trọng","c":"advanced"},
+  {"w":"shade","ipa":"/ʃeɪd/","m":"bóng râm","c":"lifestyle"},
+  {"w":"shadow","ipa":"/ˈʃædəʊ/","m":"cái bóng","c":"lifestyle"},
+  {"w":"shake","ipa":"/ʃeɪk/","m":"lắc","c":"basic"},
+  {"w":"shall","ipa":"/ʃæl/","m":"sẽ","c":"basic"},
+  {"w":"shape","ipa":"/ʃeɪp/","m":"hình dạng","c":"basic"},
+  {"w":"share","ipa":"/ʃeə/","m":"chia sẻ","c":"basic"},
+  {"w":"sharp","ipa":"/ʃɑːp/","m":"sắc, nhọn","c":"basic"},
+  {"w":"she","ipa":"/ʃiː/","m":"cô ấy","c":"basic"},
+  {"w":"sheep","ipa":"/ʃiːp/","m":"con cừu","c":"lifestyle"},
+  {"w":"sheet","ipa":"/ʃiːt/","m":"tờ giấy, tấm ga","c":"basic"},
+  {"w":"shelf","ipa":"/ʃelf/","m":"cái kệ","c":"lifestyle"},
+  {"w":"shell","ipa":"/ʃel/","m":"vỏ","c":"lifestyle"},
+  {"w":"shelter","ipa":"/ˈʃeltə/","m":"nơi trú ẩn","c":"lifestyle"},
+  {"w":"shift","ipa":"/ʃɪft/","m":"ca làm việc; dịch chuyển","c":"business"},
+  {"w":"shine","ipa":"/ʃaɪn/","m":"chiếu sáng","c":"lifestyle"},
+  {"w":"ship","ipa":"/ʃɪp/","m":"con tàu","c":"lifestyle"},
+  {"w":"shirt","ipa":"/ʃɜːt/","m":"áo sơ mi","c":"lifestyle"},
+  {"w":"shock","ipa":"/ʃɒk/","m":"cú sốc","c":"lifestyle"},
+  {"w":"shoe","ipa":"/ʃuː/","m":"chiếc giày","c":"lifestyle"},
+  {"w":"shoot","ipa":"/ʃuːt/","m":"bắn; chụp","c":"basic"},
+  {"w":"shop","ipa":"/ʃɒp/","m":"cửa hàng","c":"lifestyle"},
+  {"w":"shopping","ipa":"/ˈʃɒpɪŋ/","m":"việc mua sắm","c":"lifestyle"},
+  {"w":"shore","ipa":"/ʃɔː/","m":"bờ biển","c":"lifestyle"},
+  {"w":"short","ipa":"/ʃɔːt/","m":"ngắn; thấp","c":"basic"},
+  {"w":"shortly","ipa":"/ˈʃɔːtli/","m":"sớm, ngay sau đó","c":"basic"},
+  {"w":"should","ipa":"/ʃʊd/","m":"nên","c":"basic"},
+  {"w":"shoulder","ipa":"/ˈʃəʊldə/","m":"vai","c":"lifestyle"},
+  {"w":"shout","ipa":"/ʃaʊt/","m":"hét","c":"basic"},
+  {"w":"show","ipa":"/ʃəʊ/","m":"cho xem; buổi diễn","c":"basic"},
+  {"w":"shower","ipa":"/ˈʃaʊə/","m":"vòi sen; mưa rào","c":"lifestyle"},
+  {"w":"shut","ipa":"/ʃʌt/","m":"đóng","c":"basic"},
+  {"w":"shy","ipa":"/ʃaɪ/","m":"nhút nhát","c":"lifestyle"},
+  {"w":"sick","ipa":"/sɪk/","m":"ốm","c":"lifestyle"},
+  {"w":"side","ipa":"/saɪd/","m":"bên, mặt","c":"basic"},
+  {"w":"sight","ipa":"/saɪt/","m":"thị giác; cảnh","c":"basic"},
+  {"w":"sign","ipa":"/saɪn/","m":"dấu hiệu; ký","c":"basic"},
+  {"w":"signal","ipa":"/ˈsɪɡnəl/","m":"tín hiệu","c":"tech"},
+  {"w":"signature","ipa":"/ˈsɪɡnətʃə/","m":"chữ ký","c":"business"},
+  {"w":"significant","ipa":"/sɪɡˈnɪfɪkənt/","m":"đáng kể","c":"advanced"},
+  {"w":"silence","ipa":"/ˈsaɪləns/","m":"sự im lặng","c":"basic"},
+  {"w":"silent","ipa":"/ˈsaɪlənt/","m":"im lặng","c":"basic"},
+  {"w":"silk","ipa":"/sɪlk/","m":"lụa","c":"lifestyle"},
+  {"w":"silly","ipa":"/ˈsɪli/","m":"ngớ ngẩn","c":"lifestyle"},
+  {"w":"silver","ipa":"/ˈsɪlvə/","m":"bạc","c":"lifestyle"},
+  {"w":"similar","ipa":"/ˈsɪmələ/","m":"tương tự","c":"basic"},
+  {"w":"simple","ipa":"/ˈsɪmpl/","m":"đơn giản","c":"basic"},
+  {"w":"simply","ipa":"/ˈsɪmpli/","m":"một cách đơn giản","c":"basic"},
+  {"w":"since","ipa":"/sɪns/","m":"kể từ; vì","c":"basic"},
+  {"w":"sing","ipa":"/sɪŋ/","m":"hát","c":"lifestyle"},
+  {"w":"singer","ipa":"/ˈsɪŋə/","m":"ca sĩ","c":"lifestyle"},
+  {"w":"single","ipa":"/ˈsɪŋɡl/","m":"đơn, độc thân","c":"basic"},
+  {"w":"sink","ipa":"/sɪŋk/","m":"chìm; bồn rửa","c":"lifestyle"},
+  {"w":"sir","ipa":"/sɜː/","m":"ngài, thưa ông","c":"basic"},
+  {"w":"sister","ipa":"/ˈsɪstə/","m":"chị, em gái","c":"lifestyle"},
+  {"w":"sit","ipa":"/sɪt/","m":"ngồi","c":"basic"},
+  {"w":"site","ipa":"/saɪt/","m":"địa điểm; trang web","c":"tech"},
+  {"w":"situation","ipa":"/ˌsɪtʃuˈeɪʃn/","m":"tình huống","c":"basic"},
+  {"w":"six","ipa":"/sɪks/","m":"số sáu","c":"basic"},
+  {"w":"sixteen","ipa":"/ˌsɪkˈstiːn/","m":"mười sáu","c":"basic"},
+  {"w":"sixty","ipa":"/ˈsɪksti/","m":"sáu mươi","c":"basic"},
+  {"w":"size","ipa":"/saɪz/","m":"kích cỡ","c":"basic"},
+  {"w":"skill","ipa":"/skɪl/","m":"kỹ năng","c":"business"},
+  {"w":"skin","ipa":"/skɪn/","m":"da","c":"lifestyle"},
+  {"w":"skirt","ipa":"/skɜːt/","m":"chân váy","c":"lifestyle"},
+  {"w":"sky","ipa":"/skaɪ/","m":"bầu trời","c":"lifestyle"},
+  {"w":"sleep","ipa":"/sliːp/","m":"ngủ","c":"lifestyle"},
+  {"w":"slice","ipa":"/slaɪs/","m":"lát","c":"lifestyle"},
+  {"w":"slide","ipa":"/slaɪd/","m":"trượt; trang trình chiếu","c":"basic"},
+  {"w":"slight","ipa":"/slaɪt/","m":"nhẹ","c":"advanced"},
+  {"w":"slightly","ipa":"/ˈslaɪtli/","m":"hơi, nhẹ","c":"advanced"},
+  {"w":"slim","ipa":"/slɪm/","m":"mảnh mai","c":"lifestyle"},
+  {"w":"slip","ipa":"/slɪp/","m":"trượt chân","c":"basic"},
+  {"w":"slow","ipa":"/sləʊ/","m":"chậm","c":"basic"},
+  {"w":"slowly","ipa":"/ˈsləʊli/","m":"một cách chậm rãi","c":"basic"},
+  {"w":"small","ipa":"/smɔːl/","m":"nhỏ","c":"basic"},
+  {"w":"smart","ipa":"/smɑːt/","m":"thông minh","c":"basic"},
+  {"w":"smell","ipa":"/smel/","m":"mùi; ngửi","c":"lifestyle"},
+  {"w":"smile","ipa":"/smaɪl/","m":"nụ cười","c":"lifestyle"},
+  {"w":"smoke","ipa":"/sməʊk/","m":"khói; hút thuốc","c":"lifestyle"},
+  {"w":"smooth","ipa":"/smuːð/","m":"mượt, trơn tru","c":"basic"},
+  {"w":"snack","ipa":"/snæk/","m":"đồ ăn vặt","c":"lifestyle"},
+  {"w":"snake","ipa":"/sneɪk/","m":"con rắn","c":"lifestyle"},
+  {"w":"snow","ipa":"/snəʊ/","m":"tuyết","c":"lifestyle"},
+  {"w":"so","ipa":"/səʊ/","m":"vì vậy; rất","c":"basic"},
+  {"w":"soap","ipa":"/səʊp/","m":"xà phòng","c":"lifestyle"},
+  {"w":"social","ipa":"/ˈsəʊʃl/","m":"thuộc xã hội","c":"advanced"},
+  {"w":"society","ipa":"/səˈsaɪəti/","m":"xã hội","c":"advanced"},
+  {"w":"sock","ipa":"/sɒk/","m":"chiếc tất","c":"lifestyle"},
+  {"w":"soft","ipa":"/sɒft/","m":"mềm","c":"basic"},
+  {"w":"software","ipa":"/ˈsɒftweə/","m":"phần mềm","c":"tech"},
+  {"w":"soil","ipa":"/sɔɪl/","m":"đất trồng","c":"lifestyle"},
+  {"w":"solar","ipa":"/ˈsəʊlə/","m":"thuộc mặt trời","c":"tech"},
+  {"w":"soldier","ipa":"/ˈsəʊldʒə/","m":"người lính","c":"advanced"},
+  {"w":"solid","ipa":"/ˈsɒlɪd/","m":"rắn, vững chắc","c":"advanced"},
+  {"w":"solution","ipa":"/səˈluːʃn/","m":"giải pháp","c":"business"},
+  {"w":"solve","ipa":"/sɒlv/","m":"giải quyết","c":"basic"},
+  {"w":"some","ipa":"/sʌm/","m":"một vài","c":"basic"},
+  {"w":"somebody","ipa":"/ˈsʌmbədi/","m":"ai đó","c":"basic"},
+  {"w":"someone","ipa":"/ˈsʌmwʌn/","m":"ai đó","c":"basic"},
+  {"w":"something","ipa":"/ˈsʌmθɪŋ/","m":"điều gì đó","c":"basic"},
+  {"w":"sometimes","ipa":"/ˈsʌmtaɪmz/","m":"thỉnh thoảng","c":"basic"},
+  {"w":"somewhat","ipa":"/ˈsʌmwɒt/","m":"phần nào","c":"advanced"},
+  {"w":"somewhere","ipa":"/ˈsʌmweə/","m":"đâu đó","c":"basic"},
+  {"w":"son","ipa":"/sʌn/","m":"con trai","c":"lifestyle"},
+  {"w":"song","ipa":"/sɒŋ/","m":"bài hát","c":"lifestyle"},
+  {"w":"soon","ipa":"/suːn/","m":"sớm","c":"basic"},
+  {"w":"sore","ipa":"/sɔː/","m":"đau nhức","c":"lifestyle"},
+  {"w":"sorry","ipa":"/ˈsɒri/","m":"xin lỗi; tiếc","c":"basic"},
+  {"w":"sort","ipa":"/sɔːt/","m":"loại; sắp xếp","c":"basic"},
+  {"w":"soul","ipa":"/səʊl/","m":"tâm hồn","c":"lifestyle"},
+  {"w":"sound","ipa":"/saʊnd/","m":"âm thanh","c":"basic"},
+  {"w":"soup","ipa":"/suːp/","m":"món súp","c":"lifestyle"},
+  {"w":"source","ipa":"/sɔːs/","m":"nguồn","c":"advanced"},
+  {"w":"south","ipa":"/saʊθ/","m":"phía nam","c":"lifestyle"},
+  {"w":"southern","ipa":"/ˈsʌðən/","m":"thuộc phía nam","c":"lifestyle"},
+  {"w":"space","ipa":"/speɪs/","m":"không gian; vũ trụ","c":"tech"},
+  {"w":"spare","ipa":"/speə/","m":"dự phòng; rảnh","c":"basic"},
+  {"w":"speak","ipa":"/spiːk/","m":"nói","c":"basic"},
+  {"w":"speaker","ipa":"/ˈspiːkə/","m":"người nói; loa","c":"basic"},
+  {"w":"special","ipa":"/ˈspeʃl/","m":"đặc biệt","c":"basic"},
+  {"w":"specific","ipa":"/spəˈsɪfɪk/","m":"cụ thể","c":"advanced"},
+  {"w":"speech","ipa":"/spiːtʃ/","m":"bài phát biểu","c":"basic"},
+  {"w":"speed","ipa":"/spiːd/","m":"tốc độ","c":"basic"},
+  {"w":"spell","ipa":"/spel/","m":"đánh vần","c":"basic"},
+  {"w":"spend","ipa":"/spend/","m":"tiêu, dành","c":"business"},
+  {"w":"spice","ipa":"/spaɪs/","m":"gia vị","c":"lifestyle"},
+  {"w":"spider","ipa":"/ˈspaɪdə/","m":"con nhện","c":"lifestyle"},
+  {"w":"spirit","ipa":"/ˈspɪrɪt/","m":"tinh thần","c":"advanced"},
+  {"w":"spiritual","ipa":"/ˈspɪrɪtʃuəl/","m":"thuộc tinh thần","c":"advanced"},
+  {"w":"split","ipa":"/splɪt/","m":"chia tách","c":"basic"},
+  {"w":"spoil","ipa":"/spɔɪl/","m":"làm hỏng","c":"basic"},
+  {"w":"spoon","ipa":"/spuːn/","m":"cái muỗng","c":"lifestyle"},
+  {"w":"sport","ipa":"/spɔːt/","m":"thể thao","c":"lifestyle"},
+  {"w":"spot","ipa":"/spɒt/","m":"địa điểm; đốm","c":"basic"},
+  {"w":"spread","ipa":"/spred/","m":"lan rộng; phết","c":"basic"},
+  {"w":"spring","ipa":"/sprɪŋ/","m":"mùa xuân; lò xo","c":"lifestyle"},
+  {"w":"square","ipa":"/skweə/","m":"hình vuông; quảng trường","c":"basic"},
+  {"w":"squeeze","ipa":"/skwiːz/","m":"vắt, siết","c":"lifestyle"},
+  {"w":"stable","ipa":"/ˈsteɪbl/","m":"ổn định","c":"advanced"},
+  {"w":"staff","ipa":"/stɑːf/","m":"nhân viên","c":"business"},
+  {"w":"stage","ipa":"/steɪdʒ/","m":"sân khấu; giai đoạn","c":"basic"},
+  {"w":"stair","ipa":"/steə/","m":"bậc thang","c":"lifestyle"},
+  {"w":"stamp","ipa":"/stæmp/","m":"con tem","c":"lifestyle"},
+  {"w":"stand","ipa":"/stænd/","m":"đứng","c":"basic"},
+  {"w":"standard","ipa":"/ˈstændəd/","m":"tiêu chuẩn","c":"advanced"},
+  {"w":"star","ipa":"/stɑː/","m":"ngôi sao","c":"lifestyle"},
+  {"w":"stare","ipa":"/steə/","m":"nhìn chằm chằm","c":"basic"},
+  {"w":"start","ipa":"/stɑːt/","m":"bắt đầu","c":"basic"},
+  {"w":"state","ipa":"/steɪt/","m":"trạng thái; bang","c":"advanced"},
+  {"w":"statement","ipa":"/ˈsteɪtmənt/","m":"lời tuyên bố","c":"advanced"},
+  {"w":"station","ipa":"/ˈsteɪʃn/","m":"nhà ga, trạm","c":"lifestyle"},
+  {"w":"statue","ipa":"/ˈstætʃuː/","m":"bức tượng","c":"lifestyle"},
+  {"w":"status","ipa":"/ˈsteɪtəs/","m":"tình trạng, địa vị","c":"advanced"},
+  {"w":"stay","ipa":"/steɪ/","m":"ở lại","c":"basic"},
+  {"w":"steady","ipa":"/ˈstedi/","m":"vững vàng","c":"advanced"},
+  {"w":"steak","ipa":"/steɪk/","m":"món bít tết","c":"lifestyle"},
+  {"w":"steal","ipa":"/stiːl/","m":"ăn trộm","c":"basic"},
+  {"w":"steam","ipa":"/stiːm/","m":"hơi nước","c":"lifestyle"},
+  {"w":"steel","ipa":"/stiːl/","m":"thép","c":"tech"},
+  {"w":"steep","ipa":"/stiːp/","m":"dốc","c":"lifestyle"},
+  {"w":"step","ipa":"/step/","m":"bước","c":"basic"},
+  {"w":"stick","ipa":"/stɪk/","m":"cái gậy; dính","c":"basic"},
+  {"w":"still","ipa":"/stɪl/","m":"vẫn","c":"basic"},
+  {"w":"stock","ipa":"/stɒk/","m":"cổ phiếu; kho hàng","c":"business"},
+  {"w":"stomach","ipa":"/ˈstʌmək/","m":"dạ dày, bụng","c":"lifestyle"},
+  {"w":"stone","ipa":"/stəʊn/","m":"hòn đá","c":"lifestyle"},
+  {"w":"stop","ipa":"/stɒp/","m":"dừng","c":"basic"},
+  {"w":"store","ipa":"/stɔː/","m":"cửa hàng; lưu trữ","c":"business"},
+  {"w":"storm","ipa":"/stɔːm/","m":"cơn bão","c":"lifestyle"},
+  {"w":"story","ipa":"/ˈstɔːri/","m":"câu chuyện","c":"basic"},
+  {"w":"straight","ipa":"/streɪt/","m":"thẳng","c":"basic"},
+  {"w":"strange","ipa":"/streɪndʒ/","m":"lạ","c":"basic"},
+  {"w":"stranger","ipa":"/ˈstreɪndʒə/","m":"người lạ","c":"lifestyle"},
+  {"w":"strategy","ipa":"/ˈstrætədʒi/","m":"chiến lược","c":"business"},
+  {"w":"stream","ipa":"/striːm/","m":"dòng suối; luồng","c":"tech"},
+  {"w":"street","ipa":"/striːt/","m":"đường phố","c":"lifestyle"},
+  {"w":"strength","ipa":"/streŋθ/","m":"sức mạnh","c":"basic"},
+  {"w":"stress","ipa":"/stres/","m":"căng thẳng","c":"lifestyle"},
+  {"w":"stretch","ipa":"/stretʃ/","m":"duỗi, kéo dài","c":"lifestyle"},
+  {"w":"strict","ipa":"/strɪkt/","m":"nghiêm khắc","c":"basic"},
+  {"w":"strike","ipa":"/straɪk/","m":"đình công; đánh","c":"advanced"},
+  {"w":"string","ipa":"/strɪŋ/","m":"sợi dây; chuỗi","c":"tech"},
+  {"w":"strong","ipa":"/strɒŋ/","m":"mạnh","c":"basic"},
+  {"w":"structure","ipa":"/ˈstrʌktʃə/","m":"cấu trúc","c":"advanced"},
+  {"w":"struggle","ipa":"/ˈstrʌɡl/","m":"đấu tranh","c":"advanced"},
+  {"w":"student","ipa":"/ˈstjuːdnt/","m":"học sinh, sinh viên","c":"basic"},
+  {"w":"studio","ipa":"/ˈstjuːdiəʊ/","m":"phòng thu","c":"lifestyle"},
+  {"w":"study","ipa":"/ˈstʌdi/","m":"học; nghiên cứu","c":"basic"},
+  {"w":"stuff","ipa":"/stʌf/","m":"đồ đạc, thứ","c":"basic"},
+  {"w":"stupid","ipa":"/ˈstjuːpɪd/","m":"ngu ngốc","c":"basic"},
+  {"w":"style","ipa":"/staɪl/","m":"phong cách","c":"lifestyle"},
+  {"w":"subject","ipa":"/ˈsʌbdʒɪkt/","m":"môn học; chủ đề","c":"basic"},
+  {"w":"submit","ipa":"/səbˈmɪt/","m":"nộp","c":"business"},
+  {"w":"substance","ipa":"/ˈsʌbstəns/","m":"chất","c":"advanced"},
+  {"w":"succeed","ipa":"/səkˈsiːd/","m":"thành công","c":"basic"},
+  {"w":"success","ipa":"/səkˈses/","m":"sự thành công","c":"business"},
+  {"w":"successful","ipa":"/səkˈsesfl/","m":"thành công","c":"business"},
+  {"w":"such","ipa":"/sʌtʃ/","m":"như vậy","c":"basic"},
+  {"w":"sudden","ipa":"/ˈsʌdn/","m":"đột ngột","c":"basic"},
+  {"w":"suddenly","ipa":"/ˈsʌdnli/","m":"đột nhiên","c":"basic"},
+  {"w":"suffer","ipa":"/ˈsʌfə/","m":"chịu đựng","c":"advanced"},
+  {"w":"sugar","ipa":"/ˈʃʊɡə/","m":"đường","c":"lifestyle"},
+  {"w":"suggest","ipa":"/səˈdʒest/","m":"đề xuất","c":"basic"},
+  {"w":"suggestion","ipa":"/səˈdʒestʃən/","m":"lời gợi ý","c":"basic"},
+  {"w":"suit","ipa":"/suːt/","m":"bộ com-lê; hợp với","c":"lifestyle"},
+  {"w":"suitable","ipa":"/ˈsuːtəbl/","m":"phù hợp","c":"advanced"},
+  {"w":"summer","ipa":"/ˈsʌmə/","m":"mùa hè","c":"lifestyle"},
+  {"w":"sun","ipa":"/sʌn/","m":"mặt trời","c":"lifestyle"},
+  {"w":"sunday","ipa":"/ˈsʌndeɪ/","m":"chủ nhật","c":"basic"},
+  {"w":"sunny","ipa":"/ˈsʌni/","m":"nhiều nắng","c":"lifestyle"},
+  {"w":"sunrise","ipa":"/ˈsʌnraɪz/","m":"bình minh","c":"lifestyle"},
+  {"w":"sunset","ipa":"/ˈsʌnset/","m":"hoàng hôn","c":"lifestyle"},
+  {"w":"super","ipa":"/ˈsuːpə/","m":"siêu, tuyệt","c":"basic"},
+  {"w":"supermarket","ipa":"/ˈsuːpəmɑːkɪt/","m":"siêu thị","c":"lifestyle"},
+  {"w":"supper","ipa":"/ˈsʌpə/","m":"bữa tối","c":"lifestyle"},
+  {"w":"supply","ipa":"/səˈplaɪ/","m":"cung cấp","c":"business"},
+  {"w":"support","ipa":"/səˈpɔːt/","m":"hỗ trợ","c":"business"},
+  {"w":"suppose","ipa":"/səˈpəʊz/","m":"cho rằng","c":"basic"},
+  {"w":"sure","ipa":"/ʃʊə/","m":"chắc chắn","c":"basic"},
+  {"w":"surface","ipa":"/ˈsɜːfɪs/","m":"bề mặt","c":"advanced"},
+  {"w":"surgery","ipa":"/ˈsɜːdʒəri/","m":"phẫu thuật","c":"lifestyle"},
+  {"w":"surprise","ipa":"/səˈpraɪz/","m":"bất ngờ","c":"basic"},
+  {"w":"surprised","ipa":"/səˈpraɪzd/","m":"ngạc nhiên","c":"basic"},
+  {"w":"surround","ipa":"/səˈraʊnd/","m":"bao quanh","c":"advanced"},
+  {"w":"survey","ipa":"/ˈsɜːveɪ/","m":"cuộc khảo sát","c":"business"},
+  {"w":"survive","ipa":"/səˈvaɪv/","m":"sống sót","c":"advanced"},
+  {"w":"suspect","ipa":"/səˈspekt/","m":"nghi ngờ","c":"advanced"},
+  {"w":"sweater","ipa":"/ˈswetə/","m":"áo len","c":"lifestyle"},
+  {"w":"sweet","ipa":"/swiːt/","m":"ngọt","c":"lifestyle"},
+  {"w":"swim","ipa":"/swɪm/","m":"bơi","c":"lifestyle"},
+  {"w":"swimming","ipa":"/ˈswɪmɪŋ/","m":"môn bơi","c":"lifestyle"},
+  {"w":"switch","ipa":"/swɪtʃ/","m":"công tắc; chuyển đổi","c":"tech"},
+  {"w":"symbol","ipa":"/ˈsɪmbl/","m":"biểu tượng","c":"advanced"},
+  {"w":"sympathy","ipa":"/ˈsɪmpəθi/","m":"sự cảm thông","c":"lifestyle"},
+  {"w":"symptom","ipa":"/ˈsɪmptəm/","m":"triệu chứng","c":"lifestyle"},
+  {"w":"system","ipa":"/ˈsɪstəm/","m":"hệ thống","c":"tech"},
+  {"w":"table","ipa":"/ˈteɪbl/","m":"cái bàn; bảng","c":"basic"},
+  {"w":"tablet","ipa":"/ˈtæblɪt/","m":"máy tính bảng; viên thuốc","c":"tech"},
+  {"w":"tail","ipa":"/teɪl/","m":"cái đuôi","c":"lifestyle"},
+  {"w":"take","ipa":"/teɪk/","m":"lấy, mang","c":"basic"},
+  {"w":"tale","ipa":"/teɪl/","m":"câu chuyện","c":"lifestyle"},
+  {"w":"talent","ipa":"/ˈtælənt/","m":"tài năng","c":"lifestyle"},
+  {"w":"talk","ipa":"/tɔːk/","m":"nói chuyện","c":"basic"},
+  {"w":"tall","ipa":"/tɔːl/","m":"cao","c":"basic"},
+  {"w":"tank","ipa":"/tæŋk/","m":"bể chứa; xe tăng","c":"tech"},
+  {"w":"tap","ipa":"/tæp/","m":"vòi nước; gõ nhẹ","c":"lifestyle"},
+  {"w":"tape","ipa":"/teɪp/","m":"băng dính; băng ghi","c":"basic"},
+  {"w":"target","ipa":"/ˈtɑːɡɪt/","m":"mục tiêu","c":"business"},
+  {"w":"task","ipa":"/tɑːsk/","m":"nhiệm vụ","c":"business"},
+  {"w":"taste","ipa":"/teɪst/","m":"vị; nếm","c":"lifestyle"},
+  {"w":"tax","ipa":"/tæks/","m":"thuế","c":"business"},
+  {"w":"taxi","ipa":"/ˈtæksi/","m":"xe taxi","c":"lifestyle"},
+  {"w":"tea","ipa":"/tiː/","m":"trà","c":"lifestyle"},
+  {"w":"teach","ipa":"/tiːtʃ/","m":"dạy","c":"basic"},
+  {"w":"teacher","ipa":"/ˈtiːtʃə/","m":"giáo viên","c":"basic"},
+  {"w":"team","ipa":"/tiːm/","m":"đội nhóm","c":"business"},
+  {"w":"tear","ipa":"/tɪə/","m":"giọt nước mắt","c":"lifestyle"},
+  {"w":"technical","ipa":"/ˈteknɪkl/","m":"thuộc kỹ thuật","c":"tech"},
+  {"w":"technique","ipa":"/tekˈniːk/","m":"kỹ thuật","c":"advanced"},
+  {"w":"technology","ipa":"/tekˈnɒlədʒi/","m":"công nghệ","c":"tech"},
+  {"w":"teenager","ipa":"/ˈtiːneɪdʒə/","m":"thiếu niên","c":"lifestyle"},
+  {"w":"telephone","ipa":"/ˈtelɪfəʊn/","m":"điện thoại","c":"tech"},
+  {"w":"television","ipa":"/ˈtelɪvɪʒn/","m":"ti vi","c":"lifestyle"},
+  {"w":"tell","ipa":"/tel/","m":"kể, bảo","c":"basic"},
+  {"w":"temperature","ipa":"/ˈtemprətʃə/","m":"nhiệt độ","c":"lifestyle"},
+  {"w":"temple","ipa":"/ˈtempl/","m":"ngôi đền","c":"lifestyle"},
+  {"w":"ten","ipa":"/ten/","m":"số mười","c":"basic"},
+  {"w":"tend","ipa":"/tend/","m":"có xu hướng","c":"advanced"},
+  {"w":"tennis","ipa":"/ˈtenɪs/","m":"quần vợt","c":"lifestyle"},
+  {"w":"tense","ipa":"/tens/","m":"căng thẳng; thì (ngữ pháp)","c":"advanced"},
+  {"w":"tent","ipa":"/tent/","m":"cái lều","c":"lifestyle"},
+  {"w":"term","ipa":"/tɜːm/","m":"thuật ngữ; học kỳ","c":"advanced"},
+  {"w":"terrible","ipa":"/ˈterəbl/","m":"tồi tệ","c":"basic"},
+  {"w":"test","ipa":"/test/","m":"bài kiểm tra","c":"basic"},
+  {"w":"text","ipa":"/tekst/","m":"văn bản","c":"tech"},
+  {"w":"than","ipa":"/ðæn/","m":"hơn","c":"basic"},
+  {"w":"thank","ipa":"/θæŋk/","m":"cảm ơn","c":"basic"},
+  {"w":"thanks","ipa":"/θæŋks/","m":"cảm ơn","c":"basic"},
+  {"w":"that","ipa":"/ðæt/","m":"đó, rằng","c":"basic"},
+  {"w":"the","ipa":"/ðə/","m":"(mạo từ xác định)","c":"basic"},
+  {"w":"theater","ipa":"/ˈθɪətə/","m":"nhà hát","c":"lifestyle"},
+  {"w":"their","ipa":"/ðeə/","m":"của họ","c":"basic"},
+  {"w":"them","ipa":"/ðem/","m":"họ (tân ngữ)","c":"basic"},
+  {"w":"theme","ipa":"/θiːm/","m":"chủ đề","c":"advanced"},
+  {"w":"themselves","ipa":"/ðəmˈselvz/","m":"chính họ","c":"basic"},
+  {"w":"then","ipa":"/ðen/","m":"sau đó","c":"basic"},
+  {"w":"theory","ipa":"/ˈθɪəri/","m":"lý thuyết","c":"advanced"},
+  {"w":"there","ipa":"/ðeə/","m":"ở đó","c":"basic"},
+  {"w":"therefore","ipa":"/ˈðeəfɔː/","m":"do đó","c":"advanced"},
+  {"w":"these","ipa":"/ðiːz/","m":"những cái này","c":"basic"},
+  {"w":"they","ipa":"/ðeɪ/","m":"họ","c":"basic"},
+  {"w":"thick","ipa":"/θɪk/","m":"dày","c":"basic"},
+  {"w":"thief","ipa":"/θiːf/","m":"kẻ trộm","c":"lifestyle"},
+  {"w":"thin","ipa":"/θɪn/","m":"mỏng, gầy","c":"basic"},
+  {"w":"thing","ipa":"/θɪŋ/","m":"đồ vật, điều","c":"basic"},
+  {"w":"think","ipa":"/θɪŋk/","m":"nghĩ","c":"basic"},
+  {"w":"third","ipa":"/θɜːd/","m":"thứ ba","c":"basic"},
+  {"w":"thirsty","ipa":"/ˈθɜːsti/","m":"khát","c":"lifestyle"},
+  {"w":"thirteen","ipa":"/ˌθɜːˈtiːn/","m":"mười ba","c":"basic"},
+  {"w":"thirty","ipa":"/ˈθɜːti/","m":"ba mươi","c":"basic"},
+  {"w":"this","ipa":"/ðɪs/","m":"này","c":"basic"},
+  {"w":"those","ipa":"/ðəʊz/","m":"những cái kia","c":"basic"},
+  {"w":"though","ipa":"/ðəʊ/","m":"mặc dù","c":"basic"},
+  {"w":"thought","ipa":"/θɔːt/","m":"suy nghĩ","c":"basic"},
+  {"w":"thousand","ipa":"/ˈθaʊznd/","m":"một nghìn","c":"basic"},
+  {"w":"threat","ipa":"/θret/","m":"mối đe dọa","c":"advanced"},
+  {"w":"three","ipa":"/θriː/","m":"số ba","c":"basic"},
+  {"w":"throat","ipa":"/θrəʊt/","m":"cổ họng","c":"lifestyle"},
+  {"w":"through","ipa":"/θruː/","m":"xuyên qua","c":"basic"},
+  {"w":"throughout","ipa":"/θruːˈaʊt/","m":"suốt","c":"advanced"},
+  {"w":"throw","ipa":"/θrəʊ/","m":"ném","c":"basic"},
+  {"w":"thumb","ipa":"/θʌm/","m":"ngón cái","c":"lifestyle"},
+  {"w":"thunder","ipa":"/ˈθʌndə/","m":"sấm","c":"lifestyle"},
+  {"w":"thursday","ipa":"/ˈθɜːzdeɪ/","m":"thứ năm","c":"basic"},
+  {"w":"ticket","ipa":"/ˈtɪkɪt/","m":"vé","c":"lifestyle"},
+  {"w":"tidy","ipa":"/ˈtaɪdi/","m":"gọn gàng","c":"lifestyle"},
+  {"w":"tie","ipa":"/taɪ/","m":"cà vạt; buộc","c":"lifestyle"},
+  {"w":"tight","ipa":"/taɪt/","m":"chặt","c":"basic"},
+  {"w":"till","ipa":"/tɪl/","m":"cho đến khi","c":"basic"},
+  {"w":"time","ipa":"/taɪm/","m":"thời gian","c":"basic"},
+  {"w":"timetable","ipa":"/ˈtaɪmteɪbl/","m":"thời khóa biểu","c":"basic"},
+  {"w":"tiny","ipa":"/ˈtaɪni/","m":"nhỏ xíu","c":"basic"},
+  {"w":"tip","ipa":"/tɪp/","m":"mẹo; tiền boa","c":"lifestyle"},
+  {"w":"tire","ipa":"/ˈtaɪə/","m":"lốp xe; mệt mỏi","c":"lifestyle"},
+  {"w":"tired","ipa":"/ˈtaɪəd/","m":"mệt","c":"lifestyle"},
+  {"w":"title","ipa":"/ˈtaɪtl/","m":"tiêu đề","c":"basic"},
+  {"w":"to","ipa":"/tuː/","m":"đến, để","c":"basic"},
+  {"w":"toast","ipa":"/təʊst/","m":"bánh mì nướng","c":"lifestyle"},
+  {"w":"today","ipa":"/təˈdeɪ/","m":"hôm nay","c":"basic"},
+  {"w":"toe","ipa":"/təʊ/","m":"ngón chân","c":"lifestyle"},
+  {"w":"together","ipa":"/təˈɡeðə/","m":"cùng nhau","c":"basic"},
+  {"w":"toilet","ipa":"/ˈtɔɪlət/","m":"nhà vệ sinh","c":"lifestyle"},
+  {"w":"tomato","ipa":"/təˈmɑːtəʊ/","m":"quả cà chua","c":"lifestyle"},
+  {"w":"tomorrow","ipa":"/təˈmɒrəʊ/","m":"ngày mai","c":"basic"},
+  {"w":"tone","ipa":"/təʊn/","m":"giọng điệu","c":"advanced"},
+  {"w":"tongue","ipa":"/tʌŋ/","m":"cái lưỡi","c":"lifestyle"},
+  {"w":"tonight","ipa":"/təˈnaɪt/","m":"tối nay","c":"basic"},
+  {"w":"too","ipa":"/tuː/","m":"quá; cũng","c":"basic"},
+  {"w":"tool","ipa":"/tuːl/","m":"dụng cụ","c":"tech"},
+  {"w":"tooth","ipa":"/tuːθ/","m":"cái răng","c":"lifestyle"},
+  {"w":"top","ipa":"/tɒp/","m":"đỉnh; trên cùng","c":"basic"},
+  {"w":"topic","ipa":"/ˈtɒpɪk/","m":"chủ đề","c":"basic"},
+  {"w":"total","ipa":"/ˈtəʊtl/","m":"tổng cộng","c":"basic"},
+  {"w":"touch","ipa":"/tʌtʃ/","m":"chạm","c":"basic"},
+  {"w":"tour","ipa":"/tʊə/","m":"chuyến tham quan","c":"lifestyle"},
+  {"w":"tourist","ipa":"/ˈtʊərɪst/","m":"khách du lịch","c":"lifestyle"},
+  {"w":"toward","ipa":"/təˈwɔːd/","m":"về phía","c":"basic"},
+  {"w":"towel","ipa":"/ˈtaʊəl/","m":"khăn tắm","c":"lifestyle"},
+  {"w":"tower","ipa":"/ˈtaʊə/","m":"tòa tháp","c":"lifestyle"},
+  {"w":"town","ipa":"/taʊn/","m":"thị trấn","c":"lifestyle"},
+  {"w":"toy","ipa":"/tɔɪ/","m":"đồ chơi","c":"lifestyle"},
+  {"w":"trace","ipa":"/treɪs/","m":"dấu vết","c":"advanced"},
+  {"w":"track","ipa":"/træk/","m":"đường đua; theo dõi","c":"basic"},
+  {"w":"trade","ipa":"/treɪd/","m":"thương mại","c":"business"},
+  {"w":"tradition","ipa":"/trəˈdɪʃn/","m":"truyền thống","c":"lifestyle"},
+  {"w":"traditional","ipa":"/trəˈdɪʃənl/","m":"thuộc truyền thống","c":"lifestyle"},
+  {"w":"traffic","ipa":"/ˈtræfɪk/","m":"giao thông","c":"lifestyle"},
+  {"w":"train","ipa":"/treɪn/","m":"tàu hỏa; huấn luyện","c":"lifestyle"},
+  {"w":"training","ipa":"/ˈtreɪnɪŋ/","m":"đào tạo","c":"business"},
+  {"w":"transfer","ipa":"/trænsˈfɜː/","m":"chuyển giao","c":"business"},
+  {"w":"transform","ipa":"/trænsˈfɔːm/","m":"biến đổi","c":"advanced"},
+  {"w":"translate","ipa":"/trænzˈleɪt/","m":"dịch","c":"advanced"},
+  {"w":"transport","ipa":"/ˈtrænspɔːt/","m":"giao thông vận tải","c":"lifestyle"},
+  {"w":"trap","ipa":"/træp/","m":"cái bẫy","c":"basic"},
+  {"w":"travel","ipa":"/ˈtrævl/","m":"du lịch","c":"lifestyle"},
+  {"w":"tray","ipa":"/treɪ/","m":"cái khay","c":"lifestyle"},
+  {"w":"treat","ipa":"/triːt/","m":"đối xử; chữa trị","c":"basic"},
+  {"w":"treatment","ipa":"/ˈtriːtmənt/","m":"sự điều trị","c":"lifestyle"},
+  {"w":"tree","ipa":"/triː/","m":"cái cây","c":"lifestyle"},
+  {"w":"trend","ipa":"/trend/","m":"xu hướng","c":"advanced"},
+  {"w":"trial","ipa":"/ˈtraɪəl/","m":"phiên tòa; thử nghiệm","c":"advanced"},
+  {"w":"triangle","ipa":"/ˈtraɪæŋɡl/","m":"hình tam giác","c":"advanced"},
+  {"w":"trick","ipa":"/trɪk/","m":"mẹo; trò lừa","c":"basic"},
+  {"w":"trip","ipa":"/trɪp/","m":"chuyến đi","c":"lifestyle"},
+  {"w":"trouble","ipa":"/ˈtrʌbl/","m":"rắc rối","c":"basic"},
+  {"w":"trousers","ipa":"/ˈtraʊzəz/","m":"quần dài","c":"lifestyle"},
+  {"w":"truck","ipa":"/trʌk/","m":"xe tải","c":"lifestyle"},
+  {"w":"true","ipa":"/truː/","m":"đúng, thật","c":"basic"},
+  {"w":"trust","ipa":"/trʌst/","m":"tin tưởng","c":"basic"},
+  {"w":"truth","ipa":"/truːθ/","m":"sự thật","c":"basic"},
+  {"w":"try","ipa":"/traɪ/","m":"thử, cố gắng","c":"basic"},
+  {"w":"tube","ipa":"/tjuːb/","m":"cái ống","c":"tech"},
+  {"w":"tuesday","ipa":"/ˈtjuːzdeɪ/","m":"thứ ba","c":"basic"},
+  {"w":"tune","ipa":"/tjuːn/","m":"giai điệu","c":"lifestyle"},
+  {"w":"tunnel","ipa":"/ˈtʌnl/","m":"đường hầm","c":"lifestyle"},
+  {"w":"turn","ipa":"/tɜːn/","m":"quay, rẽ","c":"basic"},
+  {"w":"twelve","ipa":"/twelv/","m":"mười hai","c":"basic"},
+  {"w":"twenty","ipa":"/ˈtwenti/","m":"hai mươi","c":"basic"},
+  {"w":"twice","ipa":"/twaɪs/","m":"hai lần","c":"basic"},
+  {"w":"twin","ipa":"/twɪn/","m":"sinh đôi","c":"lifestyle"},
+  {"w":"two","ipa":"/tuː/","m":"số hai","c":"basic"},
+  {"w":"type","ipa":"/taɪp/","m":"loại; gõ phím","c":"basic"},
+  {"w":"typical","ipa":"/ˈtɪpɪkl/","m":"điển hình","c":"advanced"},
+  {"w":"ugly","ipa":"/ˈʌɡli/","m":"xấu xí","c":"lifestyle"},
+  {"w":"ultimate","ipa":"/ˈʌltɪmət/","m":"cuối cùng, tối thượng","c":"advanced"},
+  {"w":"umbrella","ipa":"/ʌmˈbrelə/","m":"cái ô","c":"lifestyle"},
+  {"w":"uncle","ipa":"/ˈʌŋkl/","m":"chú, bác, cậu","c":"lifestyle"},
+  {"w":"under","ipa":"/ˈʌndə/","m":"dưới","c":"basic"},
+  {"w":"undergo","ipa":"/ˌʌndəˈɡəʊ/","m":"trải qua","c":"advanced"},
+  {"w":"underground","ipa":"/ˈʌndəɡraʊnd/","m":"dưới lòng đất","c":"lifestyle"},
+  {"w":"understand","ipa":"/ˌʌndəˈstænd/","m":"hiểu","c":"basic"},
+  {"w":"understanding","ipa":"/ˌʌndəˈstændɪŋ/","m":"sự thấu hiểu","c":"basic"},
+  {"w":"undertake","ipa":"/ˌʌndəˈteɪk/","m":"đảm nhận","c":"advanced"},
+  {"w":"unemployment","ipa":"/ˌʌnɪmˈplɔɪmənt/","m":"thất nghiệp","c":"business"},
+  {"w":"unfortunately","ipa":"/ʌnˈfɔːtʃənətli/","m":"không may","c":"basic"},
+  {"w":"uniform","ipa":"/ˈjuːnɪfɔːm/","m":"đồng phục","c":"lifestyle"},
+  {"w":"union","ipa":"/ˈjuːniən/","m":"liên minh, công đoàn","c":"advanced"},
+  {"w":"unique","ipa":"/juˈniːk/","m":"độc đáo","c":"advanced"},
+  {"w":"unit","ipa":"/ˈjuːnɪt/","m":"đơn vị","c":"basic"},
+  {"w":"unite","ipa":"/juˈnaɪt/","m":"đoàn kết","c":"advanced"},
+  {"w":"universe","ipa":"/ˈjuːnɪvɜːs/","m":"vũ trụ","c":"tech"},
+  {"w":"university","ipa":"/ˌjuːnɪˈvɜːsəti/","m":"đại học","c":"advanced"},
+  {"w":"unknown","ipa":"/ˌʌnˈnəʊn/","m":"chưa biết","c":"basic"},
+  {"w":"unless","ipa":"/ənˈles/","m":"trừ khi","c":"basic"},
+  {"w":"unlike","ipa":"/ˌʌnˈlaɪk/","m":"không giống","c":"advanced"},
+  {"w":"unlikely","ipa":"/ʌnˈlaɪkli/","m":"không chắc","c":"advanced"},
+  {"w":"until","ipa":"/ənˈtɪl/","m":"cho đến khi","c":"basic"},
+  {"w":"unusual","ipa":"/ʌnˈjuːʒuəl/","m":"bất thường","c":"basic"},
+  {"w":"up","ipa":"/ʌp/","m":"lên","c":"basic"},
+  {"w":"update","ipa":"/ˌʌpˈdeɪt/","m":"cập nhật","c":"tech"},
+  {"w":"upon","ipa":"/əˈpɒn/","m":"trên","c":"advanced"},
+  {"w":"upper","ipa":"/ˈʌpə/","m":"phía trên","c":"advanced"},
+  {"w":"upset","ipa":"/ʌpˈset/","m":"buồn bã","c":"lifestyle"},
+  {"w":"upstairs","ipa":"/ˌʌpˈsteəz/","m":"trên lầu","c":"lifestyle"},
+  {"w":"urban","ipa":"/ˈɜːbən/","m":"thuộc đô thị","c":"lifestyle"},
+  {"w":"urge","ipa":"/ɜːdʒ/","m":"thúc giục","c":"advanced"},
+  {"w":"urgent","ipa":"/ˈɜːdʒənt/","m":"khẩn cấp","c":"business"},
+  {"w":"us","ipa":"/ʌs/","m":"chúng tôi (tân ngữ)","c":"basic"},
+  {"w":"usage","ipa":"/ˈjuːsɪdʒ/","m":"cách dùng","c":"advanced"},
+  {"w":"use","ipa":"/juːz/","m":"sử dụng","c":"basic"},
+  {"w":"used","ipa":"/juːzd/","m":"đã qua sử dụng","c":"basic"},
+  {"w":"useful","ipa":"/ˈjuːsfl/","m":"hữu ích","c":"basic"},
+  {"w":"useless","ipa":"/ˈjuːsləs/","m":"vô dụng","c":"basic"},
+  {"w":"user","ipa":"/ˈjuːzə/","m":"người dùng","c":"tech"},
+  {"w":"usual","ipa":"/ˈjuːʒuəl/","m":"thường lệ","c":"basic"},
+  {"w":"usually","ipa":"/ˈjuːʒuəli/","m":"thường thường","c":"basic"},
+  {"w":"utility","ipa":"/juːˈtɪləti/","m":"tiện ích","c":"advanced"},
+  {"w":"vacation","ipa":"/vəˈkeɪʃn/","m":"kỳ nghỉ","c":"lifestyle"},
+  {"w":"valid","ipa":"/ˈvælɪd/","m":"hợp lệ","c":"advanced"},
+  {"w":"valley","ipa":"/ˈvæli/","m":"thung lũng","c":"lifestyle"},
+  {"w":"valuable","ipa":"/ˈvæljuəbl/","m":"có giá trị","c":"business"},
+  {"w":"value","ipa":"/ˈvæljuː/","m":"giá trị","c":"business"},
+  {"w":"variety","ipa":"/vəˈraɪəti/","m":"sự đa dạng","c":"advanced"},
+  {"w":"various","ipa":"/ˈveəriəs/","m":"nhiều loại","c":"advanced"},
+  {"w":"vary","ipa":"/ˈveəri/","m":"thay đổi","c":"advanced"},
+  {"w":"vegetable","ipa":"/ˈvedʒtəbl/","m":"rau củ","c":"lifestyle"},
+  {"w":"vehicle","ipa":"/ˈviːəkl/","m":"phương tiện","c":"lifestyle"},
+  {"w":"version","ipa":"/ˈvɜːʃn/","m":"phiên bản","c":"tech"},
+  {"w":"very","ipa":"/ˈveri/","m":"rất","c":"basic"},
+  {"w":"via","ipa":"/ˈvaɪə/","m":"thông qua","c":"advanced"},
+  {"w":"victim","ipa":"/ˈvɪktɪm/","m":"nạn nhân","c":"advanced"},
+  {"w":"victory","ipa":"/ˈvɪktəri/","m":"chiến thắng","c":"lifestyle"},
+  {"w":"video","ipa":"/ˈvɪdiəʊ/","m":"video","c":"tech"},
+  {"w":"view","ipa":"/vjuː/","m":"quan điểm; cảnh","c":"basic"},
+  {"w":"village","ipa":"/ˈvɪlɪdʒ/","m":"ngôi làng","c":"lifestyle"},
+  {"w":"violence","ipa":"/ˈvaɪələns/","m":"bạo lực","c":"advanced"},
+  {"w":"violent","ipa":"/ˈvaɪələnt/","m":"bạo lực","c":"advanced"},
+  {"w":"virtual","ipa":"/ˈvɜːtʃuəl/","m":"ảo","c":"tech"},
+  {"w":"virus","ipa":"/ˈvaɪrəs/","m":"vi-rút","c":"tech"},
+  {"w":"visit","ipa":"/ˈvɪzɪt/","m":"thăm","c":"lifestyle"},
+  {"w":"visitor","ipa":"/ˈvɪzɪtə/","m":"du khách","c":"lifestyle"},
+  {"w":"visual","ipa":"/ˈvɪʒuəl/","m":"thuộc thị giác","c":"advanced"},
+  {"w":"vital","ipa":"/ˈvaɪtl/","m":"thiết yếu","c":"advanced"},
+  {"w":"vitamin","ipa":"/ˈvɪtəmɪn/","m":"vitamin","c":"lifestyle"},
+  {"w":"vocabulary","ipa":"/vəˈkæbjələri/","m":"từ vựng","c":"advanced"},
+  {"w":"voice","ipa":"/vɔɪs/","m":"giọng nói","c":"basic"},
+  {"w":"volume","ipa":"/ˈvɒljuːm/","m":"âm lượng; thể tích","c":"advanced"},
+  {"w":"volunteer","ipa":"/ˌvɒlənˈtɪə/","m":"tình nguyện viên","c":"lifestyle"},
+  {"w":"vote","ipa":"/vəʊt/","m":"bỏ phiếu","c":"advanced"},
+  {"w":"wage","ipa":"/weɪdʒ/","m":"tiền công","c":"business"},
+  {"w":"wait","ipa":"/weɪt/","m":"chờ","c":"basic"},
+  {"w":"waiter","ipa":"/ˈweɪtə/","m":"người phục vụ","c":"lifestyle"},
+  {"w":"wake","ipa":"/weɪk/","m":"thức dậy","c":"lifestyle"},
+  {"w":"walk","ipa":"/wɔːk/","m":"đi bộ","c":"lifestyle"},
+  {"w":"wall","ipa":"/wɔːl/","m":"bức tường","c":"lifestyle"},
+  {"w":"wallet","ipa":"/ˈwɒlɪt/","m":"cái ví","c":"lifestyle"},
+  {"w":"want","ipa":"/wɒnt/","m":"muốn","c":"basic"},
+  {"w":"war","ipa":"/wɔː/","m":"chiến tranh","c":"advanced"},
+  {"w":"warm","ipa":"/wɔːm/","m":"ấm","c":"basic"},
+  {"w":"warn","ipa":"/wɔːn/","m":"cảnh báo","c":"basic"},
+  {"w":"warning","ipa":"/ˈwɔːnɪŋ/","m":"lời cảnh báo","c":"basic"},
+  {"w":"wash","ipa":"/wɒʃ/","m":"rửa","c":"lifestyle"},
+  {"w":"waste","ipa":"/weɪst/","m":"lãng phí; rác","c":"lifestyle"},
+  {"w":"watch","ipa":"/wɒtʃ/","m":"xem; đồng hồ","c":"basic"},
+  {"w":"water","ipa":"/ˈwɔːtə/","m":"nước","c":"lifestyle"},
+  {"w":"wave","ipa":"/weɪv/","m":"sóng; vẫy tay","c":"lifestyle"},
+  {"w":"way","ipa":"/weɪ/","m":"con đường, cách","c":"basic"},
+  {"w":"we","ipa":"/wiː/","m":"chúng tôi","c":"basic"},
+  {"w":"weak","ipa":"/wiːk/","m":"yếu","c":"basic"},
+  {"w":"wealth","ipa":"/welθ/","m":"sự giàu có","c":"advanced"},
+  {"w":"wealthy","ipa":"/ˈwelθi/","m":"giàu có","c":"advanced"},
+  {"w":"weapon","ipa":"/ˈwepən/","m":"vũ khí","c":"advanced"},
+  {"w":"wear","ipa":"/weə/","m":"mặc, đeo","c":"lifestyle"},
+  {"w":"weather","ipa":"/ˈweðə/","m":"thời tiết","c":"lifestyle"},
+  {"w":"web","ipa":"/web/","m":"mạng lưới; web","c":"tech"},
+  {"w":"website","ipa":"/ˈwebsaɪt/","m":"trang web","c":"tech"},
+  {"w":"wedding","ipa":"/ˈwedɪŋ/","m":"đám cưới","c":"lifestyle"},
+  {"w":"wednesday","ipa":"/ˈwenzdeɪ/","m":"thứ tư","c":"basic"},
+  {"w":"week","ipa":"/wiːk/","m":"tuần","c":"basic"},
+  {"w":"weekend","ipa":"/ˌwiːkˈend/","m":"cuối tuần","c":"basic"},
+  {"w":"weekly","ipa":"/ˈwiːkli/","m":"hàng tuần","c":"basic"},
+  {"w":"weigh","ipa":"/weɪ/","m":"cân nặng","c":"lifestyle"},
+  {"w":"weight","ipa":"/weɪt/","m":"cân nặng","c":"lifestyle"},
+  {"w":"welcome","ipa":"/ˈwelkəm/","m":"chào mừng","c":"basic"},
+  {"w":"well","ipa":"/wel/","m":"tốt, giỏi","c":"basic"},
+  {"w":"west","ipa":"/west/","m":"phía tây","c":"lifestyle"},
+  {"w":"western","ipa":"/ˈwestən/","m":"thuộc phía tây","c":"lifestyle"},
+  {"w":"wet","ipa":"/wet/","m":"ướt","c":"basic"},
+  {"w":"what","ipa":"/wɒt/","m":"cái gì","c":"basic"},
+  {"w":"whatever","ipa":"/wɒtˈevə/","m":"bất cứ điều gì","c":"basic"},
+  {"w":"wheel","ipa":"/wiːl/","m":"bánh xe","c":"lifestyle"},
+  {"w":"when","ipa":"/wen/","m":"khi nào","c":"basic"},
+  {"w":"whenever","ipa":"/wenˈevə/","m":"bất cứ khi nào","c":"basic"},
+  {"w":"where","ipa":"/weə/","m":"ở đâu","c":"basic"},
+  {"w":"whereas","ipa":"/weərˈæz/","m":"trong khi đó","c":"advanced"},
+  {"w":"whether","ipa":"/ˈweðə/","m":"liệu","c":"basic"},
+  {"w":"which","ipa":"/wɪtʃ/","m":"nào","c":"basic"},
+  {"w":"while","ipa":"/waɪl/","m":"trong khi","c":"basic"},
+  {"w":"whisper","ipa":"/ˈwɪspə/","m":"thì thầm","c":"lifestyle"},
+  {"w":"white","ipa":"/waɪt/","m":"màu trắng","c":"lifestyle"},
+  {"w":"who","ipa":"/huː/","m":"ai","c":"basic"},
+  {"w":"whole","ipa":"/həʊl/","m":"toàn bộ","c":"basic"},
+  {"w":"whom","ipa":"/huːm/","m":"người mà","c":"basic"},
+  {"w":"whose","ipa":"/huːz/","m":"của ai","c":"basic"},
+  {"w":"why","ipa":"/waɪ/","m":"tại sao","c":"basic"},
+  {"w":"wide","ipa":"/waɪd/","m":"rộng","c":"basic"},
+  {"w":"widely","ipa":"/ˈwaɪdli/","m":"rộng rãi","c":"advanced"},
+  {"w":"wife","ipa":"/waɪf/","m":"vợ","c":"lifestyle"},
+  {"w":"wild","ipa":"/waɪld/","m":"hoang dã","c":"lifestyle"},
+  {"w":"will","ipa":"/wɪl/","m":"sẽ; ý chí","c":"basic"},
+  {"w":"win","ipa":"/wɪn/","m":"thắng","c":"lifestyle"},
+  {"w":"wind","ipa":"/wɪnd/","m":"gió","c":"lifestyle"},
+  {"w":"window","ipa":"/ˈwɪndəʊ/","m":"cửa sổ","c":"lifestyle"},
+  {"w":"wine","ipa":"/waɪn/","m":"rượu vang","c":"lifestyle"},
+  {"w":"wing","ipa":"/wɪŋ/","m":"cánh","c":"lifestyle"},
+  {"w":"winner","ipa":"/ˈwɪnə/","m":"người thắng","c":"lifestyle"},
+  {"w":"winter","ipa":"/ˈwɪntə/","m":"mùa đông","c":"lifestyle"},
+  {"w":"wipe","ipa":"/waɪp/","m":"lau","c":"lifestyle"},
+  {"w":"wire","ipa":"/ˈwaɪə/","m":"dây điện","c":"tech"},
+  {"w":"wireless","ipa":"/ˈwaɪələs/","m":"không dây","c":"tech"},
+  {"w":"wisdom","ipa":"/ˈwɪzdəm/","m":"sự khôn ngoan","c":"advanced"},
+  {"w":"wise","ipa":"/waɪz/","m":"khôn ngoan","c":"advanced"},
+  {"w":"wish","ipa":"/wɪʃ/","m":"ước muốn","c":"basic"},
+  {"w":"with","ipa":"/wɪð/","m":"với","c":"basic"},
+  {"w":"within","ipa":"/wɪˈðɪn/","m":"trong vòng","c":"basic"},
+  {"w":"without","ipa":"/wɪˈðaʊt/","m":"không có","c":"basic"},
+  {"w":"witness","ipa":"/ˈwɪtnəs/","m":"nhân chứng","c":"advanced"},
+  {"w":"woman","ipa":"/ˈwʊmən/","m":"phụ nữ","c":"basic"},
+  {"w":"wonder","ipa":"/ˈwʌndə/","m":"tự hỏi; kỳ quan","c":"basic"},
+  {"w":"wonderful","ipa":"/ˈwʌndəfl/","m":"tuyệt vời","c":"basic"},
+  {"w":"wood","ipa":"/wʊd/","m":"gỗ","c":"lifestyle"},
+  {"w":"wooden","ipa":"/ˈwʊdn/","m":"bằng gỗ","c":"lifestyle"},
+  {"w":"wool","ipa":"/wʊl/","m":"len","c":"lifestyle"},
+  {"w":"word","ipa":"/wɜːd/","m":"từ","c":"basic"},
+  {"w":"work","ipa":"/wɜːk/","m":"làm việc","c":"business"},
+  {"w":"worker","ipa":"/ˈwɜːkə/","m":"công nhân","c":"business"},
+  {"w":"working","ipa":"/ˈwɜːkɪŋ/","m":"đang làm việc","c":"business"},
+  {"w":"world","ipa":"/wɜːld/","m":"thế giới","c":"basic"},
+  {"w":"worry","ipa":"/ˈwʌri/","m":"lo lắng","c":"lifestyle"},
+  {"w":"worse","ipa":"/wɜːs/","m":"tệ hơn","c":"basic"},
+  {"w":"worst","ipa":"/wɜːst/","m":"tệ nhất","c":"basic"},
+  {"w":"worth","ipa":"/wɜːθ/","m":"đáng giá","c":"business"},
+  {"w":"would","ipa":"/wʊd/","m":"sẽ","c":"basic"},
+  {"w":"wound","ipa":"/wuːnd/","m":"vết thương","c":"lifestyle"},
+  {"w":"wrap","ipa":"/ræp/","m":"gói, bọc","c":"lifestyle"},
+  {"w":"write","ipa":"/raɪt/","m":"viết","c":"basic"},
+  {"w":"writer","ipa":"/ˈraɪtə/","m":"nhà văn","c":"lifestyle"},
+  {"w":"writing","ipa":"/ˈraɪtɪŋ/","m":"việc viết","c":"basic"},
+  {"w":"wrong","ipa":"/rɒŋ/","m":"sai","c":"basic"},
+  {"w":"yard","ipa":"/jɑːd/","m":"sân; thước Anh","c":"lifestyle"},
+  {"w":"year","ipa":"/jɪə/","m":"năm","c":"basic"},
+  {"w":"yellow","ipa":"/ˈjeləʊ/","m":"màu vàng","c":"lifestyle"},
+  {"w":"yes","ipa":"/jes/","m":"vâng, có","c":"basic"},
+  {"w":"yesterday","ipa":"/ˈjestədeɪ/","m":"hôm qua","c":"basic"},
+  {"w":"yet","ipa":"/jet/","m":"chưa; vẫn","c":"basic"},
+  {"w":"you","ipa":"/juː/","m":"bạn","c":"basic"},
+  {"w":"young","ipa":"/jʌŋ/","m":"trẻ","c":"basic"},
+  {"w":"your","ipa":"/jɔː/","m":"của bạn","c":"basic"},
+  {"w":"yours","ipa":"/jɔːz/","m":"của bạn","c":"basic"},
+  {"w":"yourself","ipa":"/jɔːˈself/","m":"chính bạn","c":"basic"},
+  {"w":"youth","ipa":"/juːθ/","m":"tuổi trẻ","c":"lifestyle"},
+  {"w":"zero","ipa":"/ˈzɪərəʊ/","m":"số không","c":"basic"},
+  {"w":"zone","ipa":"/zəʊn/","m":"khu vực","c":"advanced"},
+  {"w":"zoo","ipa":"/zuː/","m":"sở thú","c":"lifestyle"},
+  {"w":"accommodation","ipa":"/əˌkɒməˈdeɪʃn/","m":"chỗ ở","c":"lifestyle"},
+  {"w":"accompany","ipa":"/əˈkʌmpəni/","m":"đi cùng","c":"advanced"},
+  {"w":"accomplish","ipa":"/əˈkʌmplɪʃ/","m":"hoàn thành","c":"advanced"},
+  {"w":"accountant","ipa":"/əˈkaʊntənt/","m":"kế toán","c":"business"},
+  {"w":"accuse","ipa":"/əˈkjuːz/","m":"buộc tội","c":"advanced"},
+  {"w":"ache","ipa":"/eɪk/","m":"cơn đau nhức","c":"lifestyle"},
+  {"w":"act","ipa":"/ækt/","m":"hành động","c":"basic"},
+  {"w":"activity","ipa":"/ækˈtɪvəti/","m":"hoạt động","c":"basic"},
+  {"w":"actually","ipa":"/ˈæktʃuəli/","m":"thực ra","c":"basic"},
+  {"w":"addition","ipa":"/əˈdɪʃn/","m":"sự bổ sung","c":"basic"},
+  {"w":"additional","ipa":"/əˈdɪʃənl/","m":"thêm vào","c":"basic"},
+  {"w":"admission","ipa":"/ədˈmɪʃn/","m":"sự thừa nhận; vé vào","c":"advanced"},
+  {"w":"advanced","ipa":"/ədˈvɑːnst/","m":"nâng cao","c":"advanced"},
+  {"w":"advertisement","ipa":"/ədˈvɜːtɪsmənt/","m":"quảng cáo","c":"business"},
+  {"w":"advertising","ipa":"/ˈædvətaɪzɪŋ/","m":"ngành quảng cáo","c":"business"},
+  {"w":"agriculture","ipa":"/ˈæɡrɪkʌltʃə/","m":"nông nghiệp","c":"advanced"},
+  {"w":"aircraft","ipa":"/ˈeəkrɑːft/","m":"máy bay","c":"lifestyle"},
+  {"w":"airline","ipa":"/ˈeəlaɪn/","m":"hãng hàng không","c":"lifestyle"},
+  {"w":"alike","ipa":"/əˈlaɪk/","m":"giống nhau","c":"basic"},
+  {"w":"allowance","ipa":"/əˈlaʊəns/","m":"tiền trợ cấp","c":"business"},
+  {"w":"alphabet","ipa":"/ˈælfəbet/","m":"bảng chữ cái","c":"basic"},
+  {"w":"amateur","ipa":"/ˈæmətə/","m":"nghiệp dư","c":"lifestyle"},
+  {"w":"ambulance","ipa":"/ˈæmbjələns/","m":"xe cứu thương","c":"lifestyle"},
+  {"w":"amusing","ipa":"/əˈmjuːzɪŋ/","m":"vui nhộn","c":"lifestyle"},
+  {"w":"analyst","ipa":"/ˈænəlɪst/","m":"nhà phân tích","c":"business"},
+  {"w":"anniversary","ipa":"/ˌænɪˈvɜːsəri/","m":"ngày kỷ niệm","c":"lifestyle"},
+  {"w":"announcement","ipa":"/əˈnaʊnsmənt/","m":"thông báo","c":"basic"},
+  {"w":"annoying","ipa":"/əˈnɔɪɪŋ/","m":"gây khó chịu","c":"basic"},
+  {"w":"anxiety","ipa":"/æŋˈzaɪəti/","m":"sự lo âu","c":"lifestyle"},
+  {"w":"apology","ipa":"/əˈpɒlədʒi/","m":"lời xin lỗi","c":"basic"},
+  {"w":"appearance","ipa":"/əˈpɪərəns/","m":"ngoại hình","c":"basic"},
+  {"w":"appetite","ipa":"/ˈæpɪtaɪt/","m":"sự thèm ăn","c":"lifestyle"},
+  {"w":"applicant","ipa":"/ˈæplɪkənt/","m":"ứng viên","c":"business"},
+  {"w":"appointment","ipa":"/əˈpɔɪntmənt/","m":"cuộc hẹn","c":"business"},
+  {"w":"approval","ipa":"/əˈpruːvl/","m":"sự chấp thuận","c":"business"},
+  {"w":"approximately","ipa":"/əˈprɒksɪmətli/","m":"xấp xỉ","c":"advanced"},
+  {"w":"april","ipa":"/ˈeɪprəl/","m":"tháng tư","c":"basic"},
+  {"w":"architect","ipa":"/ˈɑːkɪtekt/","m":"kiến trúc sư","c":"business"},
+  {"w":"architecture","ipa":"/ˈɑːkɪtektʃə/","m":"kiến trúc","c":"advanced"},
+  {"w":"arrival","ipa":"/əˈraɪvl/","m":"sự đến nơi","c":"lifestyle"},
+  {"w":"artificial","ipa":"/ˌɑːtɪˈfɪʃl/","m":"nhân tạo","c":"tech"},
+  {"w":"assembly","ipa":"/əˈsembli/","m":"cuộc họp; lắp ráp","c":"advanced"},
+  {"w":"assignment","ipa":"/əˈsaɪnmənt/","m":"bài tập; nhiệm vụ","c":"advanced"},
+  {"w":"assistance","ipa":"/əˈsɪstəns/","m":"sự trợ giúp","c":"basic"},
+  {"w":"assistant","ipa":"/əˈsɪstənt/","m":"trợ lý","c":"business"},
+  {"w":"association","ipa":"/əˌsəʊsiˈeɪʃn/","m":"hiệp hội","c":"advanced"},
+  {"w":"assumption","ipa":"/əˈsʌmpʃn/","m":"giả định","c":"advanced"},
+  {"w":"athlete","ipa":"/ˈæθliːt/","m":"vận động viên","c":"lifestyle"},
+  {"w":"atom","ipa":"/ˈætəm/","m":"nguyên tử","c":"tech"},
+  {"w":"attachment","ipa":"/əˈtætʃmənt/","m":"tệp đính kèm","c":"tech"},
+  {"w":"attendance","ipa":"/əˈtendəns/","m":"sự có mặt","c":"advanced"},
+  {"w":"attractive","ipa":"/əˈtræktɪv/","m":"hấp dẫn","c":"basic"},
+  {"w":"auction","ipa":"/ˈɔːkʃn/","m":"cuộc đấu giá","c":"business"},
+  {"w":"audio","ipa":"/ˈɔːdiəʊ/","m":"âm thanh","c":"tech"},
+  {"w":"august","ipa":"/ɔːˈɡʌst/","m":"tháng tám","c":"basic"},
+  {"w":"aunt","ipa":"/ɑːnt/","m":"dì, cô","c":"lifestyle"},
+  {"w":"automatic","ipa":"/ˌɔːtəˈmætɪk/","m":"tự động","c":"tech"},
+  {"w":"autumn","ipa":"/ˈɔːtəm/","m":"mùa thu","c":"lifestyle"},
+  {"w":"avenue","ipa":"/ˈævənjuː/","m":"đại lộ","c":"lifestyle"},
+  {"w":"awareness","ipa":"/əˈweənəs/","m":"nhận thức","c":"advanced"},
+  {"w":"awkward","ipa":"/ˈɔːkwəd/","m":"lúng túng","c":"advanced"},
+  {"w":"backpack","ipa":"/ˈbækpæk/","m":"ba lô","c":"lifestyle"},
+  {"w":"backup","ipa":"/ˈbækʌp/","m":"bản sao lưu","c":"tech"},
+  {"w":"backward","ipa":"/ˈbækwəd/","m":"về phía sau","c":"basic"},
+  {"w":"bacon","ipa":"/ˈbeɪkən/","m":"thịt xông khói","c":"lifestyle"},
+  {"w":"badly","ipa":"/ˈbædli/","m":"tệ","c":"basic"},
+  {"w":"baggage","ipa":"/ˈbæɡɪdʒ/","m":"hành lý","c":"lifestyle"},
+  {"w":"bake","ipa":"/beɪk/","m":"nướng bánh","c":"lifestyle"},
+  {"w":"bakery","ipa":"/ˈbeɪkəri/","m":"tiệm bánh","c":"lifestyle"},
+  {"w":"banana","ipa":"/bəˈnɑːnə/","m":"quả chuối","c":"lifestyle"},
+  {"w":"bandage","ipa":"/ˈbændɪdʒ/","m":"băng gạc","c":"lifestyle"},
+  {"w":"banner","ipa":"/ˈbænə/","m":"biểu ngữ","c":"tech"},
+  {"w":"barely","ipa":"/ˈbeəli/","m":"hầu như không","c":"basic"},
+  {"w":"bargain","ipa":"/ˈbɑːɡɪn/","m":"món hời","c":"business"},
+  {"w":"baseball","ipa":"/ˈbeɪsbɔːl/","m":"bóng chày","c":"lifestyle"},
+  {"w":"basement","ipa":"/ˈbeɪsmənt/","m":"tầng hầm","c":"lifestyle"},
+  {"w":"basket","ipa":"/ˈbɑːskɪt/","m":"cái giỏ","c":"lifestyle"},
+  {"w":"basketball","ipa":"/ˈbɑːskɪtbɔːl/","m":"bóng rổ","c":"lifestyle"},
+  {"w":"bat","ipa":"/bæt/","m":"con dơi; gậy","c":"lifestyle"},
+  {"w":"bathroom","ipa":"/ˈbɑːθruːm/","m":"phòng tắm","c":"lifestyle"},
+  {"w":"battery","ipa":"/ˈbætri/","m":"pin","c":"tech"},
+  {"w":"bean","ipa":"/biːn/","m":"hạt đậu","c":"lifestyle"},
+  {"w":"beard","ipa":"/bɪəd/","m":"bộ râu","c":"lifestyle"},
+  {"w":"beef","ipa":"/biːf/","m":"thịt bò","c":"lifestyle"},
+  {"w":"beer","ipa":"/bɪə/","m":"bia","c":"lifestyle"},
+  {"w":"beginner","ipa":"/bɪˈɡɪnə/","m":"người mới bắt đầu","c":"basic"},
+  {"w":"beginning","ipa":"/bɪˈɡɪnɪŋ/","m":"sự khởi đầu","c":"basic"},
+  {"w":"behavior","ipa":"/bɪˈheɪvjə/","m":"hành vi","c":"advanced"},
+  {"w":"being","ipa":"/ˈbiːɪŋ/","m":"sinh vật; sự tồn tại","c":"advanced"},
+  {"w":"bike","ipa":"/baɪk/","m":"xe đạp","c":"lifestyle"},
+  {"w":"birthday","ipa":"/ˈbɜːθdeɪ/","m":"sinh nhật","c":"lifestyle"},
+  {"w":"biscuit","ipa":"/ˈbɪskɪt/","m":"bánh quy","c":"lifestyle"},
+  {"w":"blanket","ipa":"/ˈblæŋkɪt/","m":"cái chăn","c":"lifestyle"},
+  {"w":"bleed","ipa":"/bliːd/","m":"chảy máu","c":"lifestyle"},
+  {"w":"blend","ipa":"/blend/","m":"pha trộn","c":"basic"},
+  {"w":"bless","ipa":"/bles/","m":"ban phước","c":"lifestyle"},
+  {"w":"blouse","ipa":"/blaʊz/","m":"áo cánh nữ","c":"lifestyle"},
+  {"w":"bonus","ipa":"/ˈbəʊnəs/","m":"tiền thưởng","c":"business"},
+  {"w":"bookmark","ipa":"/ˈbʊkmɑːk/","m":"dấu trang","c":"tech"},
+  {"w":"bookshop","ipa":"/ˈbʊkʃɒp/","m":"hiệu sách","c":"lifestyle"},
+  {"w":"bounce","ipa":"/baʊns/","m":"nảy lên","c":"basic"},
+  {"w":"bracelet","ipa":"/ˈbreɪslət/","m":"vòng tay","c":"lifestyle"},
+  {"w":"brake","ipa":"/breɪk/","m":"cái phanh","c":"lifestyle"},
+  {"w":"breeze","ipa":"/briːz/","m":"làn gió nhẹ","c":"lifestyle"},
+  {"w":"brick","ipa":"/brɪk/","m":"viên gạch","c":"lifestyle"},
+  {"w":"bride","ipa":"/braɪd/","m":"cô dâu","c":"lifestyle"},
+  {"w":"broccoli","ipa":"/ˈbrɒkəli/","m":"bông cải xanh","c":"lifestyle"},
+  {"w":"bronze","ipa":"/brɒnz/","m":"đồng thau","c":"lifestyle"},
+  {"w":"broom","ipa":"/bruːm/","m":"cây chổi","c":"lifestyle"},
+  {"w":"buddy","ipa":"/ˈbʌdi/","m":"bạn thân","c":"lifestyle"},
+  {"w":"buffet","ipa":"/ˈbʊfeɪ/","m":"tiệc buffet","c":"lifestyle"},
+  {"w":"bully","ipa":"/ˈbʊli/","m":"bắt nạt","c":"lifestyle"},
+  {"w":"bundle","ipa":"/ˈbʌndl/","m":"bó, gói","c":"basic"},
+  {"w":"burger","ipa":"/ˈbɜːɡə/","m":"bánh hamburger","c":"lifestyle"},
+  {"w":"burglar","ipa":"/ˈbɜːɡlə/","m":"kẻ trộm đột nhập","c":"lifestyle"},
+  {"w":"butterfly","ipa":"/ˈbʌtəflaɪ/","m":"con bướm","c":"lifestyle"},
+  {"w":"cabbage","ipa":"/ˈkæbɪdʒ/","m":"bắp cải","c":"lifestyle"},
+  {"w":"cabin","ipa":"/ˈkæbɪn/","m":"cabin, nhà gỗ nhỏ","c":"lifestyle"},
+  {"w":"cabinet","ipa":"/ˈkæbɪnət/","m":"tủ","c":"lifestyle"},
+  {"w":"calendar","ipa":"/ˈkælɪndə/","m":"lịch","c":"basic"},
+  {"w":"calorie","ipa":"/ˈkæləri/","m":"calo","c":"lifestyle"},
+  {"w":"canal","ipa":"/kəˈnæl/","m":"kênh đào","c":"lifestyle"},
+  {"w":"candle","ipa":"/ˈkændl/","m":"cây nến","c":"lifestyle"},
+  {"w":"candy","ipa":"/ˈkændi/","m":"kẹo","c":"lifestyle"},
+  {"w":"cannot","ipa":"/ˈkænɒt/","m":"không thể","c":"basic"},
+  {"w":"canvas","ipa":"/ˈkænvəs/","m":"vải bạt; toan vẽ","c":"lifestyle"},
+  {"w":"carbon","ipa":"/ˈkɑːbən/","m":"cacbon","c":"tech"},
+  {"w":"cardboard","ipa":"/ˈkɑːdbɔːd/","m":"bìa các-tông","c":"lifestyle"},
+  {"w":"cargo","ipa":"/ˈkɑːɡəʊ/","m":"hàng hóa vận chuyển","c":"business"},
+  {"w":"carpet","ipa":"/ˈkɑːpɪt/","m":"tấm thảm","c":"lifestyle"},
+  {"w":"carrot","ipa":"/ˈkærət/","m":"cà rốt","c":"lifestyle"},
+  {"w":"cartoon","ipa":"/kɑːˈtuːn/","m":"phim hoạt hình","c":"lifestyle"},
+  {"w":"catalog","ipa":"/ˈkætəlɒɡ/","m":"danh mục","c":"business"},
+  {"w":"cattle","ipa":"/ˈkætl/","m":"gia súc","c":"lifestyle"},
+  {"w":"caution","ipa":"/ˈkɔːʃn/","m":"sự thận trọng","c":"basic"},
+  {"w":"cave","ipa":"/keɪv/","m":"hang động","c":"lifestyle"},
+  {"w":"cease","ipa":"/siːs/","m":"ngừng","c":"advanced"},
+  {"w":"celebrity","ipa":"/səˈlebrəti/","m":"người nổi tiếng","c":"lifestyle"},
+  {"w":"cement","ipa":"/sɪˈment/","m":"xi măng","c":"tech"},
+  {"w":"cereal","ipa":"/ˈsɪəriəl/","m":"ngũ cốc","c":"lifestyle"},
+  {"w":"certificate","ipa":"/səˈtɪfɪkət/","m":"chứng chỉ","c":"business"},
+  {"w":"chalk","ipa":"/tʃɔːk/","m":"phấn","c":"lifestyle"},
+  {"w":"championship","ipa":"/ˈtʃæmpiənʃɪp/","m":"giải vô địch","c":"lifestyle"},
+  {"w":"chaos","ipa":"/ˈkeɪɒs/","m":"sự hỗn loạn","c":"advanced"},
+  {"w":"characteristic","ipa":"/ˌkærəktəˈrɪstɪk/","m":"đặc điểm","c":"advanced"},
+  {"w":"charm","ipa":"/tʃɑːm/","m":"sức quyến rũ","c":"lifestyle"},
+  {"w":"chat","ipa":"/tʃæt/","m":"trò chuyện","c":"lifestyle"},
+  {"w":"cheerful","ipa":"/ˈtʃɪəfl/","m":"vui vẻ","c":"lifestyle"},
+  {"w":"chef","ipa":"/ʃef/","m":"đầu bếp","c":"lifestyle"},
+  {"w":"chemistry","ipa":"/ˈkemɪstri/","m":"hóa học","c":"advanced"},
+  {"w":"cherry","ipa":"/ˈtʃeri/","m":"quả anh đào","c":"lifestyle"},
+  {"w":"chess","ipa":"/tʃes/","m":"cờ vua","c":"lifestyle"},
+  {"w":"chin","ipa":"/tʃɪn/","m":"cằm","c":"lifestyle"},
+  {"w":"chocolate","ipa":"/ˈtʃɒklət/","m":"sô-cô-la","c":"lifestyle"},
+  {"w":"chop","ipa":"/tʃɒp/","m":"chặt, thái","c":"lifestyle"},
+  {"w":"chorus","ipa":"/ˈkɔːrəs/","m":"điệp khúc","c":"lifestyle"},
+  {"w":"cinema","ipa":"/ˈsɪnəmə/","m":"rạp chiếu phim","c":"lifestyle"},
+  {"w":"circular","ipa":"/ˈsɜːkjələ/","m":"hình tròn","c":"advanced"},
+  {"w":"civilian","ipa":"/sɪˈvɪliən/","m":"thường dân","c":"advanced"},
+  {"w":"clap","ipa":"/klæp/","m":"vỗ tay","c":"lifestyle"},
+  {"w":"classmate","ipa":"/ˈklɑːsmeɪt/","m":"bạn cùng lớp","c":"lifestyle"},
+  {"w":"classroom","ipa":"/ˈklɑːsruːm/","m":"lớp học","c":"basic"},
+  {"w":"cliff","ipa":"/klɪf/","m":"vách đá","c":"lifestyle"},
+  {"w":"cloudy","ipa":"/ˈklaʊdi/","m":"nhiều mây","c":"lifestyle"},
+  {"w":"cocktail","ipa":"/ˈkɒkteɪl/","m":"cốc-tai","c":"lifestyle"},
+  {"w":"coconut","ipa":"/ˈkəʊkənʌt/","m":"quả dừa","c":"lifestyle"},
+  {"w":"collar","ipa":"/ˈkɒlə/","m":"cổ áo","c":"lifestyle"},
+  {"w":"colorful","ipa":"/ˈkʌləfl/","m":"nhiều màu sắc","c":"lifestyle"},
+  {"w":"combination","ipa":"/ˌkɒmbɪˈneɪʃn/","m":"sự kết hợp","c":"advanced"},
+  {"w":"comic","ipa":"/ˈkɒmɪk/","m":"truyện tranh; hài hước","c":"lifestyle"},
+  {"w":"commission","ipa":"/kəˈmɪʃn/","m":"hoa hồng; ủy ban","c":"business"},
+  {"w":"commitment","ipa":"/kəˈmɪtmənt/","m":"sự cam kết","c":"business"},
+  {"w":"communication","ipa":"/kəˌmjuːnɪˈkeɪʃn/","m":"giao tiếp","c":"business"},
+  {"w":"comparison","ipa":"/kəmˈpærɪsn/","m":"sự so sánh","c":"advanced"},
+  {"w":"compensation","ipa":"/ˌkɒmpenˈseɪʃn/","m":"sự bồi thường","c":"business"},
+  {"w":"competitor","ipa":"/kəmˈpetɪtə/","m":"đối thủ cạnh tranh","c":"business"},
+  {"w":"complicated","ipa":"/ˈkɒmplɪkeɪtɪd/","m":"phức tạp","c":"basic"},
+  {"w":"compliment","ipa":"/ˈkɒmplɪmənt/","m":"lời khen","c":"lifestyle"},
+  {"w":"composer","ipa":"/kəmˈpəʊzə/","m":"nhà soạn nhạc","c":"lifestyle"},
+  {"w":"concentrate","ipa":"/ˈkɒnsntreɪt/","m":"tập trung","c":"advanced"},
+  {"w":"concerned","ipa":"/kənˈsɜːnd/","m":"lo lắng","c":"basic"},
+  {"w":"confusion","ipa":"/kənˈfjuːʒn/","m":"sự nhầm lẫn","c":"basic"},
+  {"w":"congratulate","ipa":"/kənˈɡrætʃuleɪt/","m":"chúc mừng","c":"lifestyle"},
+  {"w":"connection","ipa":"/kəˈnekʃn/","m":"sự kết nối","c":"tech"},
+  {"w":"construction","ipa":"/kənˈstrʌkʃn/","m":"sự xây dựng","c":"business"},
+  {"w":"consultant","ipa":"/kənˈsʌltənt/","m":"nhà tư vấn","c":"business"},
+  {"w":"consumption","ipa":"/kənˈsʌmpʃn/","m":"sự tiêu thụ","c":"business"},
+  {"w":"contemporary","ipa":"/kənˈtemprəri/","m":"đương đại","c":"advanced"},
+  {"w":"continuous","ipa":"/kənˈtɪnjuəs/","m":"liên tục","c":"advanced"},
+  {"w":"contribution","ipa":"/ˌkɒntrɪˈbjuːʃn/","m":"sự đóng góp","c":"advanced"},
+  {"w":"convenience","ipa":"/kənˈviːniəns/","m":"sự tiện lợi","c":"lifestyle"},
+  {"w":"cooker","ipa":"/ˈkʊkə/","m":"bếp nấu","c":"lifestyle"},
+  {"w":"cooking","ipa":"/ˈkʊkɪŋ/","m":"việc nấu ăn","c":"lifestyle"},
+  {"w":"cooperate","ipa":"/kəʊˈɒpəreɪt/","m":"hợp tác","c":"business"},
+  {"w":"cooperation","ipa":"/kəʊˌɒpəˈreɪʃn/","m":"sự hợp tác","c":"business"},
+  {"w":"copper","ipa":"/ˈkɒpə/","m":"đồng","c":"tech"},
+  {"w":"copyright","ipa":"/ˈkɒpiraɪt/","m":"bản quyền","c":"business"},
+  {"w":"corn","ipa":"/kɔːn/","m":"bắp ngô","c":"lifestyle"},
+  {"w":"corridor","ipa":"/ˈkɒrɪdɔː/","m":"hành lang","c":"lifestyle"},
+  {"w":"cottage","ipa":"/ˈkɒtɪdʒ/","m":"nhà tranh","c":"lifestyle"},
+  {"w":"countryside","ipa":"/ˈkʌntrisaɪd/","m":"vùng nông thôn","c":"lifestyle"},
+  {"w":"coverage","ipa":"/ˈkʌvərɪdʒ/","m":"phạm vi bao phủ","c":"advanced"},
+  {"w":"crab","ipa":"/kræb/","m":"con cua","c":"lifestyle"},
+  {"w":"crawl","ipa":"/krɔːl/","m":"bò","c":"lifestyle"},
+  {"w":"cricket","ipa":"/ˈkrɪkɪt/","m":"môn cricket; con dế","c":"lifestyle"},
+  {"w":"criminal","ipa":"/ˈkrɪmɪnl/","m":"tội phạm","c":"advanced"},
+  {"w":"crispy","ipa":"/ˈkrɪspi/","m":"giòn","c":"lifestyle"},
+  {"w":"cruise","ipa":"/kruːz/","m":"chuyến du thuyền","c":"lifestyle"},
+  {"w":"cucumber","ipa":"/ˈkjuːkʌmbə/","m":"dưa chuột","c":"lifestyle"},
+  {"w":"cultural","ipa":"/ˈkʌltʃərəl/","m":"thuộc văn hóa","c":"advanced"},
+  {"w":"cupboard","ipa":"/ˈkʌbəd/","m":"tủ chén","c":"lifestyle"},
+  {"w":"cure","ipa":"/kjʊə/","m":"chữa khỏi","c":"lifestyle"},
+  {"w":"curly","ipa":"/ˈkɜːli/","m":"xoăn","c":"lifestyle"},
+  {"w":"cursor","ipa":"/ˈkɜːsə/","m":"con trỏ","c":"tech"},
+  {"w":"cushion","ipa":"/ˈkʊʃn/","m":"cái gối tựa","c":"lifestyle"},
+  {"w":"customs","ipa":"/ˈkʌstəmz/","m":"hải quan","c":"lifestyle"},
+  {"w":"cute","ipa":"/kjuːt/","m":"dễ thương","c":"lifestyle"},
+  {"w":"damp","ipa":"/dæmp/","m":"ẩm ướt","c":"lifestyle"},
+  {"w":"dancer","ipa":"/ˈdɑːnsə/","m":"vũ công","c":"lifestyle"},
+  {"w":"dancing","ipa":"/ˈdɑːnsɪŋ/","m":"việc nhảy múa","c":"lifestyle"},
+  {"w":"darkness","ipa":"/ˈdɑːknəs/","m":"bóng tối","c":"lifestyle"},
+  {"w":"dash","ipa":"/dæʃ/","m":"lao nhanh","c":"basic"},
+  {"w":"dawn","ipa":"/dɔːn/","m":"bình minh","c":"lifestyle"},
+  {"w":"dealer","ipa":"/ˈdiːlə/","m":"người buôn bán","c":"business"},
+  {"w":"december","ipa":"/dɪˈsembə/","m":"tháng mười hai","c":"basic"},
+  {"w":"decoration","ipa":"/ˌdekəˈreɪʃn/","m":"đồ trang trí","c":"lifestyle"},
+  {"w":"dedicate","ipa":"/ˈdedɪkeɪt/","m":"cống hiến","c":"advanced"},
+  {"w":"definitely","ipa":"/ˈdefɪnətli/","m":"chắc chắn","c":"basic"},
+  {"w":"delighted","ipa":"/dɪˈlaɪtɪd/","m":"rất vui mừng","c":"lifestyle"},
+  {"w":"delivery","ipa":"/dɪˈlɪvəri/","m":"sự giao hàng","c":"business"},
+  {"w":"democratic","ipa":"/ˌdeməˈkrætɪk/","m":"dân chủ","c":"advanced"},
+  {"w":"dentist","ipa":"/ˈdentɪst/","m":"nha sĩ","c":"lifestyle"},
+  {"w":"dependent","ipa":"/dɪˈpendənt/","m":"phụ thuộc","c":"advanced"},
+  {"w":"designer","ipa":"/dɪˈzaɪnə/","m":"nhà thiết kế","c":"business"},
+  {"w":"desperate","ipa":"/ˈdespərət/","m":"tuyệt vọng","c":"advanced"},
+  {"w":"dessert","ipa":"/dɪˈzɜːt/","m":"món tráng miệng","c":"lifestyle"},
+  {"w":"destruction","ipa":"/dɪˈstrʌkʃn/","m":"sự phá hủy","c":"advanced"},
+  {"w":"detective","ipa":"/dɪˈtektɪv/","m":"thám tử","c":"lifestyle"},
+  {"w":"developer","ipa":"/dɪˈveləpə/","m":"nhà phát triển","c":"tech"},
+  {"w":"development","ipa":"/dɪˈveləpmənt/","m":"sự phát triển","c":"business"},
+  {"w":"diagnosis","ipa":"/ˌdaɪəɡˈnəʊsɪs/","m":"chẩn đoán","c":"lifestyle"},
+  {"w":"dining","ipa":"/ˈdaɪnɪŋ/","m":"việc dùng bữa","c":"lifestyle"},
+  {"w":"diploma","ipa":"/dɪˈpləʊmə/","m":"văn bằng","c":"advanced"},
+  {"w":"directly","ipa":"/dɪˈrektli/","m":"trực tiếp","c":"basic"},
+  {"w":"directory","ipa":"/dəˈrektəri/","m":"thư mục","c":"tech"},
+  {"w":"disability","ipa":"/ˌdɪsəˈbɪləti/","m":"khuyết tật","c":"lifestyle"},
+  {"w":"disabled","ipa":"/dɪsˈeɪbld/","m":"bị khuyết tật; bị vô hiệu","c":"advanced"},
+  {"w":"disappointed","ipa":"/ˌdɪsəˈpɔɪntɪd/","m":"thất vọng","c":"lifestyle"},
+  {"w":"discovery","ipa":"/dɪˈskʌvəri/","m":"sự khám phá","c":"advanced"},
+  {"w":"discussion","ipa":"/dɪˈskʌʃn/","m":"cuộc thảo luận","c":"basic"},
+  {"w":"disgusting","ipa":"/dɪsˈɡʌstɪŋ/","m":"ghê tởm","c":"lifestyle"},
+  {"w":"dislike","ipa":"/dɪsˈlaɪk/","m":"không thích","c":"basic"},
+  {"w":"distant","ipa":"/ˈdɪstənt/","m":"xa xôi","c":"basic"},
+  {"w":"dizzy","ipa":"/ˈdɪzi/","m":"chóng mặt","c":"lifestyle"},
+  {"w":"documentary","ipa":"/ˌdɒkjuˈmentri/","m":"phim tài liệu","c":"lifestyle"},
+  {"w":"dolphin","ipa":"/ˈdɒlfɪn/","m":"cá heo","c":"lifestyle"},
+  {"w":"donkey","ipa":"/ˈdɒŋki/","m":"con lừa","c":"lifestyle"},
+  {"w":"dormitory","ipa":"/ˈdɔːmɪtri/","m":"ký túc xá","c":"lifestyle"},
+  {"w":"doubtful","ipa":"/ˈdaʊtfl/","m":"nghi ngờ","c":"advanced"},
+  {"w":"dough","ipa":"/dəʊ/","m":"bột nhào","c":"lifestyle"},
+  {"w":"downtown","ipa":"/ˌdaʊnˈtaʊn/","m":"trung tâm thành phố","c":"lifestyle"},
+  {"w":"drawing","ipa":"/ˈdrɔːɪŋ/","m":"bức vẽ","c":"lifestyle"},
+  {"w":"dreadful","ipa":"/ˈdredfl/","m":"kinh khủng","c":"basic"},
+  {"w":"dressing","ipa":"/ˈdresɪŋ/","m":"nước sốt trộn","c":"lifestyle"},
+  {"w":"drill","ipa":"/drɪl/","m":"cái khoan","c":"tech"},
+  {"w":"drinking","ipa":"/ˈdrɪŋkɪŋ/","m":"việc uống","c":"lifestyle"},
+  {"w":"driving","ipa":"/ˈdraɪvɪŋ/","m":"việc lái xe","c":"lifestyle"}
 ];
